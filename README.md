@@ -90,13 +90,13 @@ Licenses change. The creator's page is always the final word.
 |---|---|---|
 | [Kenney](https://kenney.nl/assets) | Thousands of 2D, 3D, UI and audio assets in a clean, consistent style | CC0 |
 | [OpenGameArt](https://opengameart.org) | Community library of art, music and sound | Varies |
-| [CraftPix freebies](https://craftpix.net/freebies/) | Free 2D sprites, tilesets, GUI and backgrounds | Check page |
+| [CraftPix freebies](https://craftpix.net/freebies/) | Free 2D sprites, tilesets, GUI and backgrounds | Free, no redistribution |
 | [Brackeys](https://brackeys.itch.io) | 2D platformer, 3D and audio starter bundles | Check page |
 | [Fab free assets](https://www.fab.com/search?is_free=1) | Free 3D models, Megascans materials, environments and audio | Varies |
 | [GameDev Market](https://www.gamedevmarket.net) | Game asset store with free 2D, 3D, GUI and audio sections | Free, no redistribution |
 | [Godot Asset Library](https://godotengine.org/asset-library/asset) | Community plugins, materials, shaders, templates and demo assets | Varies |
-| [Reiner's Tilesets](https://www.reinerstilesets.de) | Isometric 2D sprites, tilesets, 3D meshes, textures and sounds | Check page |
-| [Screaming Brain Studios](https://screamingbrainstudios.com) | Seamless textures, isometric and top-down tiles, backgrounds and UI | Check page |
+| [Reiner's Tilesets](https://www.reinerstilesets.de) | Isometric 2D sprites, tilesets, 3D meshes, textures and sounds, credit required in commercial games | Free |
+| [Screaming Brain Studios](https://screamingbrainstudios.com) | Seamless textures, isometric and top-down tiles, backgrounds and UI | CC0 |
 | [Unity Asset Store (Free)](https://assetstore.unity.com/top-assets/top-free) | Free 3D models, 2D sprites, audio, shaders and tools | Check page |
 
 ## Browse itch.io
@@ -127,14 +127,14 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Pixel Frog: Kings and Pigs](https://pixelfrog-assets.itch.io/kings-and-pigs) | Platformer king, pig enemies and castle tiles | CC0 |
 | [Penusbmic](https://penusbmic.itch.io) | Dark fantasy and sci-fi characters and monsters | Check page |
 | [Elthen](https://elthen.itch.io) | Animated pixel monsters and creatures | Check page |
-| [Clembod](https://clembod.itch.io) | Animated pixel bosses and enemies | Check page |
+| [Clembod](https://clembod.itch.io) | Animated pixel bosses and enemies | Free, no redistribution |
 | [Ansimuz](https://ansimuz.itch.io) | Gothicvania and other platformer sets with characters and enemies | Varies |
 | [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) | Top down heroes, monsters, tiles, sounds and music in one pack | CC0 |
 | [The Adventurer (female)](https://sscary.itch.io/the-adventurer-female) | Animated side view heroine with attacks | Free, no redistribution |
 | [Elementals: Fire Knight](https://chierit.itch.io/elementals-fire-knight) | Flashy animated fire knight with skill effects | CC BY |
 | [Tiny RPG Character Pack](https://zerie.itch.io/tiny-rpg-character-asset-pack) | Small animated RPG heroes and enemies | Free, no redistribution |
 | [Pipoya Nekonin characters](https://pipoya.itch.io/pipoya-free-rpg-character-sprites-nekonin) | RPG Maker style cat folk characters | Free, no redistribution |
-| [Free Tiny Hero Sprites](https://free-game-assets.itch.io/free-tiny-hero-sprites-pixel-art) | Small animated pixel heroes | Check page |
+| [Free Tiny Hero Sprites](https://free-game-assets.itch.io/free-tiny-hero-sprites-pixel-art) | Small animated pixel heroes | Free, no redistribution |
 | [Modular Vector Characters](https://rgsdev.itch.io/free-cc0-modular-animated-vector-characters-2d) | Mix and match animated vector characters | CC0 |
 | [Free Robot Warfare Pack](https://mattwalkden.itch.io/free-robot-warfare-pack) | Animated robots, mechs and projectiles | CC0 |
 | [Universal LPC Character Generator](https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator/) | Build your own RPG character sheet in the browser | CC BY-SA, credit required |
@@ -147,8 +147,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [AW - Skeleton Warrior](https://artistworld.itch.io/aw-skeleton-warrior) | Animated side view sword and shield skeleton | Free, no redistribution |
 | [Bandits (Sven)](https://sventhole.itch.io/bandits) | Light and heavy animated side view pixel bandit enemies | Free, no redistribution |
 | [Birds (Onocentaur)](https://onocentaur.itch.io/birds) | Animated pixel bird sprites for games | Free |
-| [Boss Pack LITE: King Slime](https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss) | 64x64 4-directional animated slime boss | Check page |
-| [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle) | 16x16 platformer knight, slime enemies and level tiles | Check page |
+| [Boss Pack LITE: King Slime](https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss) | 64x64 4-directional animated slime boss | Free, no redistribution |
+| [Brackeys Platformer Bundle](https://brackeysgames.itch.io/brackeys-platformer-bundle) | 16x16 platformer knight, slime enemies and level tiles | CC0 |
 | [Calciumtrice RPG Sprites](https://opengameart.org/users/calciumtrice) | Animated 32x32 pixel heroes, monsters and animals | CC BY |
 | [Cats Pixel Asset Pack (Pop Shop Packs)](https://pop-shop-packs.itch.io/cats-pixel-asset-pack) | Animated pixel cat sprites in multiple coats | Free, no redistribution |
 | [Dino Characters (Arks)](https://arks.itch.io/dino-characters) | 4 animated 24x24 pixel dinosaur characters | CC BY |
@@ -157,11 +157,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Elementals: Leaf Ranger](https://chierit.itch.io/elementals-leaf-ranger) | Animated side view pixel archer with nature bow attacks | CC BY |
 | [Elementals: Water Priestess](https://chierit.itch.io/elementals-water-priestess) | Animated side view pixel spellcaster with water skill effects | CC BY |
 | [Fantasy Knight (aamatniekss)](https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character) | Side view animated pixel knight with sword attacks | Free, no redistribution |
-| [Foozle: Legend Main Character](https://foozlecc.itch.io/legend-main-character) | Animated top down fantasy RPG hero | Check page |
+| [Foozle: Legend Main Character](https://foozlecc.itch.io/legend-main-character) | Animated top down fantasy RPG hero | CC0 |
 | [Free 3 Cyberpunk Sprites](https://free-game-assets.itch.io/free-3-cyberpunk-sprites-pixel-art) | Animated side view cyberpunk man, woman and cyborg sprites | Free, no redistribution |
 | [Free Pixel Art Dragons](https://magicae-games.itch.io/free-pixel-art-dragons) | 4-directional 32x32 animated dragon sprites | Free, no redistribution |
-| [Free Space Runner Pack](https://mattwalkden.itch.io/free-space-runner-pack) | Animated sci-fi astronaut and alien character sprites | Check page |
-| [Froggo!](https://duckhive.itch.io/froggo) | 16-bit animated pixel frog character | Check page |
+| [Free Space Runner Pack](https://mattwalkden.itch.io/free-space-runner-pack) | Animated sci-fi astronaut and alien character sprites | CC0 |
+| [Froggo!](https://duckhive.itch.io/froggo) | 16-bit animated pixel frog character | Free |
 | [Glitch Public Domain Game Art](https://archive.org/details/glitch-public-domain-game-art) | Hand drawn 2D characters, animals and creatures from Glitch | CC0 |
 | [Gobu-Gobu Goblins](https://chiecola.itch.io/gobu-gobu-goblins) | Animated pixel goblin enemy sprites | Free, no redistribution |
 | [GrafxKid Sprite Packs](https://grafxkid.itch.io) | Retro 8-bit and 16-bit platformer characters and enemies | Check page |
@@ -184,11 +184,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [NightBorne Warrior](https://creativekind.itch.io/nightborne-warrior) | Dark fantasy animated pixel warrior and boss sprite | Free, no redistribution |
 | [Ninja Adventure Free Sprites (pzUH)](https://pzuh.itch.io/ninja-adventure-free-sprites) | Side view animated ninja boy and girl sprites | Check page |
 | [Pipoya RPG Character Sprites 32x32](https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32) | Top down 4-directional RPG heroes and NPCs | Free, no redistribution |
-| [Pixel Frog: Pirate Bomb](https://pixelfrog-assets.itch.io/pirate-bomb) | Bomb throwing pirate hero and animated enemy crew | Check page |
+| [Pixel Frog: Pirate Bomb](https://pixelfrog-assets.itch.io/pirate-bomb) | Bomb throwing pirate hero and animated enemy crew | CC0 |
 | [Pixel Frog: Tiny Swords](https://pixelfrog-assets.itch.io/tiny-swords) | Top down knights, goblins, buildings and terrain | CC0 |
-| [Pixel Frog: Treasure Hunters](https://pixelfrog-assets.itch.io/treasure-hunters) | Pirate platformer hero, enemies, traps and terrain | Check page |
+| [Pixel Frog: Treasure Hunters](https://pixelfrog-assets.itch.io/treasure-hunters) | Pirate platformer hero, enemies, traps and terrain | CC0 |
 | [Pixel Monster RPG Pack (BDragon1727)](https://bdragon1727.itch.io/pixel-monster-rpg-pack) | Retro RPG monster sprites (free version non-commercial) | Free, non-commercial |
-| [playerSprites (Analog Studios)](https://analogstudios.itch.io/playersprites) | Small retro animated platformer hero sprite sheets | Check page |
+| [playerSprites (Analog Studios)](https://analogstudios.itch.io/playersprites) | Small retro animated platformer hero sprite sheets | CC0 |
 | [Retro Hell Space](https://petricakegames.itch.io/retro-hell-space-sci-fi-tileset) | Animated pixel astronaut, sci-fi enemies and tiles | Free, no redistribution |
 | [Rocky Roads](https://essssam.itch.io/rocky-roads) | 16x16 platformer characters, enemies, animals and terrain | CC0 |
 | [Rogue Knight (Kronovi)](https://darkpixel-kronovi.itch.io/rogue-knight) | Dark fantasy animated side view pixel knight | Free, no redistribution |
@@ -199,7 +199,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Tiny Adventure Pack Plus](https://vryell.itch.io/tiny-adventure-pack-plus) | Top down animated pixel protagonist and adventure sprites | Free, no redistribution |
 | [Tiny Axolotl (Pop Shop Packs)](https://pop-shop-packs.itch.io/tiny-axolotl) | Animated pixel axolotl sprites in several colors | Free, no redistribution |
 | [Tiny Nin](https://churrogelato.itch.io/tiny-nin) | Small animated platformer pixel ninja | CC BY |
-| [Tradefolk: 32 Townsfolk NPCs](https://hopefulsham.itch.io/tradefolk) | 32 top down 16x16 townsfolk NPCs with portraits | Check page |
+| [Tradefolk: 32 Townsfolk NPCs](https://hopefulsham.itch.io/tradefolk) | 32 top down 16x16 townsfolk NPCs with portraits | Free, no redistribution |
 | [Liberated Pixel Cup](https://lpc.opengameart.org) | Large shared set of top down RPG characters, tiles and items in one style | CC BY-SA, credit required |
 | [SpriteLib](https://www.widgetworx.com/spritelib/) | Classic set of static and animated 2D sprites | Check page |
 | [Kenney Pixel Shmup](https://kenney.nl/assets/pixel-shmup) | 16x16 planes, ships and terrain for a shoot 'em up | CC0 |
@@ -217,8 +217,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Sprout Lands](https://cupnooble.itch.io/sprout-lands-asset-pack) | Cozy farming tiles and characters | Free, non-commercial |
 | [Cozy Farm](https://shubibubi.itch.io/cozy-farm) | Farming tiles, crops and buildings | Free, non-commercial |
 | [Modern Exteriors](https://limezu.itch.io/modernexteriors) | Large modern city top down set (free sample) | Check page |
-| [Szadi art](https://szadiart.itch.io) | Fantasy tilesets and props | Check page |
-| [Free Game Assets (GUI, sprites, tiles)](https://free-game-assets.itch.io) | Many free 2D packs | Check page |
+| [Szadi art](https://szadiart.itch.io) | Fantasy tilesets and props | Free, no redistribution |
+| [Free Game Assets (GUI, sprites, tiles)](https://free-game-assets.itch.io) | Many free 2D packs | Free, no redistribution |
 | [Ultimate Space Game Mega Pack](https://gamesupply.itch.io/ultimate-space-game-mega-asset-package) | Ships, planets, backgrounds and UI for space games | Check page |
 | [Pixel Art Top Down Basic](https://cainos.itch.io/pixel-art-top-down-basic) | Clean top down grass, stone and props | Free, no redistribution |
 | [Cute Fantasy RPG](https://kenmi-art.itch.io/cute-fantasy-rpg) | 16x16 top down fantasy world (free version) | Free, non-commercial |
@@ -226,17 +226,17 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Mossy Cavern](https://maaot.itch.io/mossy-cavern) | Lush cave platformer tiles and backgrounds | Free, no redistribution |
 | [Free Pixel Art Forest](https://edermunizz.itch.io/free-pixel-art-forest) | Layered parallax forest background | Check page |
 | [2D Pixel Dungeon](https://pixel-poem.itch.io/dungeon-assetpuck) | Dungeon tiles, props and characters | Free, no redistribution |
-| [Dungeon Gathering](https://snowhex.itch.io/dungeon-gathering) | Cozy castle dungeon tiles | Check page |
+| [Dungeon Gathering](https://snowhex.itch.io/dungeon-gathering) | Cozy castle dungeon tiles | Free, no redistribution |
 | [Pixel Fantasy Caves](https://szadiart.itch.io/pixel-fantasy-caves) | Cave tileset with background layers | Check page |
 | [Sidescroller Forest 16x16](https://anokolisa.itch.io/sidescroller-pixelart-sprites-asset-pack-forest-16x16) | Side view forest tiles and creatures | Check page |
 | [Gothicvania Church](https://ansimuz.itch.io/gothicvania-church-pack) | Gothic church tiles and enemies | Check page |
 | [Super Retro World Interior](https://gif-superretroworld.itch.io/interior-pack) | Retro style house interiors | Check page |
-| [Foozle](https://foozlecc.itch.io) | Space shooter ships, planets and tiles | Check page |
-| [Game Art 2D freebies](https://www.gameart2d.com/freebies.html) | Vector platformer tiles and characters | Check page |
+| [Foozle](https://foozlecc.itch.io) | Space shooter ships, planets and tiles | CC0 |
+| [Game Art 2D freebies](https://www.gameart2d.com/freebies.html) | Vector platformer tiles and characters | CC0 |
 | [Bluecarrot16](https://bluecarrot16.itch.io) | Large LPC style RPG tiles and sprites | Check page |
 | [0x72 16x16 Industrial Tileset](https://0x72.itch.io/16x16-industrial-tileset) | 16x16 factory and industrial platformer tiles | CC0 |
-| [16 Planet Sprites](https://opengameart.org/content/16-planet-sprites) | 2D planet sprites for space backgrounds by Viktor Hahn | Check page |
-| [16x16 Indoor RPG Tileset](https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline) | 16x16 house interior walls, floors, tables and furniture by Redshrike | Check page |
+| [16 Planet Sprites](https://opengameart.org/content/16-planet-sprites) | 2D planet sprites for space backgrounds by Viktor Hahn | CC BY |
+| [16x16 Indoor RPG Tileset](https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline) | 16x16 house interior walls, floors, tables and furniture by Redshrike | CC BY |
 | [16x16 Overworld Tiles](https://opengameart.org/content/16x16-overworld-tiles) | 16x16 top down RPG grass, water, trees and village tiles by MrBeast | CC BY |
 | [16x16 Puny Dungeon Tileset](https://opengameart.org/content/16x16-puny-dungeon-tileset) | 16x16 top down pixel art dungeon walls, floors and traps by Shade | CC0 |
 | [2D Pixel Art Isometric Blocks](https://devilsworkshop.itch.io/isometric-pixel-blocks) | Modular pixel art isometric blocks and terrain cubes | CC0 |
@@ -250,10 +250,10 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Castle Tiles for RPGs](https://opengameart.org/content/castle-tiles-for-rpgs) | 32x32 castle walls, banners, stone floors and furniture for top down RPGs | CC BY |
 | [Cave Free Top Down Tileset](https://ludicarts.itch.io/cave-free-top-down-tileset) | Hand painted high resolution top down cave tiles and props | CC BY |
 | [Cavernas](https://adamatomic.itch.io/cavernas) | Retro 8x8 underground cave platformer tileset | CC0 |
-| [City Pack Top Down](https://nyknck.itch.io/citypackpixelart) | Top down pixel art city buildings, roads, cars and bridges | Check page |
+| [City Pack Top Down](https://nyknck.itch.io/citypackpixelart) | Top down pixel art city buildings, roads, cars and bridges, credit required | Free, no redistribution |
 | [Cozy Town](https://shubibubi.itch.io/cozy-town) | 16x16 cozy village buildings, paths and interiors (free version) | Free, non-commercial |
 | [DawnLike 16x16 Universal Roguelike Tileset](https://opengameart.org/content/dawnlike-16x16-universal-rogue-like-tileset-v181) | 16x16 roguelike tileset using the DawnBringer 16 color palette | CC BY |
-| [Dithart Free Sci-Fi Tileset](https://dithart.itch.io/ditharts-free-sci-fi-tileset) | 32x32 top down sci-fi floors, walls and panels with Tiled map | Check page |
+| [Dithart Free Sci-Fi Tileset](https://dithart.itch.io/ditharts-free-sci-fi-tileset) | 32x32 top down sci-fi floors, walls and panels with Tiled map | Free |
 | [Forest Lite Pixel Art Tileset](https://sanctumpixel.itch.io/forest-lite-pixel-art-tileset) | 16x16 side view forest tiles with five layer parallax background | Free, no redistribution |
 | [Free 16x16 Puny World Tileset](https://merchant-shade.itch.io/16x16-puny-world) | 16x16 top down RPG overworld, cliffs, buildings and animated water | CC0 |
 | [Free Ice Forest Platformer Tileset](https://ludicarts.itch.io/free-ice-forest-platformer-tileset) | Hand painted high resolution snowy forest platformer tiles | CC BY |
@@ -277,7 +277,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Lost Garden Zelda Style Tiles 32x32](https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions) | 32x32 top down RPG overworld terrain, buildings and mountains | CC BY |
 | [Lots of Free 2D Tiles and Sprites](https://opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis) | 32x32 fantasy RPG overworld, castle and dungeon tile sheets by Hyptosis | CC BY |
 | [Mage City Arcanos](https://opengameart.org/content/mage-city-arcanos) | 32x32 fantasy town, stone buildings, roofs and props by Hyptosis | CC0 |
-| [Mana Seed Gentle Forest](https://seliel-the-shaper.itch.io/gentle-forest) | 16-bit style RPG forest tileset with hills, rocks and animated water | Check page |
+| [Mana Seed Gentle Forest](https://seliel-the-shaper.itch.io/gentle-forest) | 16-bit style RPG forest tileset with hills, rocks and animated water | Free, no redistribution |
 | [Medieval Pixel Art Asset Free](https://blackspirestudio.itch.io/medieval-pixel-art-asset-free) | Dungeon tileset and medieval props like doors, ladders and chests | CC BY-SA, credit required |
 | [Minifantasy Dungeon](https://krishna-palacio.itch.io/minifantasy-dungeon) | 8x8 top down dungeon tiles, props and sprites (free version) | Free, non-commercial |
 | [Modern Interiors](https://limezu.itch.io/moderninteriors) | 16x16 modern house and office interiors (free sample) | Free, non-commercial |
@@ -296,12 +296,12 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Space Backgrounds 1](https://opengameart.org/content/space-backgrounds-1) | High resolution nebula and starfield space backgrounds by Rawdanitsu | CC0 |
 | [Space Backgrounds 3](https://opengameart.org/content/space-backgrounds-3) | Additional colorful nebula and deep space backdrops by Rawdanitsu | CC0 |
 | [Sunnyside World](https://danieldiggle.itch.io/sunnyside) | 16x16 top down farming, village, buildings, interiors and animations | Free, no redistribution |
-| [Super Pixel Cave Tileset](https://untiedgames.itch.io/super-pixel-cave-tileset) | 16-bit style underground cave and mine tileset | Check page |
+| [Super Pixel Cave Tileset](https://untiedgames.itch.io/super-pixel-cave-tileset) | 16-bit style underground cave and mine tileset, credit required | Free, no redistribution |
 | [Superpowers Asset Packs](https://github.com/sparklinlabs/superpowers-asset-packs) | Collection of 2D tilesets, environments and sprites on GitHub | CC0 |
 | [Taiga Asset Pack](https://vnitti.itch.io/taiga-asset-pack) | 16x16 taiga pine forest tiles, stone houses and mountain backgrounds | Check page |
 | [Time Fantasy Ashlands Tileset](https://finalbossblues.itch.io/ashlands-tileset) | 16-bit style volcanic and ash RPG terrain tiles | Free, no redistribution |
 | [Time Fantasy Atlantis Tileset](https://finalbossblues.itch.io/atlantis-tileset) | 16-bit style underwater ruins and reef RPG tiles | Free, no redistribution |
-| [Tiny Wonder Forest](https://butterymilk.itch.io/tiny-wonder-forest) | 16x16 top down forest tiles, houses and seasonal variations (free version) | Check page |
+| [Tiny Wonder Forest](https://butterymilk.itch.io/tiny-wonder-forest) | 16x16 top down forest tiles, houses and seasonal variations (free version) | Free, no redistribution |
 | [Top-Down Adventure Pack](https://o-lobster.itch.io/adventure-pack) | 16x16 top down adventure tiles, traps, hero and enemies | CC BY |
 | [Urizen 1Bit Tileset](https://vurmux.itch.io/urizen-onebit-tileset) | Over 5500 monochrome 12x12 tiles for fantasy, modern and sci-fi | CC0 |
 | [Warped City](https://ansimuz.itch.io/warped-city) | Cyberpunk city tiles, parallax backgrounds and sprites | CC0 |
@@ -315,16 +315,16 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 |---|---|---|
 | [Pixel Art Effect Pack](https://codemanu.itch.io/pixelart-effect-pack) | Explosions, hits, magic and smoke | CC BY |
 | [Kenney Particle Pack](https://kenney.nl/assets/particle-pack) | Particle textures for engines | CC0 |
-| [Pimen](https://pimen.itch.io) | Animated pixel spell and skill effects | Check page |
+| [Pimen](https://pimen.itch.io) | Animated pixel spell and skill effects | Free, no redistribution |
 | [BDragon1727](https://bdragon1727.itch.io) | Pixel effects, icons and UI | Check page |
-| [2D Pixel-Art Spell/Magic FX](https://ppeldo.itch.io/2d-pixel-art-game-spellmagic-fx) | Animated pixel magic and spell spritesheets with Aseprite files | Check page |
+| [2D Pixel-Art Spell/Magic FX](https://ppeldo.itch.io/2d-pixel-art-game-spellmagic-fx) | Animated pixel magic and spell spritesheets with Aseprite files | Free, no redistribution |
 | [32x32 Explosion](https://opengameart.org/content/32x32-explosion) | 32x32 pixel explosion spritesheet | CC0 |
 | [Ansimuz Explosion Animations Pack](https://ansimuz.itch.io/explosion-animations-pack) | Animated pixel explosion sprite sheets | CC0 |
 | [Explosion (Cuzco)](https://opengameart.org/content/explosion) | Pre-rendered explosion animation frames | CC0 |
 | [Explosion Effects and More](https://opengameart.org/content/explosion-effects-and-more) | Animated explosions and impact sprite sheets | CC0 |
 | [Explosion Set 1 (M484 Games)](https://opengameart.org/content/explosion-set-1-m484-games) | Retro arcade explosion sprite sheets | CC0 |
 | [Fireball Spell](https://opengameart.org/content/fireball-spell) | Animated fireball projectile and impact sprites | CC BY |
-| [Five Free Pixel Explosions](https://untiedgames.itch.io/five-free-pixel-explosions) | Five animated pixel explosion sprite sheets by unTied Games | Check page |
+| [Five Free Pixel Explosions](https://untiedgames.itch.io/five-free-pixel-explosions) | Five animated pixel explosion sprite sheets by unTied Games, credit required | Free, no redistribution |
 | [Foozle Pixel Magic Effects](https://foozlecc.itch.io/pixel-magic-effects) | Animated pixel fireballs, portals, wind and elemental spells | CC0 |
 | [Free Pixel FX for Jams](https://skulitom.itch.io/free-pixel-fx-and-sounds-for-jams) | Pixel fire, smoke and elemental sprite sheets | CC0 |
 | [Frostwindz Fire Explosions](https://frostwindz.itch.io/pixel-art-vfx-fire-explosions-free-version) | Animated pixel fire blasts and explosion sprites | Free, no redistribution |
@@ -334,13 +334,13 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Kenney Splat Pack](https://kenney.nl/assets/splat-pack) | Paint, mud and liquid splash sprites | CC0 |
 | [Lightning Shock Spell](https://opengameart.org/content/lightning-shock-spell) | Animated lightning bolt and shock effect frames | CC BY |
 | [Magic Missiles](https://opengameart.org/content/magic-missiles) | Animated magic projectile sprites | CC BY |
-| [NYKNCK](https://nyknck.itch.io) | Animated pixel hit, fire, wind and magic effect sprites | Check page |
+| [NYKNCK](https://nyknck.itch.io) | Animated pixel hit, fire, wind and magic effect sprites, credit required | Free, no redistribution |
 | [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry) | Pixel explosions, slashes, spells and hit effects with JSON data | CC0 |
 | [Smoke Aura](https://opengameart.org/content/smoke-aura) | Animated smoke ring and aura spritesheet | CC0 |
 | [Spellspark Free](https://khurdbeen.itch.io/spellspark-free) | 12 pixel combat effects including slashes, hits, lightning and fireballs | CC0 |
 | [Stealthix Animated Effects](https://stealthix.itch.io/animated-effects) | Pixel art hit, smoke and action effect sprites | Free, no redistribution |
 | [Stealthix Animated Fires](https://stealthix.itch.io/animated-fires) | Looping pixel art fire and flame animations | CC0 |
-| [Super Pixel Effects Mini Pack 1](https://untiedgames.itch.io/super-pixel-effects-mini-pack-1) | Animated pixel explosions, smoke and impact effects | Check page |
+| [Super Pixel Effects Mini Pack 1](https://untiedgames.itch.io/super-pixel-effects-mini-pack-1) | Animated pixel explosions, smoke and impact effects, credit required | Free, no redistribution |
 | [XYEzawr](https://xyezawr.itch.io) | Over 20 free pixel effect packs for fire, explosions, blood and magic | Free, no redistribution |
 | [pixelfx.io](https://pixelfx.io/) | Animated pixel art effects with recoloring and sprite sheet export | Free |
 
@@ -383,7 +383,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Pixel Mart](https://ghostpixxells.itch.io/pixel-mart) | 32x32 pixel grocery, snack and shop item icons | CC0 |
 | [Pixel Potions Pack (Free Samples)](https://pixelcampgames.itch.io/pixel-potions-pack-free-samples) | Pixel art potion bottles and flasks | Free, no redistribution |
 | [Pocket Inventory Player UI](https://humblepixel.itch.io/pocket-inventory-series-5-player-status) | Pixel HUD status bars, hearts and inventory UI | Free, no redistribution |
-| [Prinbles](https://prinbles.itch.io) | Flat and cartoon GUI kits and button packs | Check page |
+| [Prinbles](https://prinbles.itch.io) | Flat and cartoon GUI kits and button packs | Free, no redistribution |
 | [Roguelike/RPG Items](https://opengameart.org/content/roguelikerpg-items) | Pixel art weapons, potions, scrolls and dungeon loot | CC BY-SA, credit required |
 | [RPG Game UI](https://opengameart.org/content/rpg-game-ui) | Fantasy HUD panels, bars and inventory frames | CC0 |
 | [RPG GUI Construction Kit](https://opengameart.org/content/rpg-gui-construction-kit-v10) | Stone and wood RPG panels, frames, bars and buttons | CC BY |
@@ -391,8 +391,8 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Simple Pixel Cursors](https://gabl18.itch.io/simple-pixel-cursors) | Light and dark pixel mouse pointers in CUR and ANI formats | CC0 |
 | [Sprout Lands UI Pack](https://cupnooble.itch.io/sprout-lands-ui-pack) | Cozy pixel menu frames, buttons, sliders and icons | Free, non-commercial |
 | [ToffeeCraft](https://toffeecraft.itch.io) | Cozy, retro and fantasy pixel UI kits and buttons | Check page |
-| [Wenrexa](https://wenrexa.itch.io) | Sci-fi, minimal and casual game UI kits and icons | Check page |
-| [2D Cartoon Mobile Game UI Pack](https://graphicburger.com/mobile-game-gui/) | Layered PSD of cartoon buttons, panels and icons | Check page |
+| [Wenrexa](https://wenrexa.itch.io) | Sci-fi, minimal and casual game UI kits and icons | Varies |
+| [2D Cartoon Mobile Game UI Pack](https://graphicburger.com/mobile-game-gui/) | Layered PSD of cartoon buttons, panels and icons | Free, no redistribution |
 | [420 Pixel Art Icons for RPGs](https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453) | Item, weapon and skill icons for RPGs | Check page |
 | [Controller and Keyboard Prompts](https://thoseawesomeguys.com/prompts/) | Button prompts for Xbox, PlayStation, Switch, Steam Deck and keyboard | CC0 |
 | [Google Material Icons](https://fonts.google.com/icons) | Thousands of clean interface icons as SVG, PNG and font | Free |
@@ -411,11 +411,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Poly Haven models](https://polyhaven.com/models) | Photoreal scanned props | CC0 |
 | [Poly Pizza](https://poly.pizza) | Low poly model search | CC0 or CC BY, per model |
 | [Sketchfab free models](https://sketchfab.com/features/free-3d-models) | Huge searchable 3D model library | Varies |
-| [Mixamo](https://www.mixamo.com) | Free rigging and motion capture animations for 3D characters | Check page |
+| [Mixamo](https://www.mixamo.com) | Free rigging and motion capture animations for 3D characters | Free |
 | [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) | Human motion capture clips from Ohio State University | CC BY |
 | [Ace Spectre](https://ace-spectre.itch.io) | PS1-style low poly weapons, trains and rural house prefabs | Check page |
-| [AlmsyONE](https://almsyone.itch.io) | Low poly dungeon, medieval village, western and sci-fi kits | Check page |
-| [Amano007](https://amano007.itch.io) | Free low poly and PSX samplers for interiors, taverns and roadside stops | Check page |
+| [AlmsyONE](https://almsyone.itch.io) | Low poly dungeon, medieval village, western and sci-fi kits | Free, no redistribution |
+| [Amano007](https://amano007.itch.io) | Free low poly and PSX samplers for interiors, taverns and roadside stops | Free, no redistribution |
 | [AssetHunts](https://assethunts.itch.io) | Free modular 3D prototyping kits and stylized game props | Check page |
 | [Avramania](https://avramania.itch.io) | Low poly medieval, dungeon, ruins, food and market prop packs | CC0 |
 | [Bandai Namco Research Motion Dataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset) | Stylized and everyday human motion capture clips in BVH format | Free, non-commercial |
@@ -437,14 +437,14 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Gobkit](https://gobkit.itch.io) | Rigged and animated low poly characters, animals and dinosaurs | CC0 |
 | [Gravy Assets](https://gravyassets.itch.io) | Low poly nature kits, PSX trees, grass and horror props | Free, no redistribution |
 | [Jinvira](https://jinvira.itch.io) | Free low poly rock, tree and Unreal character animation samples | Check page |
-| [Kenney 3D assets](https://kenney.nl/assets/category:3D) | Modular low poly kits for cities, nature, cars, space and dungeons | Check page |
+| [Kenney 3D assets](https://kenney.nl/assets/category:3D) | Modular low poly kits for cities, nature, cars, space and dungeons | CC0 |
 | [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) | Reference glTF and GLB 3D models with PBR materials | Varies |
 | [KinemIQ Studio](https://kinemiq.app) | Browser library of game-ready humanoid animations in FBX, GLB and BVH | Varies |
 | [LIFTLINE Frames: Pack 01](https://gallaex253.itch.io/liftline-frames-pack-01) | 4 rigged and textured mech characters in GLB and FBX | CC BY |
 | [Low Poly People](https://davidjalbert.itch.io/low-poly-people) | 18 rigged low poly humanoid characters by David Jalbert | CC BY |
 | [Lowbit Lab](https://lowbitlab.itch.io) | Free PSX horror NPC, house and environment samplers | Free, no redistribution |
 | [Monogon](https://monogon.itch.io) | Voxel towns, dungeons, robots, spaceships and vehicles by Max Parata | Check page |
-| [NaiveGoblin](https://naivegoblin.itch.io) | Low poly winter, western town and modular environment kits | Check page |
+| [NaiveGoblin](https://naivegoblin.itch.io) | Low poly winter, western town and modular environment kits | Varies |
 | [NASA 3D Resources](https://science.nasa.gov/3d-resources/) | Official 3D models of spacecraft, rovers, satellites and planets | Check page |
 | [Orvakoz](https://orvakoz.itch.io) | Low poly modular fishing village and nature environment kits | CC0 |
 | [Polyfork Catalog](https://github.com/lucas-martinic/polyfork-catalog) | Low poly GLB 3D model catalog for web and game engines | CC BY |
@@ -458,11 +458,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [The Base Mesh](https://www.thebasemesh.com) | Clean base meshes of people, animals, props and vehicles | CC0 |
 | [The Fool's Foundry](https://the-fools-foundry.itch.io) | Modular low poly medieval tavern and village kits | CC0 |
 | [Tiny Treats](https://tinytreats.itch.io) | Stylized low poly interiors, furniture, cafes and food props | Check page |
-| [Vuena](https://vuena.itch.io) | Free low poly and PBR samplers for animals, interiors and props | Check page |
+| [Vuena](https://vuena.itch.io) | Free low poly and PBR samplers for animals, interiors and props | Varies |
 | [WillowBoxArt](https://willowboxart.itch.io) | Stylized toon modular props, kitchen and seasonal 3D samples | Check page |
 | [Zsky](https://zsky2000.itch.io) | Low poly medieval villages, RPG props, animals, food and weapons | CC BY |
 | [Blender 3D models](https://www.blender-models.com/) | Community Blender models and effects | Varies |
-| [Free Character Animations (rancidmilk)](https://rancidmilk.itch.io/free-character-animations) | 2,000+ humanoid motion capture animations | Check page |
+| [Free Character Animations (rancidmilk)](https://rancidmilk.itch.io/free-character-animations) | 2,000+ humanoid motion capture animations, not for resale | Free |
 | [SceneCrate](https://scenecrate.com/free-3d-game-assets) | Walkable 3D scenes with buildings, terrain and props as GLB | CC0 |
 | [Kenney Castle Kit](https://kenney.nl/assets/castle-kit) | Modular low poly castle walls, towers and siege weapons | CC0 |
 | [Kenney Food Kit](https://kenney.nl/assets/food-kit) | Low poly food, drinks and kitchen items | CC0 |
@@ -472,6 +472,19 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Kenney Platformer Kit](https://kenney.nl/assets/platformer-kit) | Low poly platforms, hazards, coins and characters | CC0 |
 | [Kenney Racing Kit](https://kenney.nl/assets/racing-kit) | Low poly race track pieces, cars and scenery | CC0 |
 | [Kenney Space Kit](https://kenney.nl/assets/space-kit) | Low poly space base parts, rockets and astronauts | CC0 |
+| [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) | 120+ humanoid animations on one universal rig | CC0 |
+| [Quaternius Universal Animation Library 2](https://quaternius.com/packs/universalanimationlibrary2.html) | 130+ more humanoid animations on the same rig | CC0 |
+| [Quaternius Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html) | 6 rigged base characters, male and female, in three proportions | CC0 |
+| [Quaternius Ultimate Animated Characters](https://quaternius.com/packs/ultimatedanimatedcharacter.html) | 50+ low poly animated characters | CC0 |
+| [Quaternius Ultimate Monsters](https://quaternius.com/packs/ultimatemonsters.html) | 50 low poly animated monsters | CC0 |
+| [Quaternius Ultimate Animated Animals](https://quaternius.com/packs/ultimateanimatedanimals.html) | 12 low poly animals with 12+ animations each | CC0 |
+| [KayKit Adventurers](https://kaylousberg.itch.io/kaykit-adventurers) | 5 rigged low poly fantasy heroes with weapons | CC0 |
+| [KayKit Character Animations](https://kaylousberg.itch.io/kaykit-character-animations) | 150+ humanoid animations for low poly characters | CC0 |
+| [Kenney Blocky Characters](https://kenney.nl/assets/blocky-characters) | 20 animated blocky low poly characters | CC0 |
+| [Kenney Mini Characters](https://kenney.nl/assets/mini-characters) | Small animated low poly people and accessories | CC0 |
+| [Kenney Animated Characters: Protagonists](https://kenney.nl/assets/animated-characters-protagonists) | Rigged low poly heroes with animations | CC0 |
+| [Kenney Animated Characters: Survivors](https://kenney.nl/assets/animated-characters-survivors) | Rigged low poly survivors with animations | CC0 |
+| [100STYLE Dataset](https://zenodo.org/records/8127870) | Motion capture of walking and running in 100 styles | CC BY |
 
 ## Textures and HDRIs
 
@@ -484,10 +497,10 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [3DTextures.me](https://3dtextures.me) | Seamless PBR materials | CC0 |
 | [3DAssets.one](https://3dassets.one) | Search engine indexing free PBR textures, HDRIs and models across sites | Varies |
 | [Crunch PSX Free](https://khurdbeen.itch.io/crunch-psx-free) | 10 tileable 64px and 128px PS1-style textures | CC0 |
-| [FreePBR](https://freepbr.com) | Seamless PBR texture sets for game engines | Check page |
+| [FreePBR](https://freepbr.com) | Seamless PBR texture sets for game engines | Free, non-commercial |
 | [FreeStylized](https://freestylized.com) | Hand-painted stylized PBR materials, textures and skyboxes | Check page |
 | [HDRI-Skies](https://hdri-skies.com/free-hdri/) | Panoramic 360 HDRI sky maps, free section | Free, no redistribution |
-| [HDRMaps Freebies](https://hdrmaps.com/freebies/) | High-resolution EXR HDRI skies and environment maps | Check page |
+| [HDRMaps Freebies](https://hdrmaps.com/freebies/) | High-resolution EXR HDRI skies and environment maps | Free, no redistribution |
 | [Kenney Prototype Textures](https://kenney.nl/assets/prototype-textures) | Over 75 grid textures for 3D level greyboxing and blockouts | CC0 |
 | [LazyTextures](https://lazytextures.com) | Seamless PBR materials and environment textures | CC0 |
 | [Little Martian](https://little-martian.itch.io) | Retro low-resolution texture packs for PS1-style 3D projects | Check page |
@@ -505,7 +518,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [TextureBox](https://texturebox.com) | Seamless PBR materials, free account and credit required | Check page |
 | [TextureCan](https://www.texturecan.com) | Seamless 4K PBR materials and procedural textures | Check page |
 | [Textures.com](https://www.textures.com) | Large PBR and photo texture library with free daily credits | Check page |
-| [Yughues (Nobiax) on OpenGameArt](https://opengameart.org/users/yughues) | Large archive of seamless PBR surface textures and 3D foliage | Check page |
+| [Yughues (Nobiax) on OpenGameArt](https://opengameart.org/users/yughues) | Large archive of seamless PBR surface textures and 3D foliage | Varies |
 | [3DTexel](https://3dtexel.com/free-library/) | Handmade PBR materials, HDRIs, decals and models | CC0 |
 | [CC0 Materials](https://cc0materials.com) | PBR textures up to 4K with OpenGL and DirectX normal maps | CC0 |
 | [TextureKing](https://www.textureking.com/) | Free stock textures of stone, wood, metal and more | Check page |
@@ -526,17 +539,17 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Pixabay sound effects](https://pixabay.com/sound-effects/) | Large sound library | Free, no redistribution |
 | [Universal UI Soundpack](https://ellr.itch.io/universal-ui-soundpack) | Menu and interface sounds | CC BY |
 | [Retro Sounds](https://dagurasusk.itch.io/retrosounds) | Retro game sound effects | CC BY |
-| [FilmCow SFX](https://filmcow.itch.io/filmcow-sfx) | Big general sound effects library | Check page |
-| [Shapeforms Free SFX](https://shapeforms.itch.io/shapeforms-audio-free-sfx) | Sci-fi, UI and impact sounds | Check page |
-| [8-bit and 16-bit SFX](https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack) | Short retro sound pack | Check page |
-| [Zapsplat](https://www.zapsplat.com) | Large sound library, free account | Check page |
+| [FilmCow SFX](https://filmcow.itch.io/filmcow-sfx) | Big general sound effects library | Free |
+| [Shapeforms Free SFX](https://shapeforms.itch.io/shapeforms-audio-free-sfx) | Sci-fi, UI and impact sounds | Free |
+| [8-bit and 16-bit SFX](https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack) | Short retro sound pack | Free |
+| [Zapsplat](https://www.zapsplat.com) | Large sound library, free account, credit required on the free plan | Free, no redistribution |
 | [10 8-Bit Coin Sounds](https://opengameart.org/content/10-8bit-coin-sounds) | Retro 8-bit coin and collectible chimes by Luke.RUSTLTD | CC0 |
 | [100 CC0 Metal and Wood SFX](https://opengameart.org/content/100-cc0-metal-and-wood-sfx) | 100 metallic and wooden hits, clangs and foley by rubberduck | CC0 |
 | [100 CC0 SFX](https://opengameart.org/content/100-cc0-sfx) | 100 general game sound effects by rubberduck | CC0 |
 | [100 CC0 SFX #2](https://opengameart.org/content/100-cc0-sfx-2) | Second collection of 100 general game sounds by rubberduck | CC0 |
 | [100+ Game Sound Effects](https://opengameart.org/content/100-plus-game-sound-effects-wavoggm4a) | General arcade, action and platformer sounds by Damaged Panda | CC BY |
 | [11 Male Human Pain and Death Sounds](https://opengameart.org/content/11-male-human-paindeath-sounds) | Male character hurt, grunt and death vocalizations | CC BY |
-| [20 Sword Sound Effects (Attacks and Clashes)](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) | Sword swings, blade clashes and metallic hits by StarNinjas | Check page |
+| [20 Sword Sound Effects (Attacks and Clashes)](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) | Sword swings, blade clashes and metallic hits by StarNinjas | CC0 |
 | [35 Wooden Cracks, Hits and Destructions](https://opengameart.org/content/35-wooden-crackshitsdestructions) | Wood impacts, splinters and breaking foley by independent.nu | CC0 |
 | [50 CC0 Retro Synth SFX](https://opengameart.org/content/50-cc0-retro-synth-sfx) | 50 retro synth and arcade sound effects by rubberduck | CC0 |
 | [50 CC0 Sci-Fi SFX](https://opengameart.org/content/50-cc0-sci-fi-sfx) | 50 sci-fi lasers, engines and futuristic sounds by rubberduck | CC0 |
@@ -549,7 +562,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [99Sounds](https://99sounds.org/) | Curated sci-fi, cinematic, foley and ambient sound design packs | Free, no redistribution |
 | [Adobe Audition Sound Effects](https://www.adobe.com/products/audition/offers/AdobeAuditionDLCSFX.html) | Thousands of uncompressed WAV foley, footsteps, ambience and UI sounds | Free, no redistribution |
 | [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) | Over 33,000 archive field recordings and everyday sound effects | Free, non-commercial |
-| [BigSoundBank](https://bigsoundbank.com/) | Foley, nature, animals, vehicles and everyday sound recordings | Check page |
+| [BigSoundBank](https://bigsoundbank.com/) | Foley, nature, animals, vehicles and everyday sound recordings | CC0 |
 | [blip8 sounds](https://sindriax.itch.io/blip8-sounds) | 181 synthesized 8-bit chiptune sound effects | CC0 |
 | [Cici Fyre Bright Female Voice Clips](https://cicifyre.itch.io/free-voice-clips-pack-bright-female) | Bright female character voice reactions, laughs and greetings | CC0 |
 | [Cici Fyre RPG Voice Starter Pack](https://cicifyre.itch.io/rpg-voice-starter-pack) | RPG combat grunts, magic chants and vocal cues | CC0 |
@@ -558,7 +571,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Fantasy Sound Effects Library](https://opengameart.org/content/fantasy-sound-effects-library) | Fantasy spells, creatures, traps and RPG sounds by Little Robot Sound Factory | CC BY |
 | [Fantozzi's Footsteps (Grass, Sand, Stone)](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone) | Outdoor footstep recordings on grass, sand and stone | CC0 |
 | [Footsteps on Different Surfaces](https://opengameart.org/content/footsteps-on-different-surfaces) | Walking and running footsteps across wood, gravel, stone and dirt | CC BY |
-| [Free To Use Sounds](https://www.freetousesounds.com/) | Field recordings, cityscapes and nature ambiences (selected free packs) | Check page |
+| [Free To Use Sounds](https://www.freetousesounds.com/) | Field recordings, cityscapes and nature ambiences (selected free packs) | Free, no redistribution |
 | [GameSounds.xyz](https://gamesounds.xyz/) | Searchable browser for Sonniss GDC and other royalty-free game sound packs | Varies |
 | [Ghosthack Free Sample Packs](https://www.ghosthack.de/free_sample_packs/) | Free cinematic impacts, risers, foley and sci-fi sound packs | Free, no redistribution |
 | [Horror Sound Effects Library](https://opengameart.org/content/horror-sound-effects-library) | Eerie stingers, drones and horror foley by Little Robot Sound Factory | CC BY |
@@ -566,13 +579,13 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Hove Audio Lightning Magic SFX (Free)](https://hoveaudio.itch.io/lightning-magic-sound-effects-pack-free-version) | Electric spell casts, thunder cracks and magic zaps | Check page |
 | [Hove Audio Sword Combat SFX (Free)](https://hoveaudio.itch.io/sword-combat-sound-effects-pack-free-version) | Sword swings, blade clashes and melee hit sound effects | Check page |
 | [Interface Sounds Starter Pack](https://opengameart.org/content/interface-sounds-starter-pack) | Menu clicks, switches and interface cues by p0ss | CC BY-SA, credit required |
-| [Inventory Sound Effects](https://opengameart.org/content/inventory-sound-effects) | Coins, potions, armor, bags and item handling sounds by artisticdude | Check page |
+| [Inventory Sound Effects](https://opengameart.org/content/inventory-sound-effects) | Coins, potions, armor, bags and item handling sounds by artisticdude | CC BY |
 | [Krotos Free Sound Effects](https://www.krotosaudio.com/free-krotos-sound-effects/) | Free cinematic, weapon and monster sound packs (newsletter signup) | Free, no redistribution |
 | [Lasers and Beams](https://opengameart.org/content/lasers-and-beams) | Sci-fi laser shots and energy beam sounds by Rawdanitsu | CC0 |
 | [Level Up, Power Up, Coin Get (13 Sounds)](https://opengameart.org/content/level-up-power-up-coin-get-13-sounds) | Short pickup, coin and power-up jingles | CC0 |
 | [Library of Game Sounds](https://opengameart.org/content/library-of-game-sounds) | Community compiled collection of general game sound effects | Varies |
 | [Magic SFX: Spells, Sparkles, Teleports & Portals](https://qvantor.itch.io/magic-sfx-spells-sparkles-teleports-portals) | 21 synthesized magic spells, sparkles and teleport sounds | CC0 |
-| [Mayra Free Footsteps Sound Effects](https://mayragandra.itch.io/free-footsteps-sound-effects) | Footstep foley across common indoor and outdoor surfaces | Check page |
+| [Mayra Free Footsteps Sound Effects](https://mayragandra.itch.io/free-footsteps-sound-effects) | Footstep foley across common indoor and outdoor surfaces | Free |
 | [Monster Sound Effects 2](https://opengameart.org/content/monster-sound-effects-2) | Additional monster growls, screeches and vocalizations by Ogrebane | CC0 |
 | [Monster Sound Pack Volume 1](https://opengameart.org/content/monster-sound-pack-volume-1) | Monster roars, growls and attack sounds by Ogrebane | CC0 |
 | [NASA on SoundCloud](https://soundcloud.com/nasa) | Downloadable spaceflight, launch and mission audio clips | Check page |
@@ -597,7 +610,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Soundly](https://getsoundly.com/) | Sound effects desktop browser with a free cloud library | Free, no redistribution |
 | [Spell Sounds Starter Pack](https://opengameart.org/content/spell-sounds-starter-pack) | Fantasy spell casts and magical impacts by p0ss | CC BY-SA, credit required |
 | [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack) | Melee weapon swings and air whooshes by artisticdude | CC0 |
-| [Sword Fighter SFX Vol. 1](https://crevient.itch.io/sfx-focus-package-vol1-sword-fighter) | Sword slashes, parries, guards and fighter footsteps | Check page |
+| [Sword Fighter SFX Vol. 1](https://crevient.itch.io/sfx-focus-package-vol1-sword-fighter) | Sword slashes, parries, guards and fighter footsteps | Free |
 | [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) | Recorded gunshots, reloads and firearm mechanical foley | CC0 |
 | [Tim Beek Casual SoundFX Pack](https://timbeek.itch.io/casual-soundfx-pack) | Casual and puzzle game clicks, pops, chimes and rewards | CC BY |
 | [TomMusic Free Fantasy 200 SFX Pack](https://tommusic.itch.io/free-fantasy-200-sfx-pack) | 200 fantasy combat, magic, foley and RPG sound effects | Free, no redistribution |
@@ -609,7 +622,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Signature Sounds](https://signaturesounds.org) | 50+ sound packs: foley, impacts, ambience and more | CC0 |
 | [8-Bit Arcade SFX Free Lite](https://yetiancai.itch.io/8-bit-arcade-sfx-free-lite-24-sounds) | 24 synthesized 8-bit sounds: coins, jumps, lasers, jingles | Free |
 | [Circuit UI SFX Free Sample](https://secondwindmc.github.io/circuit-ui-sfx.html) | 12 retro UI sound effects in WAV | CC0 |
-| [DailySounds](https://dailysounds.org/) | Searchable sound effects with browser previews | Check page |
+| [DailySounds](https://dailysounds.org/) | Searchable sound effects with browser previews | Free, no redistribution |
 | [Kenney Impact Sounds](https://kenney.nl/assets/impact-sounds) | Hits and footsteps on wood, metal, glass and more | CC0 |
 | [Kenney RPG Audio](https://kenney.nl/assets/rpg-audio) | Doors, books, coins, knives and cloth for RPGs | CC0 |
 | [Kenney Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds) | Lasers, engines, force fields and explosions | CC0 |
@@ -619,7 +632,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | Name | What | License |
 |---|---|---|
 | [Music Loop Bundle (Abstraction)](https://tallbeard.itch.io/music-loop-bundle) | Dozens of loopable game tracks | CC0 |
-| [Soundimage (Eric Matyas)](https://soundimage.org) | Hundreds of game tracks and loops | Check page |
+| [Soundimage (Eric Matyas)](https://soundimage.org) | Hundreds of game tracks and loops, credit required | Free |
 | [OpenGameArt music](https://opengameart.org) | Community game music | Varies |
 | [Incompetech (Kevin MacLeod)](https://incompetech.com/music/royalty-free/) | Hundreds of tracks in every mood | CC BY |
 | [Free Music Archive](https://freemusicarchive.org) | Large library of free music | Varies |
@@ -640,7 +653,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [DavidKBD](https://davidkbd.itch.io) | Synthwave, metal, dungeon and cosmic game music packs | CC BY |
 | [Eric Skiff: Resistor Anthems](https://ericskiff.com/music/) | Upbeat 8-bit chiptune tracks for retro games | CC BY |
 | [Free Stock Music](https://www.free-stock-music.com) | Curated library of Creative Commons tracks by independent composers | Varies |
-| [Helton Yan](https://heltonyan.itch.io) | Sci-fi horror, dark ambient and pixel RPG music packs | Check page |
+| [Helton Yan](https://heltonyan.itch.io) | Sci-fi horror, dark ambient and pixel RPG music packs | CC BY |
 | [High Quality 16-bit RPG Music](https://hydrogene.itch.io/high-quality-16-bit-music) | Twenty-eight SNES-style RPG tracks by HydroGene | CC0 |
 | [JDSherbert](https://jdsherbert.itch.io) | Ambient, minigame and nostalgia game music packs | Check page |
 | [Kenney Music Jingles](https://kenney.nl/assets/music-jingles) | Short musical stingers and jingles for game events and menus | CC0 |
@@ -668,6 +681,13 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [CC Hound](https://cchound.com) | Curated Creative Commons music, filterable by mood and genre | Varies |
 | [Free Loop Project](https://sleepfacingwest.com/) | Free music loops for games | Check page |
 | [Purple Planet](https://www.purple-planet.com/) | Royalty free music tracks by mood | Check page |
+| [Town Theme RPG](https://opengameart.org/content/town-theme-rpg) | Harp and recorder town theme by cynicmusic | CC0 |
+| [Battle Theme A](https://opengameart.org/content/battle-theme-a) | Orchestral RPG battle theme by cynicmusic | CC0 |
+| [Boss Battle Music](https://opengameart.org/content/boss-battle-music) | Epic orchestral boss fight loop | CC0 |
+| [Dark Ambiences](https://opengameart.org/content/dark-ambiences) | Five dark ambient background tracks | CC0 |
+| [JRPG Collection](https://opengameart.org/content/jrpg-collection) | Set of tracks in the style of old JRPGs | CC BY |
+| [Platformer Game Music Pack](https://opengameart.org/content/platformer-game-music-pack) | Music for a side view platformer | CC BY |
+| [Free RPG Music Pack (Shononoki)](https://svl.itch.io/rpg-music-pack-svl) | RPG music for commercial and non-commercial projects | Free |
 
 ## Fonts
 
@@ -689,11 +709,11 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Font Squirrel](https://www.fontsquirrel.com/) | Curated directory of free commercial-use fonts | Varies |
 | [Fontshare](https://www.fontshare.com/) | Free display and body typefaces for commercial projects | Free, no redistribution |
 | [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) | Multilingual pixel font in 8px, 10px and 12px sizes | Free |
-| [Humble Fonts (Free)](https://somepx.itch.io/humble-fonts-free) | Free sampler of RPG pixel fonts by somepx | Check page |
+| [Humble Fonts (Free)](https://somepx.itch.io/humble-fonts-free) | Free sampler of RPG pixel fonts by somepx | Free, no redistribution |
 | [Kenney Fonts](https://kenney.nl/assets/kenney-fonts) | Pixel and bold display fonts for game UIs | CC0 |
 | [LanaPixel](https://opengameart.org/content/lanapixel-localization-friendly-pixel-font) | Localization-friendly pixel font covering Latin, Cyrillic and CJK | CC BY |
-| [m3x6](https://managore.itch.io/m3x6) | Compact pixel font for low-resolution games | Check page |
-| [m6x11](https://managore.itch.io/m6x11) | Chunky readable pixel font for menus and dialogue | Check page |
+| [m3x6](https://managore.itch.io/m3x6) | Compact pixel font for low-resolution games, credit required | Free |
+| [m6x11](https://managore.itch.io/m6x11) | Chunky readable pixel font for menus and dialogue, credit required | Free |
 | [Monocraft](https://github.com/IdreesInc/Monocraft) | Blocky pixel monospace font | Free |
 | [NB Pixel Font Bundle](https://nimblebeastscollective.itch.io/nb-pixel-font-bundle) | 20 pixel fonts with built-in game icon glyphs | CC0 |
 | [NB Pixel Font Bundle 2](https://nimblebeastscollective.itch.io/nb-pixel-font-bundle-2) | Second bundle of 20 public domain pixel fonts | CC0 |
@@ -709,6 +729,24 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [V3X3D](https://v3x3d.itch.io) | Fantasy, retro and micro pixel font packs | Check page |
 | [Velvetyne Type Foundry](https://velvetyne.fr/) | Open source display and stylized typefaces | Varies |
 | [Bitmap Fonts (ianhan)](https://github.com/ianhan/BitmapFonts) | Bitmap fonts collected from demoscene archives | Check page |
+| [Pixelify Sans](https://github.com/eifetx/Pixelify-Sans) | Retro pixel display font, OFL license | Free |
+| [Silkscreen](https://github.com/googlefonts/silkscreen) | Classic small pixel font by Jason Kottke, OFL license | Free |
+| [Jersey](https://github.com/scfried/soft-type-jersey) | Pixel display family in the style of sports jerseys, OFL license | Free |
+| [Tiny5](https://github.com/Gissio/font_tiny5) | 5-pixel high font for very small text, OFL license | Free |
+| [Handjet](https://github.com/rosettatype/handjet) | Variable font drawn from dots and other shapes, OFL license | Free |
+| [Kode Mono](https://github.com/isaozler/kode-mono) | Techno style monospace font, OFL license | Free |
+| [Galmuri](https://github.com/quiple/galmuri) | Pixel fonts inspired by the Nintendo DS, with Korean, OFL license | Free |
+| [DotGothic16](https://github.com/fontworks-fonts/DotGothic16) | 16-pixel Japanese pixel font, OFL license | Free |
+| [Bitcount](https://github.com/petrvanblokland/TYPETR-Bitcount) | Variable pixel font family, OFL license | Free |
+| [Home Computer Fonts](https://github.com/jenskutilek/homecomputer-fonts) | Variable fonts based on the Commodore 64 and Amiga, OFL license | Free |
+| [Spleen](https://github.com/fcambus/spleen) | Monospace bitmap font in many sizes, BSD license | Free |
+| [Scientifica](https://github.com/oppiliappan/scientifica) | Tall and condensed bitmap font, OFL license | Free |
+| [Pixeloid](https://ggbot.itch.io/pixeloid-font) | Pixel font family by GGBotNet, OFL license | Free |
+| [Kaph](https://ggbot.itch.io/kaph-font) | Display font by GGBotNet, OFL license | Free |
+| [DungeonFont](https://vrtxrry.itch.io/dungeonfont) | Fantasy dungeon style font by vrtxrry | CC0 |
+| [Boxy Bold](https://opengameart.org/content/boxy-bold-font) | Thick blocky bitmap font by Clint Bellanger | CC0 |
+| [Good Neighbors](https://opengameart.org/content/good-neighbors-pixel-font) | Friendly pixel font that stays readable when scaled | CC0 |
+| [Alagard and Romulus (Pix3M)](https://opengameart.org/content/pixel-fonts-by-pix3m) | Two fantasy pixel fonts | CC BY |
 
 ## Tools to make your own
 
