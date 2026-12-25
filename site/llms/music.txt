@@ -2,7 +2,7 @@
 name | license | what | page
 
 Music Loop Bundle (Abstraction) | CC0 | Dozens of loopable game tracks | https://tallbeard.itch.io/music-loop-bundle
-Soundimage (Eric Matyas) | Check page | Hundreds of game tracks and loops | https://soundimage.org
+Soundimage (Eric Matyas) | Free | Hundreds of game tracks and loops, credit required | https://soundimage.org
 OpenGameArt music | Varies | Community game music | https://opengameart.org
 Incompetech (Kevin MacLeod) | CC BY | Hundreds of tracks in every mood | https://incompetech.com/music/royalty-free/
 Free Music Archive | Varies | Large library of free music | https://freemusicarchive.org
@@ -23,7 +23,7 @@ Darren Curtis Music | CC BY | Horror, fantasy, medieval and orchestral backgroun
 DavidKBD | CC BY | Synthwave, metal, dungeon and cosmic game music packs | https://davidkbd.itch.io
 Eric Skiff: Resistor Anthems | CC BY | Upbeat 8-bit chiptune tracks for retro games | https://ericskiff.com/music/
 Free Stock Music | Varies | Curated library of Creative Commons tracks by independent composers | https://www.free-stock-music.com
-Helton Yan | Check page | Sci-fi horror, dark ambient and pixel RPG music packs | https://heltonyan.itch.io
+Helton Yan | CC BY | Sci-fi horror, dark ambient and pixel RPG music packs | https://heltonyan.itch.io
 High Quality 16-bit RPG Music | CC0 | Twenty-eight SNES-style RPG tracks by HydroGene | https://hydrogene.itch.io/high-quality-16-bit-music
 JDSherbert | Check page | Ambient, minigame and nostalgia game music packs | https://jdsherbert.itch.io
 Kenney Music Jingles | CC0 | Short musical stingers and jingles for game events and menus | https://kenney.nl/assets/music-jingles
@@ -51,3 +51,10 @@ Yogi (Tronimal) | CC BY | Game Boy music packs and sound effects in UGE and WAV 
 CC Hound | Varies | Curated Creative Commons music, filterable by mood and genre | https://cchound.com
 Free Loop Project | Check page | Free music loops for games | https://sleepfacingwest.com/
 Purple Planet | Check page | Royalty free music tracks by mood | https://www.purple-planet.com/
+Town Theme RPG | CC0 | Harp and recorder town theme by cynicmusic | https://opengameart.org/content/town-theme-rpg
+Battle Theme A | CC0 | Orchestral RPG battle theme by cynicmusic | https://opengameart.org/content/battle-theme-a
+Boss Battle Music | CC0 | Epic orchestral boss fight loop | https://opengameart.org/content/boss-battle-music
+Dark Ambiences | CC0 | Five dark ambient background tracks | https://opengameart.org/content/dark-ambiences
+JRPG Collection | CC BY | Set of tracks in the style of old JRPGs | https://opengameart.org/content/jrpg-collection
+Platformer Game Music Pack | CC BY | Music for a side view platformer | https://opengameart.org/content/platformer-game-music-pack
+Free RPG Music Pack (Shononoki) | Free | RPG music for commercial and non-commercial projects | https://svl.itch.io/rpg-music-pack-svl

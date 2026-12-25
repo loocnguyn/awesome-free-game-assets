@@ -34,8 +34,8 @@
   .btn:hover { transform:translate(-1px,-1px); box-shadow:4px 4px 0 #6b3fd1; }
   main { max-width:1240px; margin:0 auto; padding:0 20px 60px; }
   .bar { position:sticky; top:0; z-index:5; background:var(--bg); padding:14px 0; border-bottom:2px solid var(--line); }
-  .filters { display:grid; grid-template-columns:1fr 190px 170px; gap:8px; }
-  @media (max-width:640px) { .filters { grid-template-columns:1fr 1fr; } .filters input { grid-column:1 / -1; } }
+  .filters { display:grid; grid-template-columns:1fr 180px 160px 160px; gap:8px; }
+  @media (max-width:760px) { .filters { grid-template-columns:1fr 1fr; } .filters input, .filters #cats { grid-column:1 / -1; } }
   select { padding:0 12px; height:46px; background:var(--panel); border:2px solid var(--line); color:var(--gold);
            font:12px Silkscreen, monospace; outline:none; cursor:pointer; }
   select:focus { border-color:var(--gold); }
@@ -82,6 +82,7 @@
     <div class="filters">
       <input id="q" type="search" placeholder="Search" aria-label="Search assets">
       <select id="cats" aria-label="Category"></select>
+      <select id="stys" aria-label="Art style"></select>
       <select id="lics" aria-label="License"></select>
     </div>
   </div>
@@ -108,7 +109,8 @@ function cover(a) {
   return `<span class="ph" style="--c1:hsl(${h} 55% 38%);--c2:hsl(${(h + 40) % 360} 60% 22%)"><b>${esc(a.name)}</b><i>${esc(host)}</i></span>`;
 }
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-let all = [], cat = "All", lic = 0, query = "";
+const STY = ["All styles", "Pixel art", "Low poly", "Hand drawn", "Realistic"];
+let all = [], cat = "All", lic = 0, sty = 0, query = "";
 
 const SHORT = { "Big libraries": "Libraries", "2D characters and heroes": "Characters", "2D tilesets and environments": "Tilesets",
   "Effects and particles": "Effects", "Icons and UI": "Icons and UI", "3D models": "3D models", "Textures and HDRIs": "Textures",
@@ -126,13 +128,16 @@ function render() {
   const cats = ["All", ...new Set(all.map((a) => a.category))];
   fill(document.getElementById("cats"), cats.map((c) => c === "All" ? "All categories" : short(c)), cats.indexOf(cat), (i) => { cat = cats[i]; render(); });
   fill(document.getElementById("lics"), LIC.map((x) => x[0]), lic, (i) => { lic = i; render(); });
+  fill(document.getElementById("stys"), STY, sty, (i) => { sty = i; render(); });
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   const list = all.filter((a) => (cat === "All" || a.category === cat) && LIC[lic][1](a.license, a)
+    && (!sty || a.styles.includes(STY[sty]))
     && words.every((w) => `${a.name} ${a.what} ${a.category}`.toLowerCase().includes(w)));
   // Keep the filters in the address, so a search can be shared or bookmarked.
   const p = new URLSearchParams();
   if (query) p.set("q", query);
   if (cat !== "All") p.set("category", cat);
+  if (sty) p.set("style", STY[sty]);
   if (lic) p.set("license", LIC[lic][0]);
   history.replaceState(null, "", p.size ? `?${p}` : location.pathname);
   document.getElementById("count").textContent = `${list.length} of ${all.length} assets`;
@@ -160,6 +165,7 @@ fetch("assets.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
   query = p.get("q") || "";
   document.getElementById("q").value = query;
   if (all.some((a) => a.category === p.get("category"))) cat = p.get("category");
+  sty = Math.max(0, STY.indexOf(p.get("style")));
   lic = Math.max(0, LIC.findIndex((x) => x[0] === p.get("license")));
   render();
 });

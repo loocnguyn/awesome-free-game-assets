@@ -9,8 +9,8 @@ Pixel Crawler | Check page | Top down 16x16 RPG tiles and characters | https://a
 Sprout Lands | Free, non-commercial | Cozy farming tiles and characters | https://cupnooble.itch.io/sprout-lands-asset-pack
 Cozy Farm | Free, non-commercial | Farming tiles, crops and buildings | https://shubibubi.itch.io/cozy-farm
 Modern Exteriors | Check page | Large modern city top down set (free sample) | https://limezu.itch.io/modernexteriors
-Szadi art | Check page | Fantasy tilesets and props | https://szadiart.itch.io
-Free Game Assets (GUI, sprites, tiles) | Check page | Many free 2D packs | https://free-game-assets.itch.io
+Szadi art | Free, no redistribution | Fantasy tilesets and props | https://szadiart.itch.io
+Free Game Assets (GUI, sprites, tiles) | Free, no redistribution | Many free 2D packs | https://free-game-assets.itch.io
 Ultimate Space Game Mega Pack | Check page | Ships, planets, backgrounds and UI for space games | https://gamesupply.itch.io/ultimate-space-game-mega-asset-package
 Pixel Art Top Down Basic | Free, no redistribution | Clean top down grass, stone and props | https://cainos.itch.io/pixel-art-top-down-basic
 Cute Fantasy RPG | Free, non-commercial | 16x16 top down fantasy world (free version) | https://kenmi-art.itch.io/cute-fantasy-rpg
@@ -18,17 +18,17 @@ Tiny Adventure Pack | Free, no redistribution | Tiny platformer tiles, hero and 
 Mossy Cavern | Free, no redistribution | Lush cave platformer tiles and backgrounds | https://maaot.itch.io/mossy-cavern
 Free Pixel Art Forest | Check page | Layered parallax forest background | https://edermunizz.itch.io/free-pixel-art-forest
 2D Pixel Dungeon | Free, no redistribution | Dungeon tiles, props and characters | https://pixel-poem.itch.io/dungeon-assetpuck
-Dungeon Gathering | Check page | Cozy castle dungeon tiles | https://snowhex.itch.io/dungeon-gathering
+Dungeon Gathering | Free, no redistribution | Cozy castle dungeon tiles | https://snowhex.itch.io/dungeon-gathering
 Pixel Fantasy Caves | Check page | Cave tileset with background layers | https://szadiart.itch.io/pixel-fantasy-caves
 Sidescroller Forest 16x16 | Check page | Side view forest tiles and creatures | https://anokolisa.itch.io/sidescroller-pixelart-sprites-asset-pack-forest-16x16
 Gothicvania Church | Check page | Gothic church tiles and enemies | https://ansimuz.itch.io/gothicvania-church-pack
 Super Retro World Interior | Check page | Retro style house interiors | https://gif-superretroworld.itch.io/interior-pack
-Foozle | Check page | Space shooter ships, planets and tiles | https://foozlecc.itch.io
-Game Art 2D freebies | Check page | Vector platformer tiles and characters | https://www.gameart2d.com/freebies.html
+Foozle | CC0 | Space shooter ships, planets and tiles | https://foozlecc.itch.io
+Game Art 2D freebies | CC0 | Vector platformer tiles and characters | https://www.gameart2d.com/freebies.html
 Bluecarrot16 | Check page | Large LPC style RPG tiles and sprites | https://bluecarrot16.itch.io
 0x72 16x16 Industrial Tileset | CC0 | 16x16 factory and industrial platformer tiles | https://0x72.itch.io/16x16-industrial-tileset
-16 Planet Sprites | Check page | 2D planet sprites for space backgrounds by Viktor Hahn | https://opengameart.org/content/16-planet-sprites
-16x16 Indoor RPG Tileset | Check page | 16x16 house interior walls, floors, tables and furniture by Redshrike | https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline
+16 Planet Sprites | CC BY | 2D planet sprites for space backgrounds by Viktor Hahn | https://opengameart.org/content/16-planet-sprites
+16x16 Indoor RPG Tileset | CC BY | 16x16 house interior walls, floors, tables and furniture by Redshrike | https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline
 16x16 Overworld Tiles | CC BY | 16x16 top down RPG grass, water, trees and village tiles by MrBeast | https://opengameart.org/content/16x16-overworld-tiles
 16x16 Puny Dungeon Tileset | CC0 | 16x16 top down pixel art dungeon walls, floors and traps by Shade | https://opengameart.org/content/16x16-puny-dungeon-tileset
 2D Pixel Art Isometric Blocks | CC0 | Modular pixel art isometric blocks and terrain cubes | https://devilsworkshop.itch.io/isometric-pixel-blocks
@@ -42,10 +42,10 @@ Buch Dungeon Tileset | CC0 | Top down pixel art stone dungeon walls, floors and 
 Castle Tiles for RPGs | CC BY | 32x32 castle walls, banners, stone floors and furniture for top down RPGs | https://opengameart.org/content/castle-tiles-for-rpgs
 Cave Free Top Down Tileset | CC BY | Hand painted high resolution top down cave tiles and props | https://ludicarts.itch.io/cave-free-top-down-tileset
 Cavernas | CC0 | Retro 8x8 underground cave platformer tileset | https://adamatomic.itch.io/cavernas
-City Pack Top Down | Check page | Top down pixel art city buildings, roads, cars and bridges | https://nyknck.itch.io/citypackpixelart
+City Pack Top Down | Free, no redistribution | Top down pixel art city buildings, roads, cars and bridges, credit required | https://nyknck.itch.io/citypackpixelart
 Cozy Town | Free, non-commercial | 16x16 cozy village buildings, paths and interiors (free version) | https://shubibubi.itch.io/cozy-town
 DawnLike 16x16 Universal Roguelike Tileset | CC BY | 16x16 roguelike tileset using the DawnBringer 16 color palette | https://opengameart.org/content/dawnlike-16x16-universal-rogue-like-tileset-v181
-Dithart Free Sci-Fi Tileset | Check page | 32x32 top down sci-fi floors, walls and panels with Tiled map | https://dithart.itch.io/ditharts-free-sci-fi-tileset
+Dithart Free Sci-Fi Tileset | Free | 32x32 top down sci-fi floors, walls and panels with Tiled map | https://dithart.itch.io/ditharts-free-sci-fi-tileset
 Forest Lite Pixel Art Tileset | Free, no redistribution | 16x16 side view forest tiles with five layer parallax background | https://sanctumpixel.itch.io/forest-lite-pixel-art-tileset
 Free 16x16 Puny World Tileset | CC0 | 16x16 top down RPG overworld, cliffs, buildings and animated water | https://merchant-shade.itch.io/16x16-puny-world
 Free Ice Forest Platformer Tileset | CC BY | Hand painted high resolution snowy forest platformer tiles | https://ludicarts.itch.io/free-ice-forest-platformer-tileset
@@ -69,7 +69,7 @@ Liberated Pixel Cup Base Assets | CC BY-SA, credit required | 32x32 RPG terrain,
 Lost Garden Zelda Style Tiles 32x32 | CC BY | 32x32 top down RPG overworld terrain, buildings and mountains | https://opengameart.org/content/2d-lost-garden-zelda-style-tiles-resized-to-32x32-with-additions
 Lots of Free 2D Tiles and Sprites | CC BY | 32x32 fantasy RPG overworld, castle and dungeon tile sheets by Hyptosis | https://opengameart.org/content/lots-of-free-2d-tiles-and-sprites-by-hyptosis
 Mage City Arcanos | CC0 | 32x32 fantasy town, stone buildings, roofs and props by Hyptosis | https://opengameart.org/content/mage-city-arcanos
-Mana Seed Gentle Forest | Check page | 16-bit style RPG forest tileset with hills, rocks and animated water | https://seliel-the-shaper.itch.io/gentle-forest
+Mana Seed Gentle Forest | Free, no redistribution | 16-bit style RPG forest tileset with hills, rocks and animated water | https://seliel-the-shaper.itch.io/gentle-forest
 Medieval Pixel Art Asset Free | CC BY-SA, credit required | Dungeon tileset and medieval props like doors, ladders and chests | https://blackspirestudio.itch.io/medieval-pixel-art-asset-free
 Minifantasy Dungeon | Free, non-commercial | 8x8 top down dungeon tiles, props and sprites (free version) | https://krishna-palacio.itch.io/minifantasy-dungeon
 Modern Interiors | Free, non-commercial | 16x16 modern house and office interiors (free sample) | https://limezu.itch.io/moderninteriors
@@ -88,12 +88,12 @@ Seamless Space Backgrounds | CC0 | Looping starfield and nebula space background
 Space Backgrounds 1 | CC0 | High resolution nebula and starfield space backgrounds by Rawdanitsu | https://opengameart.org/content/space-backgrounds-1
 Space Backgrounds 3 | CC0 | Additional colorful nebula and deep space backdrops by Rawdanitsu | https://opengameart.org/content/space-backgrounds-3
 Sunnyside World | Free, no redistribution | 16x16 top down farming, village, buildings, interiors and animations | https://danieldiggle.itch.io/sunnyside
-Super Pixel Cave Tileset | Check page | 16-bit style underground cave and mine tileset | https://untiedgames.itch.io/super-pixel-cave-tileset
+Super Pixel Cave Tileset | Free, no redistribution | 16-bit style underground cave and mine tileset, credit required | https://untiedgames.itch.io/super-pixel-cave-tileset
 Superpowers Asset Packs | CC0 | Collection of 2D tilesets, environments and sprites on GitHub | https://github.com/sparklinlabs/superpowers-asset-packs
 Taiga Asset Pack | Check page | 16x16 taiga pine forest tiles, stone houses and mountain backgrounds | https://vnitti.itch.io/taiga-asset-pack
 Time Fantasy Ashlands Tileset | Free, no redistribution | 16-bit style volcanic and ash RPG terrain tiles | https://finalbossblues.itch.io/ashlands-tileset
 Time Fantasy Atlantis Tileset | Free, no redistribution | 16-bit style underwater ruins and reef RPG tiles | https://finalbossblues.itch.io/atlantis-tileset
-Tiny Wonder Forest | Check page | 16x16 top down forest tiles, houses and seasonal variations (free version) | https://butterymilk.itch.io/tiny-wonder-forest
+Tiny Wonder Forest | Free, no redistribution | 16x16 top down forest tiles, houses and seasonal variations (free version) | https://butterymilk.itch.io/tiny-wonder-forest
 Top-Down Adventure Pack | CC BY | 16x16 top down adventure tiles, traps, hero and enemies | https://o-lobster.itch.io/adventure-pack
 Urizen 1Bit Tileset | CC0 | Over 5500 monochrome 12x12 tiles for fantasy, modern and sci-fi | https://vurmux.itch.io/urizen-onebit-tileset
 Warped City | CC0 | Cyberpunk city tiles, parallax backgrounds and sprites | https://ansimuz.itch.io/warped-city

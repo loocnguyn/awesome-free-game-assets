@@ -21,6 +21,16 @@ const UNKNOWN = { commercial: null, credit: null, redistribute: null };
 // Pages whose own preview image is blank, an error or a bot check: the site draws a cover instead.
 const NO_IMAGE = new Set(["ghosthack-free-sample-packs", "smithsonian-3d-digitization", "incompetech-kevin-macleod", "peritune", "signature-sounds", "teknoaxe"]);
 
+// The art style is guessed from the row's own words. Rows that name no style get none.
+const STYLES = [
+  ["Pixel art", /pixel|bitmap|\b(1|8|16|32)-?bit\b|\b\d{1,3}x\d{1,3}\b/i],
+  ["Low poly", /low[- ]?poly|voxel|\bPSX\b|\bPS1\b/i],
+  ["Hand drawn", /hand[- ]?(drawn|painted)|cartoon|sketch|doodle/i],
+  ["Realistic", /realistic|photoreal|\bPBR\b|scan(s|ned)?\b|HDRI/i],
+];
+const NO_STYLE = new Set(["Music", "Sound effects", "Tools to make your own"]);
+const styles = (a) => NO_STYLE.has(a.category) ? [] : STYLES.filter(([, re]) => re.test(`${a.name} ${a.what}`)).map(([n]) => n);
+
 const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const items = [];
 let section = null;
@@ -54,6 +64,7 @@ for (let i = 0; i < items.length; i += 8) {
 }
 // Prefer the local thumbnail made by tools/thumbs.py: it always loads and shows the whole image.
 for (const a of items) {
+  a.styles = styles(a);
   const t = `thumbs/${slug(a.name)}.jpg`;
   if (existsSync(`site/${t}`)) a.thumb = t;
   if (NO_IMAGE.has(slug(a.name))) a.image = null;

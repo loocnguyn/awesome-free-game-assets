@@ -8,10 +8,10 @@ cgbookcase | CC0 | PBR textures | https://www.cgbookcase.com
 3DTextures.me | CC0 | Seamless PBR materials | https://3dtextures.me
 3DAssets.one | Varies | Search engine indexing free PBR textures, HDRIs and models across sites | https://3dassets.one
 Crunch PSX Free | CC0 | 10 tileable 64px and 128px PS1-style textures | https://khurdbeen.itch.io/crunch-psx-free
-FreePBR | Check page | Seamless PBR texture sets for game engines | https://freepbr.com
+FreePBR | Free, non-commercial | Seamless PBR texture sets for game engines | https://freepbr.com
 FreeStylized | Check page | Hand-painted stylized PBR materials, textures and skyboxes | https://freestylized.com
 HDRI-Skies | Free, no redistribution | Panoramic 360 HDRI sky maps, free section | https://hdri-skies.com/free-hdri/
-HDRMaps Freebies | Check page | High-resolution EXR HDRI skies and environment maps | https://hdrmaps.com/freebies/
+HDRMaps Freebies | Free, no redistribution | High-resolution EXR HDRI skies and environment maps | https://hdrmaps.com/freebies/
 Kenney Prototype Textures | CC0 | Over 75 grid textures for 3D level greyboxing and blockouts | https://kenney.nl/assets/prototype-textures
 LazyTextures | CC0 | Seamless PBR materials and environment textures | https://lazytextures.com
 Little Martian | Check page | Retro low-resolution texture packs for PS1-style 3D projects | https://little-martian.itch.io
@@ -29,7 +29,7 @@ Texture Ninja | Check page | Photo-based public domain surface textures by Joost
 TextureBox | Check page | Seamless PBR materials, free account and credit required | https://texturebox.com
 TextureCan | Check page | Seamless 4K PBR materials and procedural textures | https://www.texturecan.com
 Textures.com | Check page | Large PBR and photo texture library with free daily credits | https://www.textures.com
-Yughues (Nobiax) on OpenGameArt | Check page | Large archive of seamless PBR surface textures and 3D foliage | https://opengameart.org/users/yughues
+Yughues (Nobiax) on OpenGameArt | Varies | Large archive of seamless PBR surface textures and 3D foliage | https://opengameart.org/users/yughues
 3DTexel | CC0 | Handmade PBR materials, HDRIs, decals and models | https://3dtexel.com/free-library/
 CC0 Materials | CC0 | PBR textures up to 4K with OpenGL and DirectX normal maps | https://cc0materials.com
 TextureKing | Check page | Free stock textures of stone, wood, metal and more | https://www.textureking.com/

@@ -8,14 +8,14 @@ Pixel Frog: Pixel Adventure | CC0 | Cute platformer heroes, enemies, traps and t
 Pixel Frog: Kings and Pigs | CC0 | Platformer king, pig enemies and castle tiles | https://pixelfrog-assets.itch.io/kings-and-pigs
 Penusbmic | Check page | Dark fantasy and sci-fi characters and monsters | https://penusbmic.itch.io
 Elthen | Check page | Animated pixel monsters and creatures | https://elthen.itch.io
-Clembod | Check page | Animated pixel bosses and enemies | https://clembod.itch.io
+Clembod | Free, no redistribution | Animated pixel bosses and enemies | https://clembod.itch.io
 Ansimuz | Varies | Gothicvania and other platformer sets with characters and enemies | https://ansimuz.itch.io
 Ninja Adventure | CC0 | Top down heroes, monsters, tiles, sounds and music in one pack | https://pixel-boy.itch.io/ninja-adventure-asset-pack
 The Adventurer (female) | Free, no redistribution | Animated side view heroine with attacks | https://sscary.itch.io/the-adventurer-female
 Elementals: Fire Knight | CC BY | Flashy animated fire knight with skill effects | https://chierit.itch.io/elementals-fire-knight
 Tiny RPG Character Pack | Free, no redistribution | Small animated RPG heroes and enemies | https://zerie.itch.io/tiny-rpg-character-asset-pack
 Pipoya Nekonin characters | Free, no redistribution | RPG Maker style cat folk characters | https://pipoya.itch.io/pipoya-free-rpg-character-sprites-nekonin
-Free Tiny Hero Sprites | Check page | Small animated pixel heroes | https://free-game-assets.itch.io/free-tiny-hero-sprites-pixel-art
+Free Tiny Hero Sprites | Free, no redistribution | Small animated pixel heroes | https://free-game-assets.itch.io/free-tiny-hero-sprites-pixel-art
 Modular Vector Characters | CC0 | Mix and match animated vector characters | https://rgsdev.itch.io/free-cc0-modular-animated-vector-characters-2d
 Free Robot Warfare Pack | CC0 | Animated robots, mechs and projectiles | https://mattwalkden.itch.io/free-robot-warfare-pack
 Universal LPC Character Generator | CC BY-SA, credit required | Build your own RPG character sheet in the browser | https://sanderfrenken.github.io/Universal-LPC-Spritesheet-Character-Generator/
@@ -28,8 +28,8 @@ AW - Lich King | Free, no redistribution | Animated floating lich boss with 4 co
 AW - Skeleton Warrior | Free, no redistribution | Animated side view sword and shield skeleton | https://artistworld.itch.io/aw-skeleton-warrior
 Bandits (Sven) | Free, no redistribution | Light and heavy animated side view pixel bandit enemies | https://sventhole.itch.io/bandits
 Birds (Onocentaur) | Free | Animated pixel bird sprites for games | https://onocentaur.itch.io/birds
-Boss Pack LITE: King Slime | Check page | 64x64 4-directional animated slime boss | https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss
-Brackeys Platformer Bundle | Check page | 16x16 platformer knight, slime enemies and level tiles | https://brackeysgames.itch.io/brackeys-platformer-bundle
+Boss Pack LITE: King Slime | Free, no redistribution | 64x64 4-directional animated slime boss | https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss
+Brackeys Platformer Bundle | CC0 | 16x16 platformer knight, slime enemies and level tiles | https://brackeysgames.itch.io/brackeys-platformer-bundle
 Calciumtrice RPG Sprites | CC BY | Animated 32x32 pixel heroes, monsters and animals | https://opengameart.org/users/calciumtrice
 Cats Pixel Asset Pack (Pop Shop Packs) | Free, no redistribution | Animated pixel cat sprites in multiple coats | https://pop-shop-packs.itch.io/cats-pixel-asset-pack
 Dino Characters (Arks) | CC BY | 4 animated 24x24 pixel dinosaur characters | https://arks.itch.io/dino-characters
@@ -38,11 +38,11 @@ Dungeon Hero (Pixel-Poem) | Free, no redistribution | Animated top down 16x16 RP
 Elementals: Leaf Ranger | CC BY | Animated side view pixel archer with nature bow attacks | https://chierit.itch.io/elementals-leaf-ranger
 Elementals: Water Priestess | CC BY | Animated side view pixel spellcaster with water skill effects | https://chierit.itch.io/elementals-water-priestess
 Fantasy Knight (aamatniekss) | Free, no redistribution | Side view animated pixel knight with sword attacks | https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character
-Foozle: Legend Main Character | Check page | Animated top down fantasy RPG hero | https://foozlecc.itch.io/legend-main-character
+Foozle: Legend Main Character | CC0 | Animated top down fantasy RPG hero | https://foozlecc.itch.io/legend-main-character
 Free 3 Cyberpunk Sprites | Free, no redistribution | Animated side view cyberpunk man, woman and cyborg sprites | https://free-game-assets.itch.io/free-3-cyberpunk-sprites-pixel-art
 Free Pixel Art Dragons | Free, no redistribution | 4-directional 32x32 animated dragon sprites | https://magicae-games.itch.io/free-pixel-art-dragons
-Free Space Runner Pack | Check page | Animated sci-fi astronaut and alien character sprites | https://mattwalkden.itch.io/free-space-runner-pack
-Froggo! | Check page | 16-bit animated pixel frog character | https://duckhive.itch.io/froggo
+Free Space Runner Pack | CC0 | Animated sci-fi astronaut and alien character sprites | https://mattwalkden.itch.io/free-space-runner-pack
+Froggo! | Free | 16-bit animated pixel frog character | https://duckhive.itch.io/froggo
 Glitch Public Domain Game Art | CC0 | Hand drawn 2D characters, animals and creatures from Glitch | https://archive.org/details/glitch-public-domain-game-art
 Gobu-Gobu Goblins | Free, no redistribution | Animated pixel goblin enemy sprites | https://chiecola.itch.io/gobu-gobu-goblins
 GrafxKid Sprite Packs | Check page | Retro 8-bit and 16-bit platformer characters and enemies | https://grafxkid.itch.io
@@ -65,11 +65,11 @@ Necromancer (CreativeKind) | Free, no redistribution | Animated dark fantasy pix
 NightBorne Warrior | Free, no redistribution | Dark fantasy animated pixel warrior and boss sprite | https://creativekind.itch.io/nightborne-warrior
 Ninja Adventure Free Sprites (pzUH) | Check page | Side view animated ninja boy and girl sprites | https://pzuh.itch.io/ninja-adventure-free-sprites
 Pipoya RPG Character Sprites 32x32 | Free, no redistribution | Top down 4-directional RPG heroes and NPCs | https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32
-Pixel Frog: Pirate Bomb | Check page | Bomb throwing pirate hero and animated enemy crew | https://pixelfrog-assets.itch.io/pirate-bomb
+Pixel Frog: Pirate Bomb | CC0 | Bomb throwing pirate hero and animated enemy crew | https://pixelfrog-assets.itch.io/pirate-bomb
 Pixel Frog: Tiny Swords | CC0 | Top down knights, goblins, buildings and terrain | https://pixelfrog-assets.itch.io/tiny-swords
-Pixel Frog: Treasure Hunters | Check page | Pirate platformer hero, enemies, traps and terrain | https://pixelfrog-assets.itch.io/treasure-hunters
+Pixel Frog: Treasure Hunters | CC0 | Pirate platformer hero, enemies, traps and terrain | https://pixelfrog-assets.itch.io/treasure-hunters
 Pixel Monster RPG Pack (BDragon1727) | Free, non-commercial | Retro RPG monster sprites (free version non-commercial) | https://bdragon1727.itch.io/pixel-monster-rpg-pack
-playerSprites (Analog Studios) | Check page | Small retro animated platformer hero sprite sheets | https://analogstudios.itch.io/playersprites
+playerSprites (Analog Studios) | CC0 | Small retro animated platformer hero sprite sheets | https://analogstudios.itch.io/playersprites
 Retro Hell Space | Free, no redistribution | Animated pixel astronaut, sci-fi enemies and tiles | https://petricakegames.itch.io/retro-hell-space-sci-fi-tileset
 Rocky Roads | CC0 | 16x16 platformer characters, enemies, animals and terrain | https://essssam.itch.io/rocky-roads
 Rogue Knight (Kronovi) | Free, no redistribution | Dark fantasy animated side view pixel knight | https://darkpixel-kronovi.itch.io/rogue-knight
@@ -80,7 +80,7 @@ Tiny 16: Basic (Sharm) | CC BY | 16x16 top down RPG characters, monsters and til
 Tiny Adventure Pack Plus | Free, no redistribution | Top down animated pixel protagonist and adventure sprites | https://vryell.itch.io/tiny-adventure-pack-plus
 Tiny Axolotl (Pop Shop Packs) | Free, no redistribution | Animated pixel axolotl sprites in several colors | https://pop-shop-packs.itch.io/tiny-axolotl
 Tiny Nin | CC BY | Small animated platformer pixel ninja | https://churrogelato.itch.io/tiny-nin
-Tradefolk: 32 Townsfolk NPCs | Check page | 32 top down 16x16 townsfolk NPCs with portraits | https://hopefulsham.itch.io/tradefolk
+Tradefolk: 32 Townsfolk NPCs | Free, no redistribution | 32 top down 16x16 townsfolk NPCs with portraits | https://hopefulsham.itch.io/tradefolk
 Liberated Pixel Cup | CC BY-SA, credit required | Large shared set of top down RPG characters, tiles and items in one style | https://lpc.opengameart.org
 SpriteLib | Check page | Classic set of static and animated 2D sprites | https://www.widgetworx.com/spritelib/
 Kenney Pixel Shmup | CC0 | 16x16 planes, ships and terrain for a shoot 'em up | https://kenney.nl/assets/pixel-shmup

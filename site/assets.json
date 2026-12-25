@@ -9,6 +9,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/data/img/kenney-promo.png",
+  "styles": [],
   "thumb": "thumbs/kenney.jpg"
  },
  {
@@ -21,18 +22,20 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMxNDM5MTYxLnBuZw==/original/LSJoia.png",
+  "styles": [],
   "thumb": "thumbs/opengameart.jpg"
  },
  {
   "name": "CraftPix freebies",
   "url": "https://craftpix.net/freebies/",
   "what": "Free 2D sprites, tilesets, GUI and backgrounds",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Big libraries",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/craftpix-freebies.jpg"
  },
  {
@@ -45,6 +48,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/brackeys.jpg"
  },
  {
@@ -57,6 +61,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://static.fab.com/static/builds/web/dist/frontend/assets/images/seo/fdf942ac474b5c4825413520bb6fd4eb-v1.webp",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/fab-free-assets.jpg"
  },
  {
@@ -69,6 +76,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/gamedev-market.jpg"
  },
  {
@@ -81,30 +89,33 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/godot-asset-library.jpg"
  },
  {
   "name": "Reiner's Tilesets",
   "url": "https://www.reinerstilesets.de",
-  "what": "Isometric 2D sprites, tilesets, 3D meshes, textures and sounds",
-  "license": "Check page",
+  "what": "Isometric 2D sprites, tilesets, 3D meshes, textures and sounds, credit required in commercial games",
+  "license": "Free",
   "category": "Big libraries",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/reiner-s-tilesets.jpg"
  },
  {
   "name": "Screaming Brain Studios",
   "url": "https://screamingbrainstudios.com",
   "what": "Seamless textures, isometric and top-down tiles, backgrounds and UI",
-  "license": "Check page",
+  "license": "CC0",
   "category": "Big libraries",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/screaming-brain-studios.jpg"
  },
  {
@@ -117,6 +128,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://unity-assetstorev2-prd.storage.googleapis.com/cdn-origin/images/logo.png?v=1",
+  "styles": [],
   "thumb": "thumbs/unity-asset-store-free.jpg"
  },
  {
@@ -129,6 +141,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI2OTc1NDc1LmdpZg==/original/Wlggsb.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/luizmelo.jpg"
  },
  {
@@ -141,6 +156,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMjU0MTE0LzEyMjA4MzguZ2lm/original/VlfpdC.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/animated-pixel-hero.jpg"
  },
  {
@@ -153,6 +171,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzEyODM2OTEwLmdpZg==/original/drp139.gif",
+  "styles": [],
   "thumb": "thumbs/mana-seed-character-base.jpg"
  },
  {
@@ -165,6 +184,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1MzgxMjIucG5n/original/xx%2BcXh.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-frog-pixel-adventure.jpg"
  },
  {
@@ -177,6 +199,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1ODc0NzQuZ2lm/original/HIOAQy.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-frog-kings-and-pigs.jpg"
  },
  {
@@ -189,6 +214,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzNjQ1MzQ0LmdpZg==/original/uI5QZI.gif",
+  "styles": [],
   "thumb": "thumbs/penusbmic.jpg"
  },
  {
@@ -201,18 +227,24 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI3MjIzMzYzLmdpZg==/original/JMPv4k.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/elthen.jpg"
  },
  {
   "name": "Clembod",
   "url": "https://clembod.itch.io",
   "what": "Animated pixel bosses and enemies",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D characters and heroes",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIxMDQ3OTk1LmdpZg==/original/t88nYL.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/clembod.jpg"
  },
  {
@@ -225,6 +257,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI1NzQ4MzQ4LnBuZw==/508x254%23b/GUzX8%2F.png",
+  "styles": [],
   "thumb": "thumbs/ansimuz.jpg"
  },
  {
@@ -237,6 +270,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1MDI5NTg3LmdpZg==/original/ISTIYS.gif",
+  "styles": [],
   "thumb": "thumbs/ninja-adventure.jpg"
  },
  {
@@ -249,6 +283,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE4NTIzNjU0LnBuZw==/original/kZFE3X.png",
+  "styles": [],
   "thumb": "thumbs/the-adventurer-female.jpg"
  },
  {
@@ -261,6 +296,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzg3MjU2OTIuZ2lm/original/GKuK3g.gif",
+  "styles": [],
   "thumb": "thumbs/elementals-fire-knight.jpg"
  },
  {
@@ -273,6 +309,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI4MjY3MDI4LnBuZw==/original/n%2FpYKU.png",
+  "styles": [],
   "thumb": "thumbs/tiny-rpg-character-pack.jpg"
  },
  {
@@ -285,18 +322,22 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI0MTIxODcucG5n/original/YzLj4n.png",
+  "styles": [],
   "thumb": "thumbs/pipoya-nekonin-characters.jpg"
  },
  {
   "name": "Free Tiny Hero Sprites",
   "url": "https://free-game-assets.itch.io/free-tiny-hero-sprites-pixel-art",
   "what": "Small animated pixel heroes",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D characters and heroes",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIzODgxMjQucG5n/original/MA5s6o.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-tiny-hero-sprites.jpg"
  },
  {
@@ -309,6 +350,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk4NzA4MjQucG5n/original/kng1p%2B.png",
+  "styles": [],
   "thumb": "thumbs/modular-vector-characters.jpg"
  },
  {
@@ -321,6 +363,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzc1MDk5NDYucG5n/original/cmopP1.png",
+  "styles": [],
   "thumb": "thumbs/free-robot-warfare-pack.jpg"
  },
  {
@@ -333,6 +376,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/universal-lpc-character-generator.jpg"
  },
  {
@@ -345,6 +389,10 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/2bitfaces-pre.png",
+  "styles": [
+   "Pixel art",
+   "Hand drawn"
+  ],
   "thumb": "thumbs/2-bit-doodle-people-buch.jpg"
  },
  {
@@ -357,6 +405,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI5ODk1MDI1LmdpZg==/original/2yFSzD.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/2d-top-down-character-template-zegley.jpg"
  },
  {
@@ -369,6 +420,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI3MDE1NTcucG5n/original/Fp1g91.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/animated-character-pack-szadi-art.jpg"
  },
  {
@@ -381,6 +435,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI3NTA5MjguZ2lm/original/udYnDH.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/animated-mini-characters-3-limezu.jpg"
  },
  {
@@ -393,6 +450,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEzNDUwNDgzLnBuZw==/original/F8orru.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/animated-stick-figure-character-2d.jpg"
  },
  {
@@ -405,6 +465,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMyNzQxNjYyLnBuZw==/original/iWlpin.png",
+  "styles": [],
   "thumb": "thumbs/aw-lich-king.jpg"
  },
  {
@@ -417,6 +478,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMyNjc5Njc2LnBuZw==/original/zcu6Dv.png",
+  "styles": [],
   "thumb": "thumbs/aw-skeleton-warrior.jpg"
  },
  {
@@ -429,6 +491,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMxMzExNzUucG5n/original/26irOc.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/bandits-sven.jpg"
  },
  {
@@ -441,30 +506,39 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE0MTAyMTY0LmdpZg==/original/H%2FoLLR.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/birds-onocentaur.jpg"
  },
  {
   "name": "Boss Pack LITE: King Slime",
   "url": "https://tinytileset.itch.io/boss-pack-lite-free-64x64-king-slime-boss",
   "what": "64x64 4-directional animated slime boss",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D characters and heroes",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMyNjUzMDE0LmdpZg==/original/Q1N%2BBG.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/boss-pack-lite-king-slime.jpg"
  },
  {
   "name": "Brackeys Platformer Bundle",
   "url": "https://brackeysgames.itch.io/brackeys-platformer-bundle",
   "what": "16x16 platformer knight, slime enemies and level tiles",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE1Mzk1MDYyLnBuZw==/original/tvwdSw.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/brackeys-platformer-bundle.jpg"
  },
  {
@@ -477,6 +551,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/pictures/picture-23112-1676550941.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/calciumtrice-rpg-sprites.jpg"
  },
  {
@@ -489,6 +566,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzExMTUyMjg1LmdpZg==/original/4ypNdV.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/cats-pixel-asset-pack-pop-shop-packs.jpg"
  },
  {
@@ -501,6 +581,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzUxNTU0MTUuZ2lm/original/%2BSpagG.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dino-characters-arks.jpg"
  },
  {
@@ -513,6 +596,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/tiles_tiny_sample_2.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dungeon-crawl-32x32-tiles.jpg"
  },
  {
@@ -525,6 +611,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzExNDAyODg3LmdpZg==/original/F%2FgP6%2B.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dungeon-hero-pixel-poem.jpg"
  },
  {
@@ -537,6 +626,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzkwMTIyMDYuZ2lm/original/Uk4HqB.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/elementals-leaf-ranger.jpg"
  },
  {
@@ -549,6 +641,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzg3MjU2MTcuZ2lm/original/4vxSzw.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/elementals-water-priestess.jpg"
  },
  {
@@ -561,18 +656,22 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzcxNDkyNjAuZ2lm/original/t4xEzG.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/fantasy-knight-aamatniekss.jpg"
  },
  {
   "name": "Foozle: Legend Main Character",
   "url": "https://foozlecc.itch.io/legend-main-character",
   "what": "Animated top down fantasy RPG hero",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE2ODYzNTIyLnBuZw==/original/h5f4U6.png",
+  "styles": [],
   "thumb": "thumbs/foozle-legend-main-character.jpg"
  },
  {
@@ -585,6 +684,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzU5MTI4OTguanBn/original/pdCjlR.jpg",
+  "styles": [],
   "thumb": "thumbs/free-3-cyberpunk-sprites.jpg"
  },
  {
@@ -597,30 +697,37 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIxNzQ4ODY4LnBuZw==/original/k9UXmt.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-pixel-art-dragons.jpg"
  },
  {
   "name": "Free Space Runner Pack",
   "url": "https://mattwalkden.itch.io/free-space-runner-pack",
   "what": "Animated sci-fi astronaut and alien character sprites",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzQ2NzkyODQucG5n/original/oFkCU1.png",
+  "styles": [],
   "thumb": "thumbs/free-space-runner-pack.jpg"
  },
  {
   "name": "Froggo!",
   "url": "https://duckhive.itch.io/froggo",
   "what": "16-bit animated pixel frog character",
-  "license": "Check page",
+  "license": "Free",
   "category": "2D characters and heroes",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEzMDEwMzQzLmdpZg==/original/pQyANS.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/froggo.jpg"
  },
  {
@@ -633,6 +740,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://archive.org/services/img/glitch-public-domain-game-art/full/pct:300/0/default.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/glitch-public-domain-game-art.jpg"
  },
  {
@@ -645,6 +755,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE1NTU0NDAyLmdpZg==/original/l%2F04sH.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/gobu-gobu-goblins.jpg"
  },
  {
@@ -657,6 +770,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzU5MjU3MzIuanBn/508x254%23bb/MqmDwZ.jpg",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/grafxkid-sprite-packs.jpg"
  },
  {
@@ -669,6 +785,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEzNTQyNzUxLnBuZw==/original/axxGR6.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/hand-drawn-square-characters-8-directions.jpg"
  },
  {
@@ -681,6 +800,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMwMTA3NDIuZ2lm/original/zH%2FYCo.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/hero-knight-sven.jpg"
  },
  {
@@ -693,6 +815,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEzMDU2OTQ5LmdpZg==/original/sjKX%2Fc.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/hooded-protagonist-penzilla.jpg"
  },
  {
@@ -705,6 +830,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIwOTM1NTQ1LmdpZg==/original/OuaF3g.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/idle-animals-toffeecraft.jpg"
  },
  {
@@ -717,6 +845,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/animal-pack-remastered/e08024dab7-1677666930/preview.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/kenney-animal-pack-redux.jpg"
  },
  {
@@ -729,6 +860,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/modular-characters/38079a52c2-1677670334/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-modular-characters.jpg"
  },
  {
@@ -741,6 +873,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/monster-builder-pack/82ac296d53-1677495442/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-monster-builder-pack.jpg"
  },
  {
@@ -753,6 +886,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/toon-characters/90a61601f7-1677693113/preview.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/kenney-toon-characters-1.jpg"
  },
  {
@@ -765,6 +901,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview_1126.png",
+  "styles": [],
   "thumb": "thumbs/lpc-character-bases.jpg"
  },
  {
@@ -777,6 +914,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/monsters_6.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/lpc-monsters.jpg"
  },
  {
@@ -789,6 +929,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/animalpreview_1.png",
+  "styles": [],
   "thumb": "thumbs/lpc-style-farm-animals.jpg"
  },
  {
@@ -801,6 +942,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE1ODkxOTMyLnBuZw==/original/EDcCts.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/male-and-female-sidescroller-characters.jpg"
  },
  {
@@ -813,6 +957,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIyMzgwMTIuZ2lm/original/%2BLBnB8.gif",
+  "styles": [],
   "thumb": "thumbs/medieval-fantasy-character-pack-oco.jpg"
  },
  {
@@ -825,6 +970,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE0MzY1NDI5LmdpZg==/original/6Lg0%2Bq.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/monster-pack-character-admurin.jpg"
  },
  {
@@ -837,6 +985,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzc2OTY1NjEucG5n/original/ad14v4.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/mystic-woods.jpg"
  },
  {
@@ -849,6 +1000,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzgyMDM3MDAuZ2lm/original/wodCjv.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/necromancer-creativekind.jpg"
  },
  {
@@ -861,6 +1015,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzU2OTQ0NDIuZ2lm/original/RLQ74g.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/nightborne-warrior.jpg"
  },
  {
@@ -873,6 +1030,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI4NDY5NzcuanBn/original/gigI2w.jpg",
+  "styles": [],
   "thumb": "thumbs/ninja-adventure-free-sprites-pzuh.jpg"
  },
  {
@@ -885,18 +1043,24 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI0NzI3OTMucG5n/original/iO%2BHiV.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pipoya-rpg-character-sprites-32x32.jpg"
  },
  {
   "name": "Pixel Frog: Pirate Bomb",
   "url": "https://pixelfrog-assets.itch.io/pirate-bomb",
   "what": "Bomb throwing pirate hero and animated enemy crew",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1NzYyOTEucG5n/original/xF8kUM.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-frog-pirate-bomb.jpg"
  },
  {
@@ -909,18 +1073,24 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIzMzE1ODI5LnBuZw==/original/9se6fT.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-frog-tiny-swords.jpg"
  },
  {
   "name": "Pixel Frog: Treasure Hunters",
   "url": "https://pixelfrog-assets.itch.io/treasure-hunters",
   "what": "Pirate platformer hero, enemies, traps and terrain",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzQyMDM2MTMuZ2lm/original/ZD9Se3.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-frog-treasure-hunters.jpg"
  },
  {
@@ -933,18 +1103,22 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzUyNzQyNzEuZ2lm/original/cqxbQo.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-monster-rpg-pack-bdragon1727.jpg"
  },
  {
   "name": "playerSprites (Analog Studios)",
   "url": "https://analogstudios.itch.io/playersprites",
   "what": "Small retro animated platformer hero sprite sheets",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D characters and heroes",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzExMzIxMTQ3LmdpZg==/original/Q283dg.gif",
+  "styles": [],
   "thumb": "thumbs/playersprites-analog-studios.jpg"
  },
  {
@@ -957,6 +1131,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzczMTAwNzMucG5n/original/oGrDd4.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/retro-hell-space.jpg"
  },
  {
@@ -969,6 +1146,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzExMjMwNTg2LmdpZg==/original/a2VqGx.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/rocky-roads.jpg"
  },
  {
@@ -981,6 +1161,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzQzMjUxNzAucG5n/original/qMwkl2.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/rogue-knight-kronovi.jpg"
  },
  {
@@ -993,6 +1176,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI2NjI3NTgucG5n/original/Cyti5x.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/slime-character-nyknck.jpg"
  },
  {
@@ -1005,6 +1191,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE4NTE3MTgwLnBuZw==/original/d5SpE7.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/sole-female-pixivan.jpg"
  },
  {
@@ -1017,6 +1206,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMjYyNDI2LzEyNjE2MDkucG5n/original/5zFsJw.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/space-man-2d-game-character.jpg"
  },
  {
@@ -1029,6 +1221,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/basic.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tiny-16-basic-sharm.jpg"
  },
  {
@@ -1041,6 +1236,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMzA3NDExLzE1MTAyNjYucG5n/original/8na1DE.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tiny-adventure-pack-plus.jpg"
  },
  {
@@ -1053,6 +1251,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI3MzA1MzY1LmdpZg==/original/1v55TK.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tiny-axolotl-pop-shop-packs.jpg"
  },
  {
@@ -1065,18 +1266,24 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzQzMzM0MjAucG5n/original/gLDnTw.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tiny-nin.jpg"
  },
  {
   "name": "Tradefolk: 32 Townsfolk NPCs",
   "url": "https://hopefulsham.itch.io/tradefolk",
   "what": "32 top down 16x16 townsfolk NPCs with portraits",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D characters and heroes",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzM0MDk1NDk1LnBuZw==/original/W8u%2BCh.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tradefolk-32-townsfolk-npcs.jpg"
  },
  {
@@ -1089,6 +1296,9 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/liberated-pixel-cup.jpg"
  },
  {
@@ -1101,6 +1311,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/spritelib.jpg"
  },
  {
@@ -1113,6 +1324,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/pixel-shmup/43204e8358-1677495743/sample.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-pixel-shmup.jpg"
  },
  {
@@ -1125,6 +1339,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/space-shooter-remastered/3a292e0d18-1677669436/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-space-shooter-redux.jpg"
  },
  {
@@ -1137,6 +1352,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMzA5MDI4LzE1MTk3MjcucG5n/original/VCoz5j.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/0x72-dungeon-tileset-ii.jpg"
  },
  {
@@ -1149,6 +1367,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI2NTY5MjM2LnBuZw==/original/4eZFq0.png",
+  "styles": [],
   "thumb": "thumbs/sunny-land.jpg"
  },
  {
@@ -1161,6 +1380,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1NzIzMjU3LnBuZw==/original/vi1N9I.png",
+  "styles": [],
   "thumb": "thumbs/warped-caves.jpg"
  },
  {
@@ -1173,6 +1393,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI3MzQ1MDEucG5n/original/RreEFZ.png",
+  "styles": [],
   "thumb": "thumbs/oak-woods.jpg"
  },
  {
@@ -1185,6 +1406,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIwMDY3NTc3LnBuZw==/original/mG4zBn.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-crawler.jpg"
  },
  {
@@ -1197,6 +1421,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzc3NzY2MjUuZ2lm/original/epLA%2Ba.gif",
+  "styles": [],
   "thumb": "thumbs/sprout-lands.jpg"
  },
  {
@@ -1209,6 +1434,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzgxNDg5NDQucG5n/original/uQicmj.png",
+  "styles": [],
   "thumb": "thumbs/cozy-farm.jpg"
  },
  {
@@ -1221,30 +1447,33 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI0NTg0NjcxLnBuZw==/original/kFg7af.png",
+  "styles": [],
   "thumb": "thumbs/modern-exteriors.jpg"
  },
  {
   "name": "Szadi art",
   "url": "https://szadiart.itch.io",
   "what": "Fantasy tilesets and props",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzM0MTIxNzI5LmdpZg==/original/znC4rY.gif",
+  "styles": [],
   "thumb": "thumbs/szadi-art.jpg"
  },
  {
   "name": "Free Game Assets (GUI, sprites, tiles)",
   "url": "https://free-game-assets.itch.io",
   "what": "Many free 2D packs",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzM0MDk2MzExLnBuZw==/508x254%23b/RkhG07.png",
+  "styles": [],
   "thumb": "thumbs/free-game-assets-gui-sprites-tiles.jpg"
  },
  {
@@ -1257,6 +1486,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEyNjgzMTQ5LmdpZg==/original/HO65Y1.gif",
+  "styles": [],
   "thumb": "thumbs/ultimate-space-game-mega-pack.jpg"
  },
  {
@@ -1269,6 +1499,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI5Nzc0NzEyLnBuZw==/original/vIHkHp.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-art-top-down-basic.jpg"
  },
  {
@@ -1281,6 +1514,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIzNzEzODkyLmdpZg==/original/kB6YR7.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/cute-fantasy-rpg.jpg"
  },
  {
@@ -1293,6 +1529,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMzAyNzIzLzE0ODI1MTguZ2lm/original/zYthGj.gif",
+  "styles": [],
   "thumb": "thumbs/tiny-adventure-pack.jpg"
  },
  {
@@ -1305,6 +1542,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzQwNzQzOTMuanBn/original/isDsq6.jpg",
+  "styles": [],
   "thumb": "thumbs/mossy-cavern.jpg"
  },
  {
@@ -1317,6 +1555,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1hZ2UvMTIxNjU4LzU2MDM4MS5wbmc=/original/N%2Fb6N3.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-pixel-art-forest.jpg"
  },
  {
@@ -1329,18 +1570,22 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIwMjE0NjYyLnBuZw==/original/5NW73d.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/2d-pixel-dungeon.jpg"
  },
  {
   "name": "Dungeon Gathering",
   "url": "https://snowhex.itch.io/dungeon-gathering",
   "what": "Cozy castle dungeon tiles",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI2MDk3NzA3LmdpZg==/original/TC7zky.gif",
+  "styles": [],
   "thumb": "thumbs/dungeon-gathering.jpg"
  },
  {
@@ -1353,6 +1598,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIzOTYwNTEucG5n/original/JFYxm8.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-fantasy-caves.jpg"
  },
  {
@@ -1365,6 +1613,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzkzOTc4MTQuZ2lm/original/%2FgYsVy.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/sidescroller-forest-16x16.jpg"
  },
  {
@@ -1377,6 +1628,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI1NzE5MDk5LnBuZw==/original/GZ3%2FYe.png",
+  "styles": [],
   "thumb": "thumbs/gothicvania-church.jpg"
  },
  {
@@ -1389,30 +1641,33 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzkxNTU1NjQucG5n/original/2ZycBC.png",
+  "styles": [],
   "thumb": "thumbs/super-retro-world-interior.jpg"
  },
  {
   "name": "Foozle",
   "url": "https://foozlecc.itch.io",
   "what": "Space shooter ships, planets and tiles",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D tilesets and environments",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzExNjk3ODEyLnBuZw==/508x254%23b/Yn%2Frnj.png",
+  "styles": [],
   "thumb": "thumbs/foozle.jpg"
  },
  {
   "name": "Game Art 2D freebies",
   "url": "https://www.gameart2d.com/freebies.html",
   "what": "Vector platformer tiles and characters",
-  "license": "Check page",
+  "license": "CC0",
   "category": "2D tilesets and environments",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://www.gameart2d.com/uploads/3/0/9/1/30917885/nature-tileset-bundle-2_orig.png",
+  "styles": [],
   "thumb": "thumbs/game-art-2d-freebies.jpg"
  },
  {
@@ -1425,6 +1680,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/bluecarrot16.jpg"
  },
  {
@@ -1437,30 +1693,37 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMTYyMzY0Lzc0Nzk4Mi5wbmc=/original/IwYfRf.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/0x72-16x16-industrial-tileset.jpg"
  },
  {
   "name": "16 Planet Sprites",
   "url": "https://opengameart.org/content/16-planet-sprites",
   "what": "2D planet sprites for space backgrounds by Viktor Hahn",
-  "license": "Check page",
+  "license": "CC BY",
   "category": "2D tilesets and environments",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview_16_1.jpg",
+  "styles": [],
   "thumb": "thumbs/16-planet-sprites.jpg"
  },
  {
   "name": "16x16 Indoor RPG Tileset",
   "url": "https://opengameart.org/content/16x16-indoor-rpg-tileset-the-baseline",
   "what": "16x16 house interior walls, floors, tables and furniture by Redshrike",
-  "license": "Check page",
+  "license": "CC BY",
   "category": "2D tilesets and environments",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/tilesetprev7.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/16x16-indoor-rpg-tileset.jpg"
  },
  {
@@ -1473,6 +1736,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/set.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/16x16-overworld-tiles.jpg"
  },
  {
@@ -1485,6 +1751,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/a4.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/16x16-puny-dungeon-tileset.jpg"
  },
  {
@@ -1497,6 +1766,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzM0OTczMDAucG5n/original/rEEjpI.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/2d-pixel-art-isometric-blocks.jpg"
  },
  {
@@ -1509,6 +1781,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/fantasy-tileset_0.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/32x32-fantasy-tileset.jpg"
  },
  {
@@ -1521,6 +1796,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/pre-small.png",
+  "styles": [],
   "thumb": "thumbs/a-platformer-in-the-forest.jpg"
  },
  {
@@ -1533,6 +1809,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzMjU5NTcyLnBuZw==/original/ZTegqD.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/bit-bonanza.jpg"
  },
  {
@@ -1545,6 +1824,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzNjgzNzk4LnBuZw==/original/Jp9hV7.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/bountiful-bits.jpg"
  },
  {
@@ -1557,6 +1839,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk3MjM2NDAucG5n/original/THC02%2B.png",
+  "styles": [],
   "thumb": "thumbs/breakdown.jpg"
  },
  {
@@ -1569,6 +1852,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengameart.org/sites/default/files/pictures/picture-645-1390323399.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/buch-opengameart.jpg"
  },
  {
@@ -1581,6 +1867,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/dungeon_pre.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/buch-dungeon-tileset.jpg"
  },
  {
@@ -1593,6 +1882,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Castle2_4.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/castle-tiles-for-rpgs.jpg"
  },
  {
@@ -1605,6 +1897,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMxNDM3ODkyLmpwZw==/original/PPNOaw.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/cave-free-top-down-tileset.jpg"
  },
  {
@@ -1617,18 +1912,24 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMjI4NjUxLzEwODE5NzkucG5n/original/beWf3S.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/cavernas.jpg"
  },
  {
   "name": "City Pack Top Down",
   "url": "https://nyknck.itch.io/citypackpixelart",
-  "what": "Top down pixel art city buildings, roads, cars and bridges",
-  "license": "Check page",
+  "what": "Top down pixel art city buildings, roads, cars and bridges, credit required",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzUwNjc2MzcucG5n/original/F345UF.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/city-pack-top-down.jpg"
  },
  {
@@ -1641,6 +1942,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzgxNjU5NjUucG5n/original/g5G8NC.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/cozy-town.jpg"
  },
  {
@@ -1653,18 +1957,24 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Dungeon_0.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dawnlike-16x16-universal-roguelike-tileset.jpg"
  },
  {
   "name": "Dithart Free Sci-Fi Tileset",
   "url": "https://dithart.itch.io/ditharts-free-sci-fi-tileset",
   "what": "32x32 top down sci-fi floors, walls and panels with Tiled map",
-  "license": "Check page",
+  "license": "Free",
   "category": "2D tilesets and environments",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIyNzg3ODQ2LnBuZw==/original/5fi9OZ.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dithart-free-sci-fi-tileset.jpg"
  },
  {
@@ -1677,6 +1987,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMwNzU0NzIuanBn/original/bVg0ss.jpg",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/forest-lite-pixel-art-tileset.jpg"
  },
  {
@@ -1689,6 +2002,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEyNjIyNzc1LmdpZg==/original/xDOJz7.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-16x16-puny-world-tileset.jpg"
  },
  {
@@ -1701,6 +2017,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE5NTA1MDI4LmpwZw==/original/z2YXB9.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/free-ice-forest-platformer-tileset.jpg"
  },
  {
@@ -1713,6 +2032,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1hZ2UvMTc4ODM2LzgzNTI2Mi5wbmc=/original/1kKPPr.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-pixel-art-hill.jpg"
  },
  {
@@ -1725,6 +2047,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzQ4ODUwMjUuanBn/original/GJVzYc.jpg",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-platformer-pixel-art-assets.jpg"
  },
  {
@@ -1737,6 +2062,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE3NDI2MTIucG5n/original/6ZmP1x.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/glacial-mountains-parallax-background.jpg"
  },
  {
@@ -1749,6 +2077,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE3NDEwNjUucG5n/original/j3NyaN.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/grassy-mountains-parallax-background.jpg"
  },
  {
@@ -1761,6 +2092,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzQ3Mjk3NTgucG5n/original/JNklXB.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/hand-drawn-isometric-dungeon-assets.jpg"
  },
  {
@@ -1773,6 +2107,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE4OTc2Nzc3LmpwZw==/original/Gly9bZ.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/hex-and-tile-terrain-sample-set.jpg"
  },
  {
@@ -1785,6 +2122,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengameart.org/sites/default/files/pictures/picture-2937-1493468235.jpg",
+  "styles": [],
   "thumb": "thumbs/hyptosis-opengameart.jpg"
  },
  {
@@ -1797,6 +2135,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/parallax-industrial-anim_x2_0.gif",
+  "styles": [],
   "thumb": "thumbs/industrial-parallax-background.jpg"
  },
  {
@@ -1809,6 +2148,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzM0OTczMDAucG5n/original/rEEjpI.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/isometric-tiles-pixel-art-devil-s-workshop.jpg"
  },
  {
@@ -1821,6 +2163,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE1MDYyMTc2LnBuZw==/original/LqYKIZ.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/japanese-city-game-assets-free.jpg"
  },
  {
@@ -1833,6 +2178,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/1-bit-pack/263abe0f15-1677578508/sample_fantasy.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-1-bit-pack.jpg"
  },
  {
@@ -1845,6 +2193,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/abstract-platformer/c345a6a674-1677579168/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-abstract-platformer.jpg"
  },
  {
@@ -1857,6 +2206,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/pixel-platformer/bf585643f0-1696667860/samplea.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-pixel-platformer.jpg"
  },
  {
@@ -1869,6 +2221,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/tiny-dungeon/8c4f705db0-1674742412/sample.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-tiny-dungeon.jpg"
  },
  {
@@ -1881,6 +2236,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/tiny-town/e241a9f6c0-1674742338/sample.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-tiny-town.jpg"
  },
  {
@@ -1893,6 +2251,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE4MjgyMTMwLmdpZg==/original/aM779%2F.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kevin-s-mom-s-house-analogstudios.jpg"
  },
  {
@@ -1905,6 +2266,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/house7_0.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/liberated-pixel-cup-base-assets.jpg"
  },
  {
@@ -1917,6 +2281,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/mountain_landscape_25.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/lost-garden-zelda-style-tiles-32x32.jpg"
  },
  {
@@ -1929,6 +2296,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Amulet071007.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/lots-of-free-2d-tiles-and-sprites.jpg"
  },
  {
@@ -1941,18 +2311,24 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Arkanos_0.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/mage-city-arcanos.jpg"
  },
  {
   "name": "Mana Seed Gentle Forest",
   "url": "https://seliel-the-shaper.itch.io/gentle-forest",
   "what": "16-bit style RPG forest tileset with hills, rocks and animated water",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzEwMjM2ODMwLnBuZw==/original/KMvO0s.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/mana-seed-gentle-forest.jpg"
  },
  {
@@ -1965,6 +2341,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE1NDY0MTUuanBn/original/IAUGU6.jpg",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/medieval-pixel-art-asset-free.jpg"
  },
  {
@@ -1977,6 +2356,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzkzODI5MzYucG5n/original/HmHBXn.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/minifantasy-dungeon.jpg"
  },
  {
@@ -1989,6 +2371,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEwOTY0ODY1LnBuZw==/original/tZX%2FUJ.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/modern-interiors.jpg"
  },
  {
@@ -2001,6 +2386,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/parallax-mountain-animX1.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/mountain-at-dusk-background.jpg"
  },
  {
@@ -2013,6 +2401,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/mockup_2.png",
+  "styles": [],
   "thumb": "thumbs/orthographic-outdoor-tiles.jpg"
  },
  {
@@ -2025,6 +2414,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/bkgd_0.png",
+  "styles": [],
   "thumb": "thumbs/parallax-space-scene.jpg"
  },
  {
@@ -2037,6 +2427,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMjA1NTE1Lzk2MDk2My5naWY=/original/6ZJvNo.gif",
+  "styles": [],
   "thumb": "thumbs/pico-8-tiles.jpg"
  },
  {
@@ -2049,6 +2440,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI0MDc0MjQ4LnBuZw==/original/hVc9T6.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-art-mountains-tileset-and-backgrounds.jpg"
  },
  {
@@ -2061,6 +2455,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzU5MDY2MTIucG5n/original/2ocEzj.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-art-platformer-village-props.jpg"
  },
  {
@@ -2073,6 +2470,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzEwMDc4MDM2LnBuZw==/original/UTLKtA.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-cyberpunk-interior.jpg"
  },
  {
@@ -2085,6 +2485,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMyMjUwMTM5LnBuZw==/original/pI8F1P.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/ptdesigns.jpg"
  },
  {
@@ -2097,6 +2500,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI3OTk5MDEucG5n/original/BwFYMk.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/rpg-nature-tileset-seasons.jpg"
  },
  {
@@ -2109,6 +2515,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/PathAndObjects.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/rpg-tiles-cobble-stone-paths-and-town-objects.jpg"
  },
  {
@@ -2121,6 +2530,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE2NjUzMjc3LnBuZw==/508x254%23b/KCmv6z.png",
+  "styles": [],
   "thumb": "thumbs/screaming-brain-studios.jpg"
  },
  {
@@ -2133,6 +2543,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzY1MDg4OTcucG5n/original/2vqY3G.png",
+  "styles": [],
   "thumb": "thumbs/seamless-space-backgrounds.jpg"
  },
  {
@@ -2145,6 +2556,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/image4.jpg",
+  "styles": [],
   "thumb": "thumbs/space-backgrounds-1.jpg"
  },
  {
@@ -2157,6 +2569,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview-1.jpg",
+  "styles": [],
   "thumb": "thumbs/space-backgrounds-3.jpg"
  },
  {
@@ -2169,18 +2582,24 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzU4NDk5MTUuZ2lm/original/jmx4Yc.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/sunnyside-world.jpg"
  },
  {
   "name": "Super Pixel Cave Tileset",
   "url": "https://untiedgames.itch.io/super-pixel-cave-tileset",
-  "what": "16-bit style underground cave and mine tileset",
-  "license": "Check page",
+  "what": "16-bit style underground cave and mine tileset, credit required",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMTcyMjg4LzgwMTgyNS5wbmc=/original/C4d1ob.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/super-pixel-cave-tileset.jpg"
  },
  {
@@ -2193,6 +2612,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/e32e0ace39cc70c2cef54f435549b54be180bd76ce4a5260f18747458065bebb/sparklinlabs/superpowers-asset-packs",
+  "styles": [],
   "thumb": "thumbs/superpowers-asset-packs.jpg"
  },
  {
@@ -2205,6 +2625,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMxNzg2NDQucG5n/original/mY7ebv.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/taiga-asset-pack.jpg"
  },
  {
@@ -2217,6 +2640,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMjUzMjE0LzEyMTE5NTgucG5n/original/Ty0I4F.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/time-fantasy-ashlands-tileset.jpg"
  },
  {
@@ -2229,18 +2655,24 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI0ODQ0ODMucG5n/original/fYZTTm.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/time-fantasy-atlantis-tileset.jpg"
  },
  {
   "name": "Tiny Wonder Forest",
   "url": "https://butterymilk.itch.io/tiny-wonder-forest",
   "what": "16x16 top down forest tiles, houses and seasonal variations (free version)",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "2D tilesets and environments",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzExMDQwMDUwLnBuZw==/original/JmFl%2B1.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/tiny-wonder-forest.jpg"
  },
  {
@@ -2253,6 +2685,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzYxNjY1MTMucG5n/original/nBAQyo.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/top-down-adventure-pack.jpg"
  },
  {
@@ -2265,6 +2700,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzMTcyNjUucG5n/original/Uw45oX.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/urizen-1bit-tileset.jpg"
  },
  {
@@ -2277,6 +2715,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1NzA2MDc1LnBuZw==/original/0aY2X1.png",
+  "styles": [],
   "thumb": "thumbs/warped-city.jpg"
  },
  {
@@ -2289,6 +2728,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/951a7f47f87b1dbe262b27fba196f3bf.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/zelda-like-tilesets-and-sprites.jpg"
  },
  {
@@ -2301,6 +2743,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/roguelike-rpg-pack/6b88b8d663-1677697411/sample1.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-roguelike-rpg-pack.jpg"
  },
  {
@@ -2313,6 +2758,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/tower-defense-top-down/178c4edbbd-1677693731/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-tower-defense-top-down.jpg"
  },
  {
@@ -2325,6 +2771,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMjgxOTU5LzEzNjk1NTAucG5n/original/xNUg9P.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-art-effect-pack.jpg"
  },
  {
@@ -2337,18 +2786,22 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/particle-pack/d50c7fc9b6-1677578655/preview.png",
+  "styles": [],
   "thumb": "thumbs/kenney-particle-pack.jpg"
  },
  {
   "name": "Pimen",
   "url": "https://pimen.itch.io",
   "what": "Animated pixel spell and skill effects",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Effects and particles",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE2MjMxNDU4LnBuZw==/508x254%23b/mmyrVp.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pimen.jpg"
  },
  {
@@ -2361,18 +2814,24 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzNDg4NjI3LnBuZw==/508x254%23b/HW2B06.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/bdragon1727.jpg"
  },
  {
   "name": "2D Pixel-Art Spell/Magic FX",
   "url": "https://ppeldo.itch.io/2d-pixel-art-game-spellmagic-fx",
   "what": "Animated pixel magic and spell spritesheets with Aseprite files",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Effects and particles",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI2OTk4NTIucG5n/original/mFpTYl.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/2d-pixel-art-spell-magic-fx.jpg"
  },
  {
@@ -2385,6 +2844,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/explosion_pixelfied_0.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/32x32-explosion.jpg"
  },
  {
@@ -2397,6 +2859,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1NTUwMDIxLnBuZw==/original/tO96En.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/ansimuz-explosion-animations-pack.jpg"
  },
  {
@@ -2409,6 +2874,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/exp2_0.jpg",
+  "styles": [],
   "thumb": "thumbs/explosion-cuzco.jpg"
  },
  {
@@ -2421,6 +2887,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Sample31.gif",
+  "styles": [],
   "thumb": "thumbs/explosion-effects-and-more.jpg"
  },
  {
@@ -2433,6 +2900,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/ExplosionSetPRE1.png",
+  "styles": [],
   "thumb": "thumbs/explosion-set-1-m484-games.jpg"
  },
  {
@@ -2445,18 +2913,22 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/fireball.gif",
+  "styles": [],
   "thumb": "thumbs/fireball-spell.jpg"
  },
  {
   "name": "Five Free Pixel Explosions",
   "url": "https://untiedgames.itch.io/five-free-pixel-explosions",
-  "what": "Five animated pixel explosion sprite sheets by unTied Games",
-  "license": "Check page",
+  "what": "Five animated pixel explosion sprite sheets by unTied Games, credit required",
+  "license": "Free, no redistribution",
   "category": "Effects and particles",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMjY4NTMwLzEyOTkyMTAuZ2lm/original/kiEq7L.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/five-free-pixel-explosions.jpg"
  },
  {
@@ -2469,6 +2941,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk3NTcyNDcucG5n/original/hFFbSn.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/foozle-pixel-magic-effects.jpg"
  },
  {
@@ -2481,6 +2956,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMxNzMwNTYxLmdpZg==/original/li2yDX.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-pixel-fx-for-jams.jpg"
  },
  {
@@ -2493,6 +2971,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI2ODczNjUyLnBuZw==/original/v8fqV0.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/frostwindz-fire-explosions.jpg"
  },
  {
@@ -2505,6 +2986,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI2MDg4ODQ4LnBuZw==/original/sBQuDI.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/frostwindz-smoke-and-dust.jpg"
  },
  {
@@ -2517,6 +3001,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/8276b7811dbdc9edcb41a452d410b6c51ce10479c8dc4daf47f77b7ef1e2f988/RPicster/Godot-particle-and-vfx-textures",
+  "styles": [],
   "thumb": "thumbs/godot-particle-and-vfx-textures.jpg"
  },
  {
@@ -2529,6 +3014,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/smoke-particles/1b6cb144a9-1677695166/sample.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/kenney-smoke-particles.jpg"
  },
  {
@@ -2541,6 +3029,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/splat-pack/91cb9b703e-1677495346/preview.png",
+  "styles": [],
   "thumb": "thumbs/kenney-splat-pack.jpg"
  },
  {
@@ -2553,6 +3042,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/shock.gif",
+  "styles": [],
   "thumb": "thumbs/lightning-shock-spell.jpg"
  },
  {
@@ -2565,18 +3055,22 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Magic%20Missiles.wav.png",
+  "styles": [],
   "thumb": "thumbs/magic-missiles.jpg"
  },
  {
   "name": "NYKNCK",
   "url": "https://nyknck.itch.io",
-  "what": "Animated pixel hit, fire, wind and magic effect sprites",
-  "license": "Check page",
+  "what": "Animated pixel hit, fire, wind and magic effect sprites, credit required",
+  "license": "Free, no redistribution",
   "category": "Effects and particles",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE2MTc4NzY2LnBuZw==/508x254%23b/lMaHWj.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/nyknck.jpg"
  },
  {
@@ -2589,6 +3083,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMxNzg2NjIwLnBuZw==/original/x6BGqM.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pvfx-foundry.jpg"
  },
  {
@@ -2601,6 +3098,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Preview_33.png",
+  "styles": [],
   "thumb": "thumbs/smoke-aura.jpg"
  },
  {
@@ -2613,6 +3111,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMyOTc4ODg2LmdpZg==/original/rH50M8.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/spellspark-free.jpg"
  },
  {
@@ -2625,6 +3126,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE5MTkzOTQuZ2lm/original/kV1QXj.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/stealthix-animated-effects.jpg"
  },
  {
@@ -2637,18 +3141,24 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIwMTk4ODEuZ2lm/original/crmNOk.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/stealthix-animated-fires.jpg"
  },
  {
   "name": "Super Pixel Effects Mini Pack 1",
   "url": "https://untiedgames.itch.io/super-pixel-effects-mini-pack-1",
-  "what": "Animated pixel explosions, smoke and impact effects",
-  "license": "Check page",
+  "what": "Animated pixel explosions, smoke and impact effects, credit required",
+  "license": "Free, no redistribution",
   "category": "Effects and particles",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzExMDQzNTczLmdpZg==/original/SNZd8A.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/super-pixel-effects-mini-pack-1.jpg"
  },
  {
@@ -2661,6 +3171,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI1MTkwNzMxLmpwZw==/508x254%23b/w7PAWL.jpg",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/xyezawr.jpg"
  },
  {
@@ -2673,6 +3186,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://pixelfx.io/assets/og.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixelfx-io.jpg"
  },
  {
@@ -2685,6 +3201,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/game-icons-net.jpg"
  },
  {
@@ -2697,6 +3214,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/ui-pack/249266460a-1718203984/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-ui-pack.jpg"
  },
  {
@@ -2709,6 +3227,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://cdn.lospec.com/static/homepage/palette-list.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/lospec-palettes.jpg"
  },
  {
@@ -2721,6 +3242,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk2MjIyNTEucG5n/original/ErcJJ%2B.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/complete-ui-essential-pack.jpg"
  },
  {
@@ -2733,6 +3257,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMyMjAyNjEucG5n/original/N7AAxT.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/0x72-dungeonui.jpg"
  },
  {
@@ -2745,6 +3272,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/glitch-icons-preview.png",
+  "styles": [],
   "thumb": "thumbs/100-glitch-icons.jpg"
  },
  {
@@ -2757,6 +3285,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/Red_0.png",
+  "styles": [],
   "thumb": "thumbs/13-unique-cursors.jpg"
  },
  {
@@ -2769,6 +3298,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvOTgwODAvNDU5NDMxLnBuZw==/original/FJtmvp.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/16x16-rpg-item-pack.jpg"
  },
  {
@@ -2781,6 +3313,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/spritesheet_7.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/496-pixel-art-rpg-icons.jpg"
  },
  {
@@ -2793,6 +3328,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/YWv3L.png",
+  "styles": [],
   "thumb": "thumbs/700-rpg-icons.jpg"
  },
  {
@@ -2805,6 +3341,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzg2MTYwODAuZ2lm/original/xkMCRz.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/admurin-s-freebies-mega-pack.jpg"
  },
  {
@@ -2817,6 +3356,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI5OTI0NjguZ2lm/original/LkjB6D.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/controller-keyboard-icons.jpg"
  },
  {
@@ -2829,6 +3371,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/2c310acda9cd6c2b48bed5fed906d72d955b40f676a06d42040efb72172f580e/controllercons/controllercons.github.io",
+  "styles": [],
   "thumb": "thumbs/controllercons.jpg"
  },
  {
@@ -2841,6 +3384,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview2_13.png",
+  "styles": [],
   "thumb": "thumbs/fantasy-icon-pack-ravenmore.jpg"
  },
  {
@@ -2853,6 +3397,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzExOTgyMTM1LnBuZw==/original/XYS1mM.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/fantasy-wooden-gui.jpg"
  },
  {
@@ -2865,6 +3412,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzY1ODUxOTAucG5n/original/05Fbq5.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/franuka-rpg-icon-pack-demo.jpg"
  },
  {
@@ -2877,6 +3427,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE2ODQ3NDQ3LnBuZw==/original/7o4j6m.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/franuka-rpg-ui-pack-demo.jpg"
  },
  {
@@ -2889,6 +3442,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvNDI1NzcvMzIzNTM5LnBuZw==/original/6L8M7x.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/free-pixel-food-henry-software.jpg"
  },
  {
@@ -2901,6 +3457,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/FPAP4_SS.png",
+  "styles": [],
   "thumb": "thumbs/free-ui-asset-pack-1.jpg"
  },
  {
@@ -2913,6 +3470,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/3f607ac8c9a0ffa458c744e242ae386470afc16669dd6c7cf7ec1e786f819c92/rsubtil/controller_icons",
+  "styles": [],
   "thumb": "thumbs/godot-controller-icons.jpg"
  },
  {
@@ -2925,6 +3483,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/ui_big_preview_part.png",
+  "styles": [],
   "thumb": "thumbs/golden-ui.jpg"
  },
  {
@@ -2937,6 +3496,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI5MDY0MDQ2LmdpZg==/original/hfOpu8.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/karsiori.jpg"
  },
  {
@@ -2949,6 +3511,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/board-game-icons/d5c5bd2f28-1674933139/preview.png",
+  "styles": [],
   "thumb": "thumbs/kenney-board-game-icons.jpg"
  },
  {
@@ -2961,6 +3524,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/cursor-pack/20a4fec3b6-1717599288/preview.png",
+  "styles": [],
   "thumb": "thumbs/kenney-cursor-pack.jpg"
  },
  {
@@ -2973,6 +3537,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-fantasy-ui-borders.jpg"
  },
  {
@@ -2985,6 +3550,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/game-icons/349f36a54d-1677661575/preview.png",
+  "styles": [],
   "thumb": "thumbs/kenney-game-icons.jpg"
  },
  {
@@ -2997,6 +3563,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/input-prompts/521ca9b941-1744026983/preview-xbox-series.png",
+  "styles": [],
   "thumb": "thumbs/kenney-input-prompts.jpg"
  },
  {
@@ -3009,6 +3576,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/ui-pack-pixel-adventure/07714c9849-1725434429/sample.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-ui-pack-pixel-adventure.jpg"
  },
  {
@@ -3021,6 +3591,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-ui-pack-sci-fi.jpg"
  },
  {
@@ -3033,6 +3604,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzg3NTg4MDkucG5n/original/M4kqs4.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/keyboard-keys-for-ui.jpg"
  },
  {
@@ -3045,6 +3619,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzU0NTc4MTgucG5n/original/eSdn2Z.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kyrise-s-free-16x16-rpg-icon-pack.jpg"
  },
  {
@@ -3057,6 +3634,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/header1.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/painterly-spell-icons.jpg"
  },
  {
@@ -3069,6 +3649,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzUxMzQ0OTkucG5n/original/xtLp44.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-mart.jpg"
  },
  {
@@ -3081,6 +3664,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE0MjE3ODg5LnBuZw==/original/%2B9eRPm.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pixel-potions-pack-free-samples.jpg"
  },
  {
@@ -3093,18 +3679,24 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIxNDI0NjA4LmdpZg==/original/LITx9L.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/pocket-inventory-player-ui.jpg"
  },
  {
   "name": "Prinbles",
   "url": "https://prinbles.itch.io",
   "what": "Flat and cartoon GUI kits and button packs",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Icons and UI",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzEzMzg2MTUyLnBuZw==/508x254%23b/FfKpp%2B.png",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/prinbles.jpg"
  },
  {
@@ -3117,6 +3709,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/roguelikeitemsx3_1.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/roguelike-rpg-items.jpg"
  },
  {
@@ -3129,6 +3724,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/muestra-final.png",
+  "styles": [],
   "thumb": "thumbs/rpg-game-ui.jpg"
  },
  {
@@ -3141,6 +3737,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview_6.jpg",
+  "styles": [],
   "thumb": "thumbs/rpg-gui-construction-kit.jpg"
  },
  {
@@ -3153,6 +3750,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMjczNjkxLzEzMjUyODkuZ2lm/original/FCGtFM.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/shikashi-s-fantasy-icons-pack.jpg"
  },
  {
@@ -3165,6 +3765,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1Nzg2ODM0LmdpZg==/original/%2FbdSj1.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/simple-pixel-cursors.jpg"
  },
  {
@@ -3177,6 +3780,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzk0NjEwNTYuZ2lm/original/PrU8Iu.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/sprout-lands-ui-pack.jpg"
  },
  {
@@ -3189,30 +3795,37 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI1NDcxNDI3LnBuZw==/508x254%23b/jl4lF3.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/toffeecraft.jpg"
  },
  {
   "name": "Wenrexa",
   "url": "https://wenrexa.itch.io",
   "what": "Sci-fi, minimal and casual game UI kits and icons",
-  "license": "Check page",
+  "license": "Varies",
   "category": "Icons and UI",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzYyNTc4MTMuanBn/508x254%23bb/uIcdgt.jpg",
+  "styles": [],
   "thumb": "thumbs/wenrexa.jpg"
  },
  {
   "name": "2D Cartoon Mobile Game UI Pack",
   "url": "https://graphicburger.com/mobile-game-gui/",
   "what": "Layered PSD of cartoon buttons, panels and icons",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Icons and UI",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://graphicburger.com/wp-content/uploads/2013/09/Mobile-Game-GUI-300-21.jpg",
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/2d-cartoon-mobile-game-ui-pack.jpg"
  },
  {
@@ -3225,6 +3838,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1aacb328-99b6-45b3-9d42-810ee038e312/d25c1np-bba07146-c752-4864-bf8a-1c19b11f9ed9.png/v1/fill/w_476,h_1020/420_pixel_art_icons_for_rpg_by_7soul1_d25c1np-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTAyMCIsInBhdGgiOiIvZi8xYWFjYjMyOC05OWI2LTQ1YjMtOWQ0Mi04MTBlZTAzOGUzMTIvZDI1YzFucC1iYmEwNzE0Ni1jNzUyLTQ4NjQtYmY4YS0xYzE5YjExZjllZDkucG5nIiwid2lkdGgiOiI8PTQ3NiJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.JsTucgNxWQPWmT8DRmm4uYH7eoLg7JJ2X2EzJo4sXw0",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/420-pixel-art-icons-for-rpgs.jpg"
  },
  {
@@ -3237,6 +3853,7 @@
   "credit": false,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/controller-and-keyboard-prompts.jpg"
  },
  {
@@ -3249,6 +3866,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/material-symbols/material_symbols.jpg",
+  "styles": [],
   "thumb": "thumbs/google-material-icons.jpg"
  },
  {
@@ -3261,6 +3879,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://icon-sets.iconify.design/og-image.png",
+  "styles": [],
   "thumb": "thumbs/iconify.jpg"
  },
  {
@@ -3273,6 +3892,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://iconi.to/og-default.png",
+  "styles": [],
   "thumb": "thumbs/iconito-game-food-icons.jpg"
  },
  {
@@ -3284,7 +3904,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Kenney Playing Cards Pack",
@@ -3296,7 +3917,23 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/playing-cards-pack/449d7612dc-1677495902/preview-a.png",
+  "styles": [],
   "thumb": "thumbs/kenney-playing-cards-pack.jpg"
+ },
+ {
+  "name": "World Pixel UI free samples",
+  "url": "https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker",
+  "what": "Pixel UI samples for Godot 4 and RPG Maker plus 100 icons, AI assisted (script-drawn); free for commercial games",
+  "license": "Free, no redistribution",
+  "category": "Icons and UI",
+  "commercial": true,
+  "credit": null,
+  "redistribute": false,
+  "image": "https://opengraph.githubassets.com/a5cca57dfc3ddcc352c56f8715482337bb7043243ed51ae487334f0173867110/DLAte-1201/free-pixel-ui-godot-rpgmaker",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/world-pixel-ui-free-samples.jpg"
  },
  {
   "name": "Quaternius",
@@ -3308,6 +3945,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://quaternius.com/assets/images/fullres/metadata.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/quaternius.jpg"
  },
  {
@@ -3320,6 +3960,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM0MTI2MTcwLnBuZw==/508x254%23b/mqgiC9.png",
+  "styles": [],
   "thumb": "thumbs/kay-lousberg-kaykit.jpg"
  },
  {
@@ -3332,6 +3973,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://polyhaven.com/api/og-image?type=models",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/poly-haven-models.jpg"
  },
  {
@@ -3344,6 +3988,9 @@
   "credit": null,
   "redistribute": true,
   "image": "https://poly.pizza/img/socialPreview.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/poly-pizza.jpg"
  },
  {
@@ -3356,18 +4003,22 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Hand drawn"
+  ],
   "thumb": "thumbs/sketchfab-free-models.jpg"
  },
  {
   "name": "Mixamo",
   "url": "https://www.mixamo.com",
   "what": "Free rigging and motion capture animations for 3D characters",
-  "license": "Check page",
+  "license": "Free",
   "category": "3D models",
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "ACCAD Open Motion Project",
@@ -3379,6 +4030,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/accad-open-motion-project.jpg"
  },
  {
@@ -3391,30 +4043,39 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE2NjU5NjkzLnBuZw==/508x254%23b/zGFGuq.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/ace-spectre.jpg"
  },
  {
   "name": "AlmsyONE",
   "url": "https://almsyone.itch.io",
   "what": "Low poly dungeon, medieval village, western and sci-fi kits",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "3D models",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMyODEyMDc4LnBuZw==/508x254%23b/ktvqJo.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/almsyone.jpg"
  },
  {
   "name": "Amano007",
   "url": "https://amano007.itch.io",
   "what": "Free low poly and PSX samplers for interiors, taverns and roadside stops",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "3D models",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMzNTIyMzg2LnBuZw==/508x254%23b/CHyELX.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/amano007.jpg"
  },
  {
@@ -3427,6 +4088,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI4ODU5NzU5LmdpZg==/original/3Hplb8.gif",
+  "styles": [],
   "thumb": "thumbs/assethunts.jpg"
  },
  {
@@ -3439,6 +4101,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzM0MDM1OTU4LmpwZw==/original/NGtyiO.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/avramania.jpg"
  },
  {
@@ -3451,6 +4116,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/f793d39b7a03f380254d4247c4883a84eca33a5615f0152c797f123bfa04d3c4/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset",
+  "styles": [],
   "thumb": "thumbs/bandai-namco-research-motion-dataset.jpg"
  },
  {
@@ -3463,6 +4129,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM0MTQxMzYyLnBuZw==/508x254%23b/NIm2vd.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/bigfe.jpg"
  },
  {
@@ -3475,6 +4144,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMwODg5OTkyLnBuZw==/508x254%23b/%2F%2BisiW.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/bitkiln.jpg"
  },
  {
@@ -3487,6 +4159,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://blendswap.com/android-chrome-512x512.png",
+  "styles": [],
   "thumb": "thumbs/blend-swap.jpg"
  },
  {
@@ -3498,7 +4171,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Blendkit",
@@ -3509,7 +4183,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Broken Vector: Free Low Poly Pack",
@@ -3521,6 +4196,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMTU2MzAzLzcxNzM0My5qcGc=/original/1oL9mP.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/broken-vector-free-low-poly-pack.jpg"
  },
  {
@@ -3533,6 +4211,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzgwMTI2MTMucG5n/original/h5v0Oy.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/broken-vector-ultimate-low-poly-dungeon.jpg"
  },
  {
@@ -3545,6 +4226,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/0875052c7ab84d269990668e663cc64cf62108faa4b7bf28858435829c455fe4/SkywolfGameStudios/CC0Tree",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/cc0tree.jpg"
  },
  {
@@ -3557,6 +4241,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzExMTYwMTExLnBuZw==/508x254%23b/mHAb3C.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/cenji.jpg"
  },
  {
@@ -3569,6 +4256,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM0MDE2NDM0LmpwZw==/508x254%23b/m6EOep.jpg",
+  "styles": [],
   "thumb": "thumbs/cinevva-animations.jpg"
  },
  {
@@ -3581,6 +4269,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzMzAwNDEzLnBuZw==/508x254%23bb/Hunycv.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/deezbunz.jpg"
  },
  {
@@ -3593,6 +4284,7 @@
   "credit": null,
   "redistribute": false,
   "image": "http://devassets.com/img/dev-assets-promo.jpg",
+  "styles": [],
   "thumb": "thumbs/dev-assets.jpg"
  },
  {
@@ -3605,6 +4297,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM0MTAzNTk4LnBuZw==/508x254%23b/s84j9A.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/elbolilloduro.jpg"
  },
  {
@@ -3617,6 +4312,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://static.fab.com/static/builds/web/dist/frontend/assets/images/seo/fdf942ac474b5c4825413520bb6fd4eb-v1.webp",
+  "styles": [],
   "thumb": "thumbs/fab.jpg"
  },
  {
@@ -3629,6 +4325,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI5MDgzODU0LnBuZw==/original/HXvGHU.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/fertile-soil-productions.jpg"
  },
  {
@@ -3641,6 +4340,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMxMTEwMjgyLmpwZw==/508x254%23b/PPeIwk.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/gobkit.jpg"
  },
  {
@@ -3653,6 +4355,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMzOTk2MDYzLnBuZw==/508x254%23b/L1P7h4.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/gravy-assets.jpg"
  },
  {
@@ -3665,18 +4370,24 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE2MzI1Mjg5LnBuZw==/508x254%23b/p1Pefr.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/jinvira.jpg"
  },
  {
   "name": "Kenney 3D assets",
   "url": "https://kenney.nl/assets/category:3D",
   "what": "Modular low poly kits for cities, nature, cars, space and dungeons",
-  "license": "Check page",
+  "license": "CC0",
   "category": "3D models",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://kenney.nl/data/img/kenney-promo.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-3d-assets.jpg"
  },
  {
@@ -3689,6 +4400,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/031f3cc9f3e5885bc576d29f2e3810b0d0a651e0d1eb7856a6ba63c3b52f7d13/KhronosGroup/glTF-Sample-Assets",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/khronos-gltf-sample-assets.jpg"
  },
  {
@@ -3701,6 +4415,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://kinemiq.app/wp-content/themes/kinemiq/assets/og.jpg?v=1791824320",
+  "styles": [],
   "thumb": "thumbs/kinemiq-studio.jpg"
  },
  {
@@ -3713,6 +4428,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMyNDA4NzI0LnBuZw==/original/uZFiXe.png",
+  "styles": [],
   "thumb": "thumbs/liftline-frames-pack-01.jpg"
  },
  {
@@ -3725,6 +4441,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE0Njk4MDc3LnBuZw==/original/VZqdYE.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/low-poly-people.jpg"
  },
  {
@@ -3737,6 +4456,9 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzM0MDg4NDUyLnBuZw==/508x254%23b/ukA%2Bw%2B.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/lowbit-lab.jpg"
  },
  {
@@ -3749,18 +4471,24 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/monogon.jpg"
  },
  {
   "name": "NaiveGoblin",
   "url": "https://naivegoblin.itch.io",
   "what": "Low poly winter, western town and modular environment kits",
-  "license": "Check page",
+  "license": "Varies",
   "category": "3D models",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI3ODcxOTY4LnBuZw==/508x254%23b/xn4u4e.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/naivegoblin.jpg"
  },
  {
@@ -3773,6 +4501,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/3d/web/images/3d-portal-top-background.png?w=1024&h=576&fit=clip",
+  "styles": [],
   "thumb": "thumbs/nasa-3d-resources.jpg"
  },
  {
@@ -3785,6 +4514,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzNTA2MTk4LnBuZw==/508x254%23b/N%2BKHoa.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/orvakoz.jpg"
  },
  {
@@ -3797,6 +4529,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/28c63caf980aef8a6ef212e5cb696722a4a20301c8c5c0f3a8e9a47d632336d0/lucas-martinic/polyfork-catalog",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/polyfork-catalog.jpg"
  },
  {
@@ -3809,6 +4544,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/62eebed428327d2903288fd0c691283cb6c935d6ea6f46473023056c03080f1c/ToxSam/cc0-models-Polygonal-Mind",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/polygonal-mind-cc0-3d-models.jpg"
  },
  {
@@ -3821,6 +4559,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEwMDE0MjA3LmpwZw==/original/E2vCgZ.jpg",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/psx-style-cars.jpg"
  },
  {
@@ -3833,6 +4574,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/ffa82c27f006ec87fa87ce9d083fc3dcebdb60c3ac244aeb0ad26504b39ba648/Miziziziz/Retro3DGraphicsCollection",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/retro-3d-graphics-collection.jpg"
  },
  {
@@ -3845,6 +4589,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzMzNjMxNjg1LnBuZw==/original/pevnMs.png",
+  "styles": [],
   "thumb": "thumbs/scifi-vehicles-demo-pack.jpg"
  },
  {
@@ -3857,6 +4602,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/sfu-motion-capture-database.jpg"
  },
  {
@@ -3868,7 +4614,10 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": [
+   "Realistic"
+  ]
  },
  {
   "name": "Stark Crafts",
@@ -3880,6 +4629,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIwNjU0NDA2LnBuZw==/508x254%23b/VJ2P3h.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/stark-crafts.jpg"
  },
  {
@@ -3892,6 +4644,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://static.wixstatic.com/media/b36d2d_080f2dd3e7cc497cba4f0152b7fefcf5%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b36d2d_080f2dd3e7cc497cba4f0152b7fefcf5%7Emv2.png",
+  "styles": [],
   "thumb": "thumbs/the-base-mesh.jpg"
  },
  {
@@ -3904,6 +4657,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzODE4ODQwLnBuZw==/508x254%23b/6%2BNzzM.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/the-fool-s-foundry.jpg"
  },
  {
@@ -3916,18 +4672,25 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM0MTI2MDMzLnBuZw==/508x254%23b/676iFj.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/tiny-treats.jpg"
  },
  {
   "name": "Vuena",
   "url": "https://vuena.itch.io",
   "what": "Free low poly and PBR samplers for animals, interiors and props",
-  "license": "Check page",
+  "license": "Varies",
   "category": "3D models",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzNzc0MDQ2LmpwZw==/508x254%23b/iuyfGL.jpg",
+  "styles": [
+   "Low poly",
+   "Realistic"
+  ],
   "thumb": "thumbs/vuena.jpg"
  },
  {
@@ -3940,6 +4703,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMyNzg5NDU1LnBuZw==/508x254%23b/jXRNfg.png",
+  "styles": [],
   "thumb": "thumbs/willowboxart.jpg"
  },
  {
@@ -3952,6 +4716,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzExMjg5Mzk2LmdpZg==/original/uqk7Au.gif",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/zsky.jpg"
  },
  {
@@ -3964,18 +4731,20 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/blender-3d-models.jpg"
  },
  {
   "name": "Free Character Animations (rancidmilk)",
   "url": "https://rancidmilk.itch.io/free-character-animations",
-  "what": "2,000+ humanoid motion capture animations",
-  "license": "Check page",
+  "what": "2,000+ humanoid motion capture animations, not for resale",
+  "license": "Free",
   "category": "3D models",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEzNDM2Njg5LnBuZw==/original/NO00vo.png",
+  "styles": [],
   "thumb": "thumbs/free-character-animations-rancidmilk.jpg"
  },
  {
@@ -3988,6 +4757,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://scenecrate.com/worlds/buildings/category.webp",
+  "styles": [],
   "thumb": "thumbs/scenecrate.jpg"
  },
  {
@@ -4000,6 +4770,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/castle-kit/b047abca12-1711543631/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-castle-kit.jpg"
  },
  {
@@ -4012,6 +4785,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-food-kit.jpg"
  },
  {
@@ -4024,6 +4800,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/furniture-kit/4573c6a40b-1677580842/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-furniture-kit.jpg"
  },
  {
@@ -4036,6 +4815,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/nature-kit/656a90532f-1677698896/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-nature-kit.jpg"
  },
  {
@@ -4048,6 +4830,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/pirate-kit/32cfbe372c-1771333087/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-pirate-kit.jpg"
  },
  {
@@ -4060,6 +4845,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/platformer-kit/12fa6cafde-1775122247/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-platformer-kit.jpg"
  },
  {
@@ -4072,6 +4860,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/racing-kit/fbc58ae3cd-1677580945/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-racing-kit.jpg"
  },
  {
@@ -4084,7 +4875,197 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/space-kit/28e67de6d9-1677698968/sample.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/kenney-space-kit.jpg"
+ },
+ {
+  "name": "Quaternius Universal Animation Library",
+  "url": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "what": "120+ humanoid animations on one universal rig",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/universalanimationlibrary.jpg",
+  "styles": [],
+  "thumb": "thumbs/quaternius-universal-animation-library.jpg"
+ },
+ {
+  "name": "Quaternius Universal Animation Library 2",
+  "url": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "what": "130+ more humanoid animations on the same rig",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/universalanimationlibrary2.jpg",
+  "styles": [],
+  "thumb": "thumbs/quaternius-universal-animation-library-2.jpg"
+ },
+ {
+  "name": "Quaternius Universal Base Characters",
+  "url": "https://quaternius.com/packs/universalbasecharacters.html",
+  "what": "6 rigged base characters, male and female, in three proportions",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/universalbasecharacters.jpg",
+  "styles": [],
+  "thumb": "thumbs/quaternius-universal-base-characters.jpg"
+ },
+ {
+  "name": "Quaternius Ultimate Animated Characters",
+  "url": "https://quaternius.com/packs/ultimatedanimatedcharacter.html",
+  "what": "50+ low poly animated characters",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/ultimateanimatedcharacter.jpg",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/quaternius-ultimate-animated-characters.jpg"
+ },
+ {
+  "name": "Quaternius Ultimate Monsters",
+  "url": "https://quaternius.com/packs/ultimatemonsters.html",
+  "what": "50 low poly animated monsters",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/ultimatemonsters.jpg",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/quaternius-ultimate-monsters.jpg"
+ },
+ {
+  "name": "Quaternius Ultimate Animated Animals",
+  "url": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "what": "12 low poly animals with 12+ animations each",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://quaternius.com/assets/images/fullres/ultimateanimatedanimal.jpg",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/quaternius-ultimate-animated-animals.jpg"
+ },
+ {
+  "name": "KayKit Adventurers",
+  "url": "https://kaylousberg.itch.io/kaykit-adventurers",
+  "what": "5 rigged low poly fantasy heroes with weapons",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://img.itch.zone/aW1nLzM0MTI2MTQyLnBuZw==/original/%2F%2B11mQ.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kaykit-adventurers.jpg"
+ },
+ {
+  "name": "KayKit Character Animations",
+  "url": "https://kaylousberg.itch.io/kaykit-character-animations",
+  "what": "150+ humanoid animations for low poly characters",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://img.itch.zone/aW1nLzM0MTI2MTYxLnBuZw==/original/YuwyK5.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kaykit-character-animations.jpg"
+ },
+ {
+  "name": "Kenney Blocky Characters",
+  "url": "https://kenney.nl/assets/blocky-characters",
+  "what": "20 animated blocky low poly characters",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://kenney.nl/assets/https&#x3A;&#x2F;&#x2F;kenney.nl&#x2F;media&#x2F;pages&#x2F;assets&#x2F;blocky-characters&#x2F;4ace046751-1797792047&#x2F;preview.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kenney-blocky-characters.jpg"
+ },
+ {
+  "name": "Kenney Mini Characters",
+  "url": "https://kenney.nl/assets/mini-characters",
+  "what": "Small animated low poly people and accessories",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://kenney.nl/assets/https&#x3A;&#x2F;&#x2F;kenney.nl&#x2F;media&#x2F;pages&#x2F;assets&#x2F;mini-characters&#x2F;357d1a9452-1797791697&#x2F;preview.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kenney-mini-characters.jpg"
+ },
+ {
+  "name": "Kenney Animated Characters: Protagonists",
+  "url": "https://kenney.nl/assets/animated-characters-protagonists",
+  "what": "Rigged low poly heroes with animations",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://kenney.nl/assets/https&#x3A;&#x2F;&#x2F;kenney.nl&#x2F;media&#x2F;pages&#x2F;assets&#x2F;animated-characters-protagonists&#x2F;fca55ae0ec-1797791847&#x2F;sample.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kenney-animated-characters-protagonists.jpg"
+ },
+ {
+  "name": "Kenney Animated Characters: Survivors",
+  "url": "https://kenney.nl/assets/animated-characters-survivors",
+  "what": "Rigged low poly survivors with animations",
+  "license": "CC0",
+  "category": "3D models",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://kenney.nl/assets/https&#x3A;&#x2F;&#x2F;kenney.nl&#x2F;media&#x2F;pages&#x2F;assets&#x2F;animated-characters-survivors&#x2F;de34934a09-1797791849&#x2F;preview.png",
+  "styles": [
+   "Low poly"
+  ],
+  "thumb": "thumbs/kenney-animated-characters-survivors.jpg"
+ },
+ {
+  "name": "100STYLE Dataset",
+  "url": "https://zenodo.org/records/8127870",
+  "what": "Motion capture of walking and running in 100 styles",
+  "license": "CC BY",
+  "category": "3D models",
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
+  "image": null,
+  "styles": [],
+  "thumb": "thumbs/100style-dataset.jpg"
  },
  {
   "name": "Poly Haven",
@@ -4096,6 +5077,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://cdn.polyhaven.com/site_images/home/window_rend.jpg?width=630&quality=95&v=61684774",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/poly-haven.jpg"
  },
  {
@@ -4108,6 +5092,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://ambientcg.com/api/metaimage-list",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/ambientcg.jpg"
  },
  {
@@ -4120,6 +5107,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzU4OTc4NDMucG5n/original/N5PRcr.png",
+  "styles": [],
   "thumb": "thumbs/tiny-texture-pack.jpg"
  },
  {
@@ -4132,6 +5120,9 @@
   "credit": false,
   "redistribute": true,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/cgbookcase.jpg"
  },
  {
@@ -4144,6 +5135,9 @@
   "credit": false,
   "redistribute": true,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/3dtextures-me.jpg"
  },
  {
@@ -4156,6 +5150,9 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/3dassets-one.jpg"
  },
  {
@@ -4168,18 +5165,24 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzMDQ0MjkzLnBuZw==/original/MyQDsk.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/crunch-psx-free.jpg"
  },
  {
   "name": "FreePBR",
   "url": "https://freepbr.com",
   "what": "Seamless PBR texture sets for game engines",
-  "license": "Check page",
+  "license": "Free, non-commercial",
   "category": "Textures and HDRIs",
-  "commercial": null,
+  "commercial": false,
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/freepbr.jpg"
  },
  {
@@ -4192,6 +5195,10 @@
   "credit": null,
   "redistribute": null,
   "image": "https://freestylized.com/wp-content/uploads/2023/08/webview-seo-fs.jpg",
+  "styles": [
+   "Hand drawn",
+   "Realistic"
+  ],
   "thumb": "thumbs/freestylized.jpg"
  },
  {
@@ -4204,18 +5211,24 @@
   "credit": null,
   "redistribute": false,
   "image": "https://hdri-skies.com/wp-content/uploads/2025/01/hdri_sky_898-scaled.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/hdri-skies.jpg"
  },
  {
   "name": "HDRMaps Freebies",
   "url": "https://hdrmaps.com/freebies/",
   "what": "High-resolution EXR HDRI skies and environment maps",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Textures and HDRIs",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://hdrmaps.com/wp-content/uploads/2022/04/Social_Thumbnail.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/hdrmaps-freebies.jpg"
  },
  {
@@ -4228,6 +5241,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/prototype-textures/f2ebc51899-1677578302/sample.png",
+  "styles": [],
   "thumb": "thumbs/kenney-prototype-textures.jpg"
  },
  {
@@ -4240,6 +5254,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://www.lazytextures.com/Img/Image1.webp",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/lazytextures.jpg"
  },
  {
@@ -4252,6 +5269,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzcyOTIwMDQucG5n/original/G4TpQ7.png",
+  "styles": [
+   "Low poly"
+  ],
   "thumb": "thumbs/little-martian.jpg"
  },
  {
@@ -4264,6 +5284,10 @@
   "credit": null,
   "redistribute": false,
   "image": "https://www.lotpixel.com/static/images/home/cona-archviz.webp",
+  "styles": [
+   "Pixel art",
+   "Realistic"
+  ],
   "thumb": "thumbs/lotpixel.jpg"
  },
  {
@@ -4276,6 +5300,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004800/a004851/starmap_2020_4k_print.jpg?w=1024&h=512&fit=clip",
+  "styles": [],
   "thumb": "thumbs/nasa-svs-deep-star-maps.jpg"
  },
  {
@@ -4288,6 +5313,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/223796982/4acf3a80-1250-11ea-90b4-877cb5ea7693",
+  "styles": [],
   "thumb": "thumbs/nidorx-matcaps.jpg"
  },
  {
@@ -4300,6 +5326,9 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/noemotion-hdrs.jpg"
  },
  {
@@ -4312,6 +5341,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.openfootage.net/wp-content/uploads/2014/01/cropped-Openfootagelgo_fastbill2-1.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/openfootage.jpg"
  },
  {
@@ -4324,6 +5356,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/philipk-texture-sets.jpg"
  },
  {
@@ -4336,6 +5369,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIwOTAwMjc3LnBuZw==/original/vj3mcn.png",
+  "styles": [],
   "thumb": "thumbs/planet-surface-skyboxes.jpg"
  },
  {
@@ -4348,6 +5382,9 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/sharetextures.jpg"
  },
  {
@@ -4360,6 +5397,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://www.solarsystemscope.com/images/sss_og.jpg",
+  "styles": [],
   "thumb": "thumbs/solar-system-scope-textures.jpg"
  },
  {
@@ -4372,6 +5410,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://stylizedtextures.com/images/og-image.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/stylizedtextures.jpg"
  },
  {
@@ -4384,6 +5425,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/texture-ninja.jpg"
  },
  {
@@ -4395,7 +5437,10 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": [
+   "Realistic"
+  ]
  },
  {
   "name": "TextureCan",
@@ -4407,6 +5452,9 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/texturecan.jpg"
  },
  {
@@ -4419,18 +5467,24 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/textures-com.jpg"
  },
  {
   "name": "Yughues (Nobiax) on OpenGameArt",
   "url": "https://opengameart.org/users/yughues",
   "what": "Large archive of seamless PBR surface textures and 3D foliage",
-  "license": "Check page",
+  "license": "Varies",
   "category": "Textures and HDRIs",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://opengameart.org/sites/default/files/pictures/picture-1170-1499781339.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/yughues-nobiax-on-opengameart.jpg"
  },
  {
@@ -4443,6 +5497,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://3dtexel.com/wp-content/uploads/2026/09/og-3dtexel-default.jpg",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/3dtexel.jpg"
  },
  {
@@ -4455,6 +5512,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://cc0materials.com/opengraph-image",
+  "styles": [
+   "Realistic"
+  ],
   "thumb": "thumbs/cc0-materials.jpg"
  },
  {
@@ -4467,6 +5527,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/textureking.jpg"
  },
  {
@@ -4478,7 +5539,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Kenney audio",
@@ -4490,7 +5552,21 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/data/img/kenney-promo.png",
+  "styles": [],
   "thumb": "thumbs/kenney-audio.jpg"
+ },
+ {
+  "name": "Awesome Free Game Sounds",
+  "url": "https://github.com/loocnguyn/awesome-free-game-sounds",
+  "what": "120 sounds for menus, combat, magic, footsteps and retro games",
+  "license": "CC0",
+  "category": "Sound effects",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengraph.githubassets.com/ba73e4999f4b031d37dd72d55645c83c7e97153123577cfe953c0d62df67aab6/loocnguyn/awesome-free-game-sounds",
+  "styles": [],
+  "thumb": "thumbs/awesome-free-game-sounds.jpg"
  },
  {
   "name": "512 Sound Effects (8-bit)",
@@ -4502,6 +5578,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sfx%20pack%20preview.mp3.png",
+  "styles": [],
   "thumb": "thumbs/512-sound-effects-8-bit.jpg"
  },
  {
@@ -4514,6 +5591,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI1MTUzODEucG5n/original/Yf1Kur.png",
+  "styles": [],
   "thumb": "thumbs/kronbits-free-sfx.jpg"
  },
  {
@@ -4526,6 +5604,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE2OTY5NDU0LmpwZw==/original/vXogd4.jpg",
+  "styles": [],
   "thumb": "thumbs/rpg-essentials-sfx.jpg"
  },
  {
@@ -4538,6 +5617,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://cdn.sonniss.com/storage/2025/03/Sonniss-Metaimage.png",
+  "styles": [],
   "thumb": "thumbs/sonniss-gdc-bundles.jpg"
  },
  {
@@ -4550,6 +5630,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/freesound.jpg"
  },
  {
@@ -4562,6 +5643,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://assets.mixkit.co/static/OG-meta/sound-effects.png",
+  "styles": [],
   "thumb": "thumbs/mixkit-game-sounds.jpg"
  },
  {
@@ -4573,7 +5655,8 @@
   "commercial": true,
   "credit": null,
   "redistribute": false,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Universal UI Soundpack",
@@ -4585,6 +5668,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEyMjE3NjkwLnBuZw==/original/OkWp%2BY.png",
+  "styles": [],
   "thumb": "thumbs/universal-ui-soundpack.jpg"
  },
  {
@@ -4597,54 +5681,59 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzExNTcyNzUwLnBuZw==/original/R5k8C2.png",
+  "styles": [],
   "thumb": "thumbs/retro-sounds.jpg"
  },
  {
   "name": "FilmCow SFX",
   "url": "https://filmcow.itch.io/filmcow-sfx",
   "what": "Big general sound effects library",
-  "license": "Check page",
+  "license": "Free",
   "category": "Sound effects",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzEwOTgxOTY2LmpwZw==/original/FjN2MU.jpg",
+  "styles": [],
   "thumb": "thumbs/filmcow-sfx.jpg"
  },
  {
   "name": "Shapeforms Free SFX",
   "url": "https://shapeforms.itch.io/shapeforms-audio-free-sfx",
   "what": "Sci-fi, UI and impact sounds",
-  "license": "Check page",
+  "license": "Free",
   "category": "Sound effects",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzQ2NTYxNTAuanBn/original/8Z160p.jpg",
+  "styles": [],
   "thumb": "thumbs/shapeforms-free-sfx.jpg"
  },
  {
   "name": "8-bit and 16-bit SFX",
   "url": "https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack",
   "what": "Short retro sound pack",
-  "license": "Check page",
+  "license": "Free",
   "category": "Sound effects",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1hZ2UvMTk3MTA3LzkyMTc1MC5wbmc=/original/xXn338.png",
+  "styles": [],
   "thumb": "thumbs/8-bit-and-16-bit-sfx.jpg"
  },
  {
   "name": "Zapsplat",
   "url": "https://www.zapsplat.com",
-  "what": "Large sound library, free account",
-  "license": "Check page",
+  "what": "Large sound library, free account, credit required on the free plan",
+  "license": "Free, no redistribution",
   "category": "Sound effects",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/zapsplat.jpg"
  },
  {
@@ -4657,6 +5746,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/coin.mp3.png",
+  "styles": [],
   "thumb": "thumbs/10-8-bit-coin-sounds.jpg"
  },
  {
@@ -4669,6 +5759,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/metal_wood_prev.ogg.png",
+  "styles": [],
   "thumb": "thumbs/100-cc0-metal-and-wood-sfx.jpg"
  },
  {
@@ -4681,6 +5772,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sfx_prev_0.ogg.png",
+  "styles": [],
   "thumb": "thumbs/100-cc0-sfx.jpg"
  },
  {
@@ -4693,6 +5785,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sfx100v2_prev.ogg.png",
+  "styles": [],
   "thumb": "thumbs/100-cc0-sfx-2.jpg"
  },
  {
@@ -4705,6 +5798,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/GAME%20SOUND%20FX.mp3.png",
+  "styles": [],
   "thumb": "thumbs/100-game-sound-effects.jpg"
  },
  {
@@ -4717,18 +5811,20 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/p_0.mp3.png",
+  "styles": [],
   "thumb": "thumbs/11-male-human-pain-and-death-sounds.jpg"
  },
  {
   "name": "20 Sword Sound Effects (Attacks and Clashes)",
   "url": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
   "what": "Sword swings, blade clashes and metallic hits by StarNinjas",
-  "license": "Check page",
+  "license": "CC0",
   "category": "Sound effects",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sword_preview_1.ogg.png",
+  "styles": [],
   "thumb": "thumbs/20-sword-sound-effects-attacks-and-clashes.jpg"
  },
  {
@@ -4741,6 +5837,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/wood.mp3.png",
+  "styles": [],
   "thumb": "thumbs/35-wooden-cracks-hits-and-destructions.jpg"
  },
  {
@@ -4753,6 +5850,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/retro_sfx_prev.ogg.png",
+  "styles": [],
   "thumb": "thumbs/50-cc0-retro-synth-sfx.jpg"
  },
  {
@@ -4765,6 +5863,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/sci-fi-prev.ogg.png",
+  "styles": [],
   "thumb": "thumbs/50-cc0-sci-fi-sfx.jpg"
  },
  {
@@ -4777,6 +5876,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/bfh1_prev.ogg.png",
+  "styles": [],
   "thumb": "thumbs/75-cc0-breaking-falling-and-hit-sfx.jpg"
  },
  {
@@ -4789,6 +5889,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/04_fire_explosion_04_medium.ogg.png",
+  "styles": [],
   "thumb": "thumbs/8-magic-attacks.jpg"
  },
  {
@@ -4801,6 +5902,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/RetroSounds.mp3.png",
+  "styles": [],
   "thumb": "thumbs/8-bit-sound-effect-pack.jpg"
  },
  {
@@ -4813,6 +5915,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/8-Bit%20Sample.mp3.png",
+  "styles": [],
   "thumb": "thumbs/8-bit-sound-effects-library.jpg"
  },
  {
@@ -4825,6 +5928,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/creatures_sfx_prev_0.ogg.png",
+  "styles": [],
   "thumb": "thumbs/80-cc0-creature-sfx.jpg"
  },
  {
@@ -4837,6 +5941,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/0ae6cec28c76a6061c24c9843ef90aa8702ccd1bb28ad0179a1a244ec1bc09f1/cportka/8bit-sfx",
+  "styles": [],
   "thumb": "thumbs/8bit-sfx.jpg"
  },
  {
@@ -4849,6 +5954,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/99sounds.jpg"
  },
  {
@@ -4860,7 +5966,8 @@
   "commercial": true,
   "credit": null,
   "redistribute": false,
-  "image": "https://www.adobe.com/products/audition/offers/media_1bea861ea1ef405b44f72dc809388b23fa45a1c38.png?width=1200&#x26;format=pjpg&#x26;optimize=medium"
+  "image": "https://www.adobe.com/products/audition/offers/media_1bea861ea1ef405b44f72dc809388b23fa45a1c38.png?width=1200&#x26;format=pjpg&#x26;optimize=medium",
+  "styles": []
  },
  {
   "name": "BBC Sound Effects",
@@ -4872,18 +5979,20 @@
   "credit": null,
   "redistribute": null,
   "image": "https://ichef.bbci.co.uk/images/ic/480xn/p0btcpk0.png",
+  "styles": [],
   "thumb": "thumbs/bbc-sound-effects.jpg"
  },
  {
   "name": "BigSoundBank",
   "url": "https://bigsoundbank.com/",
   "what": "Foley, nature, animals, vehicles and everyday sound recordings",
-  "license": "Check page",
+  "license": "CC0",
   "category": "Sound effects",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/bigsoundbank.jpg"
  },
  {
@@ -4896,6 +6005,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI5MjY5MDMyLnBuZw==/original/JBv8eB.png",
+  "styles": [],
   "thumb": "thumbs/blip8-sounds.jpg"
  },
  {
@@ -4908,6 +6018,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE5ODQ2MjYucG5n/original/9q2FbX.png",
+  "styles": [],
   "thumb": "thumbs/cici-fyre-bright-female-voice-clips.jpg"
  },
  {
@@ -4920,6 +6031,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIwNDgxMDUucG5n/original/CALs2T.png",
+  "styles": [],
   "thumb": "thumbs/cici-fyre-rpg-voice-starter-pack.jpg"
  },
  {
@@ -4932,6 +6044,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzg5MTgwMDEucG5n/original/xLpmsH.png",
+  "styles": [],
   "thumb": "thumbs/coloralpha-50-menu-interface-sfx.jpg"
  },
  {
@@ -4944,6 +6057,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montage-sfx-20121116%40113925.ogg.png",
+  "styles": [],
   "thumb": "thumbs/door-open-door-close-set.jpg"
  },
  {
@@ -4956,6 +6070,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Fantasy%20Sample.mp3.png",
+  "styles": [],
   "thumb": "thumbs/fantasy-sound-effects-library.jpg"
  },
  {
@@ -4968,6 +6083,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/fallfantozi.ogg.png",
+  "styles": [],
   "thumb": "thumbs/fantozzi-s-footsteps-grass-sand-stone.jpg"
  },
  {
@@ -4980,18 +6096,20 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/preview_43.ogg.png",
+  "styles": [],
   "thumb": "thumbs/footsteps-on-different-surfaces.jpg"
  },
  {
   "name": "Free To Use Sounds",
   "url": "https://www.freetousesounds.com/",
   "what": "Field recordings, cityscapes and nature ambiences (selected free packs)",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Sound effects",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "http://static1.squarespace.com/static/65cee41ba1eea5083618a177/t/67cfcc682d078e3282591785/1781242164480/Free+to+Use+Sounds+-+All+in+One+Bundle.jpg?format=1500w",
+  "styles": [],
   "thumb": "thumbs/free-to-use-sounds.jpg"
  },
  {
@@ -5004,6 +6122,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/gamesounds-xyz.jpg"
  },
  {
@@ -5016,6 +6135,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/ghosthack-free-sample-packs.jpg"
  },
  {
@@ -5028,6 +6148,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Horror%20Sample.mp3.png",
+  "styles": [],
   "thumb": "thumbs/horror-sound-effects-library.jpg"
  },
  {
@@ -5040,6 +6161,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE2OTQ5ODIwLnBuZw==/original/P7YmuZ.png",
+  "styles": [],
   "thumb": "thumbs/hove-audio-free-sci-fi-ui-sfx-pack.jpg"
  },
  {
@@ -5052,6 +6174,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE2OTQ5NDI0LnBuZw==/original/hS1oh4.png",
+  "styles": [],
   "thumb": "thumbs/hove-audio-lightning-magic-sfx-free.jpg"
  },
  {
@@ -5064,6 +6187,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzE2OTUwMDg3LnBuZw==/original/E2tNK%2F.png",
+  "styles": [],
   "thumb": "thumbs/hove-audio-sword-combat-sfx-free.jpg"
  },
  {
@@ -5076,18 +6200,20 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/interfaceprev.mp3.png",
+  "styles": [],
   "thumb": "thumbs/interface-sounds-starter-pack.jpg"
  },
  {
   "name": "Inventory Sound Effects",
   "url": "https://opengameart.org/content/inventory-sound-effects",
   "what": "Coins, potions, armor, bags and item handling sounds by artisticdude",
-  "license": "Check page",
+  "license": "CC BY",
   "category": "Sound effects",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montageAudio-20120408%40143359.mp3.png",
+  "styles": [],
   "thumb": "thumbs/inventory-sound-effects.jpg"
  },
  {
@@ -5100,6 +6226,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://cdn.prod.website-files.com/65335ad249d495e08a5721cf/65ae5b8465086a5b55b53936_1.png",
+  "styles": [],
   "thumb": "thumbs/krotos-free-sound-effects.jpg"
  },
  {
@@ -5112,6 +6239,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/preview_122.png",
+  "styles": [],
   "thumb": "thumbs/lasers-and-beams.jpg"
  },
  {
@@ -5124,6 +6252,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/SoundPack01-Preview.mp3.png",
+  "styles": [],
   "thumb": "thumbs/level-up-power-up-coin-get-13-sounds.jpg"
  },
  {
@@ -5136,6 +6265,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/library-of-game-sounds.jpg"
  },
  {
@@ -5148,18 +6278,20 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMyNDM5MTc5LnBuZw==/original/VRw0fe.png",
+  "styles": [],
   "thumb": "thumbs/magic-sfx-spells-sparkles-teleports-portals.jpg"
  },
  {
   "name": "Mayra Free Footsteps Sound Effects",
   "url": "https://mayragandra.itch.io/free-footsteps-sound-effects",
   "what": "Footstep foley across common indoor and outdoor surfaces",
-  "license": "Check page",
+  "license": "Free",
   "category": "Sound effects",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM3MTg4MDgucG5n/original/8in7e1.png",
+  "styles": [],
   "thumb": "thumbs/mayra-free-footsteps-sound-effects.jpg"
  },
  {
@@ -5172,6 +6304,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/monster2.mp3.png",
+  "styles": [],
   "thumb": "thumbs/monster-sound-effects-2.jpg"
  },
  {
@@ -5184,6 +6317,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/mon.mp3.png",
+  "styles": [],
   "thumb": "thumbs/monster-sound-pack-volume-1.jpg"
  },
  {
@@ -5196,6 +6330,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://i1.sndcdn.com/avatars-JUvAAPvAA86fmbVE-SH0i6g-t500x500.jpg",
+  "styles": [],
   "thumb": "thumbs/nasa-on-soundcloud.jpg"
  },
  {
@@ -5208,6 +6343,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/preview_21.mp3.png",
+  "styles": [],
   "thumb": "thumbs/nes-8-bit-sound-effects.jpg"
  },
  {
@@ -5220,6 +6356,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEwMDE4ODE0LnBuZw==/original/qgHruN.png",
+  "styles": [],
   "thumb": "thumbs/nox-sound-essentials-series.jpg"
  },
  {
@@ -5232,6 +6369,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMjg5MDE5LzE0MDk5MjAuZ2lm/original/eU2C9d.gif",
+  "styles": [],
   "thumb": "thumbs/obsydianx-horror-sfx-volume-1.jpg"
  },
  {
@@ -5244,6 +6382,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE5OTM0OTQuZ2lm/original/aCJftb.gif",
+  "styles": [],
   "thumb": "thumbs/obsydianx-interface-sfx-pack-1.jpg"
  },
  {
@@ -5256,6 +6395,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/orange-free-sounds.jpg"
  },
  {
@@ -5268,6 +6408,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/pacdv-free-sound-effects.jpg"
  },
  {
@@ -5280,6 +6421,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/4fc22bfdbc7f58a959b285a57f0e19c58605510f0577e239c7867f74c749c4ee/maximilianfeix/plinkfx",
+  "styles": [],
   "thumb": "thumbs/plinkfx.jpg"
  },
  {
@@ -5292,6 +6434,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://hello.prosoundeffects.com/hubfs/CORE%206%20Free%20Sampler_Share.png",
+  "styles": [],
   "thumb": "thumbs/pro-sound-effects-core-free-sampler.jpg"
  },
  {
@@ -5304,6 +6447,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzI5MTk0NjE0LnBuZw==/original/MOi0Xm.png",
+  "styles": [],
   "thumb": "thumbs/psx-ambient-pack.jpg"
  },
  {
@@ -5316,6 +6460,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Socapex%20-%20Evol%20Online%20all.mp3.png",
+  "styles": [],
   "thumb": "thumbs/punches-hits-swords-and-squishes.jpg"
  },
  {
@@ -5328,6 +6473,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMwNTA4MTk3LnBuZw==/original/tCzQFj.png",
+  "styles": [],
   "thumb": "thumbs/retro-8-bit-sfx-pack-380-sounds.jpg"
  },
  {
@@ -5340,6 +6486,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montageAudio-20120206%40223055.mp3.png",
+  "styles": [],
   "thumb": "thumbs/rpg-sound-pack.jpg"
  },
  {
@@ -5352,6 +6499,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://sampleswap.org/images/facebook-og.png",
+  "styles": [],
   "thumb": "thumbs/sampleswap.jpg"
  },
  {
@@ -5364,6 +6512,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Sci-Fi%20Sample.mp3.png",
+  "styles": [],
   "thumb": "thumbs/sci-fi-sound-effects-library.jpg"
  },
  {
@@ -5376,6 +6525,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengraph.githubassets.com/5cb49fba1c06cb4d1de5a08b8e4d21f914b7838e69e937516f98615cb8675a6f/wyzowl/sfx-kit",
+  "styles": [],
   "thumb": "thumbs/sfx-kit.jpg"
  },
  {
@@ -5387,7 +6537,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "SoundEffects+",
@@ -5399,6 +6550,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/soundeffects.jpg"
  },
  {
@@ -5411,6 +6563,7 @@
   "credit": null,
   "redistribute": false,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/soundjay.jpg"
  },
  {
@@ -5423,6 +6576,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://getsoundly.com/images/photos/soundlyhero.jpg",
+  "styles": [],
   "thumb": "thumbs/soundly.jpg"
  },
  {
@@ -5435,6 +6589,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/spellspreview.mp3.png",
+  "styles": [],
   "thumb": "thumbs/spell-sounds-starter-pack.jpg"
  },
  {
@@ -5447,18 +6602,20 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/swishprev.mp3.png",
+  "styles": [],
   "thumb": "thumbs/swishes-sound-pack.jpg"
  },
  {
   "name": "Sword Fighter SFX Vol. 1",
   "url": "https://crevient.itch.io/sfx-focus-package-vol1-sword-fighter",
   "what": "Sword slashes, parries, guards and fighter footsteps",
-  "license": "Check page",
+  "license": "Free",
   "category": "Sound effects",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzI2NDA4MjYzLnBuZw==/original/%2FFxeZ5.png",
+  "styles": [],
   "thumb": "thumbs/sword-fighter-sfx-vol-1.jpg"
  },
  {
@@ -5471,6 +6628,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/ak47.ogg.png",
+  "styles": [],
   "thumb": "thumbs/the-free-firearm-sound-library.jpg"
  },
  {
@@ -5483,6 +6641,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI3NzUzODQucG5n/original/fo%2BEyS.png",
+  "styles": [],
   "thumb": "thumbs/tim-beek-casual-soundfx-pack.jpg"
  },
  {
@@ -5495,6 +6654,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzEyODU5MjYzLnBuZw==/original/Yw2Mv0.png",
+  "styles": [],
   "thumb": "thumbs/tommusic-free-fantasy-200-sfx-pack.jpg"
  },
  {
@@ -5507,6 +6667,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/UI%20Demo.mp3.png",
+  "styles": [],
   "thumb": "thumbs/ui-sound-effects-library.jpg"
  },
  {
@@ -5519,6 +6680,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/uppbeat-sfx.jpg"
  },
  {
@@ -5531,6 +6693,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzM3NTQyMzIucG5n/original/%2FvCdXE.png",
+  "styles": [],
   "thumb": "thumbs/void1-gaming-halftone-sfx-pack-lite.jpg"
  },
  {
@@ -5543,6 +6706,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Foley_Room_at_the_Sound_Design_Campus.jpg/960px-Foley_Room_at_the_Sound_Design_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+  "styles": [],
   "thumb": "thumbs/wikimedia-commons-sound-effects.jpg"
  },
  {
@@ -5555,6 +6719,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/zombprev.mp3.png",
+  "styles": [],
   "thumb": "thumbs/zombies-sound-pack.jpg"
  },
  {
@@ -5567,6 +6732,7 @@
   "credit": false,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/signature-sounds.jpg"
  },
  {
@@ -5579,6 +6745,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMxMTE2OTc3LnBuZw==/original/AtbckP.png",
+  "styles": [],
   "thumb": "thumbs/8-bit-arcade-sfx-free-lite.jpg"
  },
  {
@@ -5591,18 +6758,20 @@
   "credit": false,
   "redistribute": true,
   "image": "https://secondwindmc.github.io/assets/circuit-ui-cover.png",
+  "styles": [],
   "thumb": "thumbs/circuit-ui-sfx-free-sample.jpg"
  },
  {
   "name": "DailySounds",
   "url": "https://dailysounds.org/",
   "what": "Searchable sound effects with browser previews",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Sound effects",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://dailysounds.org/opengraph-image?6f074dec0b2dcaac",
+  "styles": [],
   "thumb": "thumbs/dailysounds.jpg"
  },
  {
@@ -5615,6 +6784,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/impact-sounds/37d145475f-1677589720/audio_impact.png",
+  "styles": [],
   "thumb": "thumbs/kenney-impact-sounds.jpg"
  },
  {
@@ -5627,6 +6797,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/rpg-audio/ce8569f2f8-1677590326/preview-4.png",
+  "styles": [],
   "thumb": "thumbs/kenney-rpg-audio.jpg"
  },
  {
@@ -5639,6 +6810,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/sci-fi-sounds/112ea5fed7-1677589328/audiopreview_scifi.png",
+  "styles": [],
   "thumb": "thumbs/kenney-sci-fi-sounds.jpg"
  },
  {
@@ -5651,18 +6823,20 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI2MzcyMzAzLnBuZw==/original/cgZetS.png",
+  "styles": [],
   "thumb": "thumbs/music-loop-bundle-abstraction.jpg"
  },
  {
   "name": "Soundimage (Eric Matyas)",
   "url": "https://soundimage.org",
-  "what": "Hundreds of game tracks and loops",
-  "license": "Check page",
+  "what": "Hundreds of game tracks and loops, credit required",
+  "license": "Free",
   "category": "Music",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/soundimage-eric-matyas.jpg"
  },
  {
@@ -5675,6 +6849,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMxNDM5MTYxLnBuZw==/original/LSJoia.png",
+  "styles": [],
   "thumb": "thumbs/opengameart-music.jpg"
  },
  {
@@ -5686,7 +6861,8 @@
   "commercial": true,
   "credit": true,
   "redistribute": true,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Free Music Archive",
@@ -5698,6 +6874,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/free-music-archive.jpg"
  },
  {
@@ -5710,6 +6887,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzU2MjEzNjAucG5n/original/SIsUZ%2F.png",
+  "styles": [],
   "thumb": "thumbs/free-action-music-pack.jpg"
  },
  {
@@ -5722,6 +6900,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzE5NDM4NjU1LnBuZw==/original/tbEQgq.png",
+  "styles": [],
   "thumb": "thumbs/16-bit-fantasy-and-adventure-music-pack.jpg"
  },
  {
@@ -5734,6 +6913,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEyNjIxMDMzLnBuZw==/original/u9PxRq.png",
+  "styles": [],
   "thumb": "thumbs/16-bit-starter-pack-bit-by-bit-sound.jpg"
  },
  {
@@ -5746,6 +6926,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg.png",
+  "styles": [],
   "thumb": "thumbs/4-chiptunes-adventure.jpg"
  },
  {
@@ -5758,6 +6939,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/level3.mp3.png",
+  "styles": [],
   "thumb": "thumbs/5-chiptunes-action.jpg"
  },
  {
@@ -5770,6 +6952,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIxOTkxODY1LnBuZw==/original/hGGAOQ.png",
+  "styles": [],
   "thumb": "thumbs/8-free-horror-chiptune-tracks.jpg"
  },
  {
@@ -5782,6 +6965,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzU1MzkyOTIucG5n/original/oVb804.png",
+  "styles": [],
   "thumb": "thumbs/8-bit-fantasy-and-adventure-music-pack.jpg"
  },
  {
@@ -5794,6 +6978,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzYxMzkyMjIucG5n/original/y4KP4r.png",
+  "styles": [],
   "thumb": "thumbs/a-journey-to-remember-cyberleaf-studio.jpg"
  },
  {
@@ -5806,6 +6991,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMxNzc1MzQ1LnBuZw==/508x254%23b/QQh1gF.png",
+  "styles": [],
   "thumb": "thumbs/alkakrab.jpg"
  },
  {
@@ -5818,6 +7004,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://f4.bcbits.com/img/a2323081429_5.jpg",
+  "styles": [],
   "thumb": "thumbs/boxcat-games.jpg"
  },
  {
@@ -5829,7 +7016,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Chosic free music",
@@ -5840,7 +7028,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "CreatorChords (Alexander Nakarada)",
@@ -5852,6 +7041,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://d19p7hqu4j8vx0.cloudfront.net/media/images/Screenshot_2026-05-29_at_17.33.21.original.png",
+  "styles": [],
   "thumb": "thumbs/creatorchords-alexander-nakarada.jpg"
  },
  {
@@ -5864,6 +7054,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/darren-curtis-music.jpg"
  },
  {
@@ -5876,6 +7067,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzMzNTM1NjMyLnBuZw==/508x254%23b/tpdLNm.png",
+  "styles": [],
   "thumb": "thumbs/davidkbd.jpg"
  },
  {
@@ -5888,6 +7080,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/eric-skiff-resistor-anthems.jpg"
  },
  {
@@ -5900,18 +7093,20 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/free-stock-music.jpg"
  },
  {
   "name": "Helton Yan",
   "url": "https://heltonyan.itch.io",
   "what": "Sci-fi horror, dark ambient and pixel RPG music packs",
-  "license": "Check page",
+  "license": "CC BY",
   "category": "Music",
-  "commercial": null,
-  "credit": null,
-  "redistribute": null,
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIxMzQ2MjIyLnBuZw==/508x254%23b/WXi%2BSR.png",
+  "styles": [],
   "thumb": "thumbs/helton-yan.jpg"
  },
  {
@@ -5924,6 +7119,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIxMzM4Mjc5LnBuZw==/original/FdWOOR.png",
+  "styles": [],
   "thumb": "thumbs/high-quality-16-bit-rpg-music.jpg"
  },
  {
@@ -5936,6 +7132,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMyNzAzMzg1LnBuZw==/508x254%23b/ykG6zN.png",
+  "styles": [],
   "thumb": "thumbs/jdsherbert.jpg"
  },
  {
@@ -5948,6 +7145,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/music-jingles/ef8668e122-1677590390/preview-5.png",
+  "styles": [],
   "thumb": "thumbs/kenney-music-jingles.jpg"
  },
  {
@@ -5960,6 +7158,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzYzMzU4NjAuanBn/original/GNTxIX.jpg",
+  "styles": [],
   "thumb": "thumbs/leohpaz-space-music-pack.jpg"
  },
  {
@@ -5972,6 +7171,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIzMjMyODg0LmdpZg==/original/HOkPaL.gif",
+  "styles": [],
   "thumb": "thumbs/loyalty-freak-music.jpg"
  },
  {
@@ -5983,7 +7183,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "NES Shooter Music",
@@ -5995,6 +7196,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Boss.ogg.png",
+  "styles": [],
   "thumb": "thumbs/nes-shooter-music.jpg"
  },
  {
@@ -6007,6 +7209,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzg0NzE0MzQucG5n/original/FRe8pD.png",
+  "styles": [],
   "thumb": "thumbs/not-jam-music-pack.jpg"
  },
  {
@@ -6019,6 +7222,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://patrickdearteaga.com/wp-content/uploads/2018/06/woman-sound-silence-1.jpg",
+  "styles": [],
   "thumb": "thumbs/patrick-de-arteaga.jpg"
  },
  {
@@ -6031,6 +7235,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/peritune.jpg"
  },
  {
@@ -6042,7 +7247,8 @@
   "commercial": true,
   "credit": null,
   "redistribute": false,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "PlayOnLoop",
@@ -6054,6 +7260,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://www.playonloop.com/wp-content/uploads/2018/06/ico-music-catalog.png",
+  "styles": [],
   "thumb": "thumbs/playonloop.jpg"
  },
  {
@@ -6066,6 +7273,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/rolemusic.jpg"
  },
  {
@@ -6078,6 +7286,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/rpg-orchestral-essentials.jpg"
  },
  {
@@ -6090,6 +7299,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/scott-buckley.jpg"
  },
  {
@@ -6102,6 +7312,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://d3ivmyyr66pgri.cloudfront.net/wp-content/uploads/og-free-music-1200x630-1.webp",
+  "styles": [],
   "thumb": "thumbs/silverman-sound-studios.jpg"
  },
  {
@@ -6114,6 +7325,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://images.tabletopaudio.com/og_tta_main_2a.jpg",
+  "styles": [],
   "thumb": "thumbs/tabletop-audio.jpg"
  },
  {
@@ -6126,6 +7338,7 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/teknoaxe.jpg"
  },
  {
@@ -6138,6 +7351,7 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvMTM5OTY1LzkxMzc2Ny5naWY=/original/xlXQdk.gif",
+  "styles": [],
   "thumb": "thumbs/the-game-creator-s-pack-jonathan-so.jpg"
  },
  {
@@ -6150,6 +7364,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzI3NjAyMDQuanBn/original/V2hhtT.jpg",
+  "styles": [],
   "thumb": "thumbs/tim-beek-royalty-free-music-pack.jpg"
  },
  {
@@ -6162,6 +7377,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://img.itch.zone/aW1nLzIzODUzOTEyLnBuZw==/original/h851gI.png",
+  "styles": [],
   "thumb": "thumbs/tommusic-cyberpunk-and-synthwave-pack.jpg"
  },
  {
@@ -6174,6 +7390,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzU4NDEzNzYuanBn/original/PKD0rS.jpg",
+  "styles": [],
   "thumb": "thumbs/void1-gaming-free-horror-music-pack.jpg"
  },
  {
@@ -6186,6 +7403,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/white-bat-audio-karl-casey.jpg"
  },
  {
@@ -6198,6 +7416,7 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzIwNzk4NTc3LnBuZw==/508x254%23b/a0u%2F7U.png",
+  "styles": [],
   "thumb": "thumbs/yogi-tronimal.jpg"
  },
  {
@@ -6210,6 +7429,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://storage.ghost.io/c/84/c9/84c939f9-67e5-4d1a-9698-098258be5776/content/images/size/w1200/2022/09/marcela-laskoski-YrtFlrLo2DQ-unsplash.jpg",
+  "styles": [],
   "thumb": "thumbs/cc-hound.jpg"
  },
  {
@@ -6222,6 +7442,7 @@
   "credit": null,
   "redistribute": null,
   "image": "http://static1.squarespace.com/static/559b6794e4b029651bfdb660/t/559c7299e4b0015f54118112/1436316313332/ico_01.gif?format=1500w",
+  "styles": [],
   "thumb": "thumbs/free-loop-project.jpg"
  },
  {
@@ -6233,7 +7454,99 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
+ },
+ {
+  "name": "Town Theme RPG",
+  "url": "https://opengameart.org/content/town-theme-rpg",
+  "what": "Harp and recorder town theme by cynicmusic",
+  "license": "CC0",
+  "category": "Music",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/TownTheme_0.mp3.png",
+  "styles": [],
+  "thumb": "thumbs/town-theme-rpg.jpg"
+ },
+ {
+  "name": "Battle Theme A",
+  "url": "https://opengameart.org/content/battle-theme-a",
+  "what": "Orchestral RPG battle theme by cynicmusic",
+  "license": "CC0",
+  "category": "Music",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/battleThemeA_0.mp3.png",
+  "styles": [],
+  "thumb": "thumbs/battle-theme-a.jpg"
+ },
+ {
+  "name": "Boss Battle Music",
+  "url": "https://opengameart.org/content/boss-battle-music",
+  "what": "Epic orchestral boss fight loop",
+  "license": "CC0",
+  "category": "Music",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Juhani%20Junkala%20-%20Epic%20Boss%20Battle%20Preview.mp3.png",
+  "styles": [],
+  "thumb": "thumbs/boss-battle-music.jpg"
+ },
+ {
+  "name": "Dark Ambiences",
+  "url": "https://opengameart.org/content/dark-ambiences",
+  "what": "Five dark ambient background tracks",
+  "license": "CC0",
+  "category": "Music",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/montageAudio-20120628%40092225.mp3.png",
+  "styles": [],
+  "thumb": "thumbs/dark-ambiences.jpg"
+ },
+ {
+  "name": "JRPG Collection",
+  "url": "https://opengameart.org/content/jrpg-collection",
+  "what": "Set of tracks in the style of old JRPGs",
+  "license": "CC BY",
+  "category": "Music",
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/jrpg_maintheme.ogg.png",
+  "styles": [],
+  "thumb": "thumbs/jrpg-collection.jpg"
+ },
+ {
+  "name": "Platformer Game Music Pack",
+  "url": "https://opengameart.org/content/platformer-game-music-pack",
+  "what": "Music for a side view platformer",
+  "license": "CC BY",
+  "category": "Music",
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Intro%20Theme.mp3.png",
+  "styles": [],
+  "thumb": "thumbs/platformer-game-music-pack.jpg"
+ },
+ {
+  "name": "Free RPG Music Pack (Shononoki)",
+  "url": "https://svl.itch.io/rpg-music-pack-svl",
+  "what": "RPG music for commercial and non-commercial projects",
+  "license": "Free",
+  "category": "Music",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://img.itch.zone/aW1nLzQzNzAxMzMuZ2lm/original/ug24iR.gif",
+  "styles": [],
+  "thumb": "thumbs/free-rpg-music-pack-shononoki.jpg"
  },
  {
   "name": "monogram",
@@ -6245,6 +7558,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE3MjQyNDY3LnBuZw==/original/j47gjt.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/monogram.jpg"
  },
  {
@@ -6257,6 +7573,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/opengraph_color.png",
+  "styles": [],
   "thumb": "thumbs/google-fonts.jpg"
  },
  {
@@ -6269,6 +7586,9 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/dafont-bitmap-fonts.jpg"
  },
  {
@@ -6281,6 +7601,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzc3OTI3MzQucG5n/original/daDjRs.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/public-pixel.jpg"
  },
  {
@@ -6293,6 +7616,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1hZ2UvNTcwNzgvMjU2MzI2LnBuZw==/original/Lhy9L2.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/m5x7.jpg"
  },
  {
@@ -6304,7 +7630,10 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": [
+   "Pixel art"
+  ]
  },
  {
   "name": "Ark Pixel Font",
@@ -6316,6 +7645,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/366474401/2ed92de3-8afc-4217-8a73-dc187f56964a",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/ark-pixel-font.jpg"
  },
  {
@@ -6328,6 +7660,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.collletttivo.it/_og/d/c_Homepage%2Cs__rLE742agz2CGP6A.png",
+  "styles": [],
   "thumb": "thumbs/collletttivo.jpg"
  },
  {
@@ -6340,6 +7673,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/237546482/f3d13323-e36f-401d-8bc0-f5144d299061",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/cozette.jpg"
  },
  {
@@ -6352,6 +7688,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://departuremono.com/assets/departure-og.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/departure-mono.jpg"
  },
  {
@@ -6364,6 +7703,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzUzMTQ3MDEucG5n/original/B2X2lg.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/fibberish.jpg"
  },
  {
@@ -6376,6 +7718,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://fontenddev.com/wp-content/uploads/2019/04/cropped-f_icon_2019.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/font-end-dev-jeti.jpg"
  },
  {
@@ -6388,6 +7733,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/font-library.jpg"
  },
  {
@@ -6399,7 +7745,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Fontshare",
@@ -6411,6 +7758,7 @@
   "credit": null,
   "redistribute": false,
   "image": "https://www.fontshare.com/assets/images/share.f415a558.jpg",
+  "styles": [],
   "thumb": "thumbs/fontshare.jpg"
  },
  {
@@ -6423,18 +7771,24 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/470222777/b5610ef1-739d-408c-a17f-25517be0c02f",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/fusion-pixel-font.jpg"
  },
  {
   "name": "Humble Fonts (Free)",
   "url": "https://somepx.itch.io/humble-fonts-free",
   "what": "Free sampler of RPG pixel fonts by somepx",
-  "license": "Check page",
+  "license": "Free, no redistribution",
   "category": "Fonts",
-  "commercial": null,
+  "commercial": true,
   "credit": null,
-  "redistribute": null,
+  "redistribute": false,
   "image": "https://img.itch.zone/aW1hZ2UvMjk4NDM1LzE0NTk2OTgucG5n/original/TPt4WH.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/humble-fonts-free.jpg"
  },
  {
@@ -6447,6 +7801,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://kenney.nl/media/pages/assets/kenney-fonts/703183582c-1677661704/preview.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/kenney-fonts.jpg"
  },
  {
@@ -6458,30 +7815,39 @@
   "commercial": true,
   "credit": true,
   "redistribute": true,
-  "image": null
+  "image": null,
+  "styles": [
+   "Pixel art"
+  ]
  },
  {
   "name": "m3x6",
   "url": "https://managore.itch.io/m3x6",
-  "what": "Compact pixel font for low-resolution games",
-  "license": "Check page",
+  "what": "Compact pixel font for low-resolution games, credit required",
+  "license": "Free",
   "category": "Fonts",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1hZ2UvODI4MjIvMzg5NDk4LnBuZw==/original/p6k5%2Bb.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/m3x6.jpg"
  },
  {
   "name": "m6x11",
   "url": "https://managore.itch.io/m6x11",
-  "what": "Chunky readable pixel font for menus and dialogue",
-  "license": "Check page",
+  "what": "Chunky readable pixel font for menus and dialogue, credit required",
+  "license": "Free",
   "category": "Fonts",
   "commercial": null,
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1hZ2UvMjk4NzcxLzE0NjE2OTYucG5n/original/w8oXLp.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/m6x11.jpg"
  },
  {
@@ -6494,6 +7860,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/522358431/e9aa5526-8238-4d64-9efe-ca4d2615e229",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/monocraft.jpg"
  },
  {
@@ -6506,6 +7875,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk5ODg3ODQucG5n/original/gQsfrt.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/nb-pixel-font-bundle.jpg"
  },
  {
@@ -6518,6 +7890,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzk5OTU4OTYucG5n/original/Ybj8ra.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/nb-pixel-font-bundle-2.jpg"
  },
  {
@@ -6530,6 +7905,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzEyODMxNDQzLnBuZw==/original/i807ub.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/not-jam-font-pack.jpg"
  },
  {
@@ -6542,6 +7920,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://maas.nbg1.your-objectstorage.com/251202-maas-open-foundry-preview-1200x630.jpg",
+  "styles": [],
   "thumb": "thumbs/open-foundry.jpg"
  },
  {
@@ -6554,6 +7933,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzc2Njc4MjcucG5n/original/YcEaPE.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/peaberry-pixel-font.jpg"
  },
  {
@@ -6566,6 +7948,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzM4MTIyMzMuZ2lm/original/a4TT7S.gif",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/silver.jpg"
  },
  {
@@ -6578,6 +7963,9 @@
   "credit": true,
   "redistribute": true,
   "image": "https://img.itch.zone/aW1nLzE4NjU3MjMucG5n/original/l71I0G.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/thaleah.jpg"
  },
  {
@@ -6590,6 +7978,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.theleagueofmoveabletype.com/opengraph-image?352406f8afac03ca",
+  "styles": [],
   "thumb": "thumbs/the-league-of-moveable-type.jpg"
  },
  {
@@ -6602,6 +7991,9 @@
   "credit": true,
   "redistribute": true,
   "image": null,
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/the-oldschool-pc-font-resource.jpg"
  },
  {
@@ -6614,6 +8006,9 @@
   "credit": false,
   "redistribute": true,
   "image": "https://opengameart.org/sites/default/files/fonts_preview.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/three-little-bitmap-fonts.jpg"
  },
  {
@@ -6626,6 +8021,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/uncut.jpg"
  },
  {
@@ -6638,6 +8034,9 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzODY1MDI5LnBuZw==/508x254%23b/qZvCel.png",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/v3x3d.jpg"
  },
  {
@@ -6650,6 +8049,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://velvetyne.fr/site/templates/img/og.gif",
+  "styles": [],
   "thumb": "thumbs/velvetyne-type-foundry.jpg"
  },
  {
@@ -6662,7 +8062,270 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/d69ce1fdca89d40aea60d1f0239775057f1dfb3c508b1e2b814c88d5937a3ed4/ianhan/BitmapFonts",
+  "styles": [
+   "Pixel art"
+  ],
   "thumb": "thumbs/bitmap-fonts-ianhan.jpg"
+ },
+ {
+  "name": "Pixelify Sans",
+  "url": "https://github.com/eifetx/Pixelify-Sans",
+  "what": "Retro pixel display font, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/24c1a897133a95584eca202a30175743e165ed2728918bc0a08dce48348c3271/eifetx/Pixelify-Sans",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/pixelify-sans.jpg"
+ },
+ {
+  "name": "Silkscreen",
+  "url": "https://github.com/googlefonts/silkscreen",
+  "what": "Classic small pixel font by Jason Kottke, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/f9804bb710295ef2684434def1c30da50197bf826d9f9d1531a05cf93a736e91/googlefonts/silkscreen",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/silkscreen.jpg"
+ },
+ {
+  "name": "Jersey",
+  "url": "https://github.com/scfried/soft-type-jersey",
+  "what": "Pixel display family in the style of sports jerseys, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/c742efaf0d3ad14de753f808aab1dc6dac6efa55ec80faa9fc8726c43964f76a/scfried/soft-type-jersey",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/jersey.jpg"
+ },
+ {
+  "name": "Tiny5",
+  "url": "https://github.com/Gissio/font_tiny5",
+  "what": "5-pixel high font for very small text, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://repository-images.githubusercontent.com/647457466/e87dae8e-741f-481d-903f-4232ccfb13b6",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/tiny5.jpg"
+ },
+ {
+  "name": "Handjet",
+  "url": "https://github.com/rosettatype/handjet",
+  "what": "Variable font drawn from dots and other shapes, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/df6215a4b7531fe3a10b8a1dde807e7aa2fcceee1cec0cdf21abfc7a95536508/rosettatype/handjet",
+  "styles": [],
+  "thumb": "thumbs/handjet.jpg"
+ },
+ {
+  "name": "Kode Mono",
+  "url": "https://github.com/isaozler/kode-mono",
+  "what": "Techno style monospace font, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/f900f631155086dda2b06f648732d45fb210ec429c662451c2459d24cb69e47b/isaozler/kode-mono",
+  "styles": [],
+  "thumb": "thumbs/kode-mono.jpg"
+ },
+ {
+  "name": "Galmuri",
+  "url": "https://github.com/quiple/galmuri",
+  "what": "Pixel fonts inspired by the Nintendo DS, with Korean, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://repository-images.githubusercontent.com/437182052/d7492330-4508-4ef2-92fa-08e996427361",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/galmuri.jpg"
+ },
+ {
+  "name": "DotGothic16",
+  "url": "https://github.com/fontworks-fonts/DotGothic16",
+  "what": "16-pixel Japanese pixel font, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/b9916f586140a707127baec35a3db95b8760328525d36c6c0faca07c6c40c74d/fontworks-fonts/DotGothic16",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/dotgothic16.jpg"
+ },
+ {
+  "name": "Bitcount",
+  "url": "https://github.com/petrvanblokland/TYPETR-Bitcount",
+  "what": "Variable pixel font family, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/55f877620a522232c41cf914ff2649d2170a55aa2d89d83530984ed24e5561ba/petrvanblokland/TYPETR-Bitcount",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/bitcount.jpg"
+ },
+ {
+  "name": "Home Computer Fonts",
+  "url": "https://github.com/jenskutilek/homecomputer-fonts",
+  "what": "Variable fonts based on the Commodore 64 and Amiga, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://repository-images.githubusercontent.com/188724019/6887c200-5ccd-11ea-98c9-5615df7c5efc",
+  "styles": [],
+  "thumb": "thumbs/home-computer-fonts.jpg"
+ },
+ {
+  "name": "Spleen",
+  "url": "https://github.com/fcambus/spleen",
+  "what": "Monospace bitmap font in many sizes, BSD license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/6894ae3f29ce6ec096802db3d9d4ea5eefc06de3baa7a252bb3841694f5b2e29/fcambus/spleen",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/spleen.jpg"
+ },
+ {
+  "name": "Scientifica",
+  "url": "https://github.com/oppiliappan/scientifica",
+  "what": "Tall and condensed bitmap font, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://opengraph.githubassets.com/0fc18cdcaf01f2025971110b0cc086801a090b7e4df3e0f1ee31bffec6ded7df/oppiliappan/scientifica",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/scientifica.jpg"
+ },
+ {
+  "name": "Pixeloid",
+  "url": "https://ggbot.itch.io/pixeloid-font",
+  "what": "Pixel font family by GGBotNet, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://img.itch.zone/aW1nLzIzNTc4MjM5LnBuZw==/original/CWrjzy.png",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/pixeloid.jpg"
+ },
+ {
+  "name": "Kaph",
+  "url": "https://ggbot.itch.io/kaph-font",
+  "what": "Display font by GGBotNet, OFL license",
+  "license": "Free",
+  "category": "Fonts",
+  "commercial": null,
+  "credit": null,
+  "redistribute": null,
+  "image": "https://img.itch.zone/aW1nLzgxMDY0OTEucG5n/original/YFFmyl.png",
+  "styles": [],
+  "thumb": "thumbs/kaph.jpg"
+ },
+ {
+  "name": "DungeonFont",
+  "url": "https://vrtxrry.itch.io/dungeonfont",
+  "what": "Fantasy dungeon style font by vrtxrry",
+  "license": "CC0",
+  "category": "Fonts",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://img.itch.zone/aW1nLzQxOTM0NTYucG5n/original/1B%2BH5p.png",
+  "styles": [],
+  "thumb": "thumbs/dungeonfont.jpg"
+ },
+ {
+  "name": "Boxy Bold",
+  "url": "https://opengameart.org/content/boxy-bold-font",
+  "what": "Thick blocky bitmap font by Clint Bellanger",
+  "license": "CC0",
+  "category": "Fonts",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/boxy_bold_preview.png",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/boxy-bold.jpg"
+ },
+ {
+  "name": "Good Neighbors",
+  "url": "https://opengameart.org/content/good-neighbors-pixel-font",
+  "what": "Friendly pixel font that stays readable when scaled",
+  "license": "CC0",
+  "category": "Fonts",
+  "commercial": true,
+  "credit": false,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/good_neighbors_preview.png",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/good-neighbors.jpg"
+ },
+ {
+  "name": "Alagard and Romulus (Pix3M)",
+  "url": "https://opengameart.org/content/pixel-fonts-by-pix3m",
+  "what": "Two fantasy pixel fonts",
+  "license": "CC BY",
+  "category": "Fonts",
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
+  "image": "https://opengameart.org/sites/default/files/_bitmap_font____alagard_by_pix3m-d6awiwp.png",
+  "styles": [
+   "Pixel art"
+  ],
+  "thumb": "thumbs/alagard-and-romulus-pix3m.jpg"
  },
  {
   "name": "ChipTone",
@@ -6674,6 +8337,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM3NzY1NDIucG5n/original/yFTn8t.png",
+  "styles": [],
   "thumb": "thumbs/chiptone.jpg"
  },
  {
@@ -6686,6 +8350,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://sfxr.me/header.png",
+  "styles": [],
   "thumb": "thumbs/jsfxr.jpg"
  },
  {
@@ -6698,6 +8363,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/bfxr.jpg"
  },
  {
@@ -6710,6 +8376,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/piskel.jpg"
  },
  {
@@ -6722,6 +8389,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/libresprite.jpg"
  },
  {
@@ -6734,6 +8402,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.mapeditor.org/img/tiled-logo-filled.png",
+  "styles": [],
   "thumb": "thumbs/tiled.jpg"
  },
  {
@@ -6746,6 +8415,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://ldtk.io/wp-content/uploads/2021/05/open-graph.png",
+  "styles": [],
   "thumb": "thumbs/ldtk.jpg"
  },
  {
@@ -6758,6 +8428,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://blockbench.net/logo_banner.png",
+  "styles": [],
   "thumb": "thumbs/blockbench.jpg"
  },
  {
@@ -6770,6 +8441,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzQ2MDIzMjgucG5n/original/QE0IBY.png",
+  "styles": [],
   "thumb": "thumbs/pixel-planet-generator.jpg"
  },
  {
@@ -6782,6 +8454,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzU2NDg4NDcucG5n/original/1SWdcO.png",
+  "styles": [],
   "thumb": "thumbs/space-background-generator.jpg"
  },
  {
@@ -6794,6 +8467,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.audacityteam.org/og-image.png",
+  "styles": [],
   "thumb": "thumbs/audacity.jpg"
  },
  {
@@ -6806,6 +8480,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://azgaar.github.io/Fantasy-Map-Generator/images/preview.png",
+  "styles": [],
   "thumb": "thumbs/azgaar-s-fantasy-map-generator.jpg"
  },
  {
@@ -6818,6 +8493,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/beepbox.jpg"
  },
  {
@@ -6830,6 +8506,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/bitfontmaker2.jpg"
  },
  {
@@ -6841,7 +8518,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Bosca Ceoil Blue",
@@ -6853,6 +8531,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzIwMTU4Mjg2LnBuZw==/original/u5MO49.png",
+  "styles": [],
   "thumb": "thumbs/bosca-ceoil-blue.jpg"
  },
  {
@@ -6865,6 +8544,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/dust3d.jpg"
  },
  {
@@ -6877,6 +8557,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/effekseer.jpg"
  },
  {
@@ -6889,6 +8570,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://famistudio.org/twitter_card.png",
+  "styles": [],
   "thumb": "thumbs/famistudio.jpg"
  },
  {
@@ -6901,6 +8583,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/fontforge.jpg"
  },
  {
@@ -6913,6 +8596,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/c358ad817f9de0e04e7c0e28d50f67b24591171be820303688eb4f264fa4c1f0/odrick/free-tex-packer",
+  "styles": [],
   "thumb": "thumbs/free-texture-packer.jpg"
  },
  {
@@ -6925,6 +8609,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/744b363fcaf7a601d9abe654f7ee0bd6f13d68fc5edb46db3ea0ec8362a362ab/tildearrow/furnace",
+  "styles": [],
   "thumb": "thumbs/furnace.jpg"
  },
  {
@@ -6937,6 +8622,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.gimp.org/images/frontpage/wilber-big.png",
+  "styles": [],
   "thumb": "thumbs/gimp.jpg"
  },
  {
@@ -6949,6 +8635,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/goxel.jpg"
  },
  {
@@ -6961,6 +8648,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://gitlab.com/uploads/-/system/project/avatar/2773265/grafx2.png?v=1796295293",
+  "styles": [],
   "thumb": "thumbs/grafx2.jpg"
  },
  {
@@ -6973,6 +8661,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/graphicsgale.jpg"
  },
  {
@@ -6985,6 +8674,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://repository-images.githubusercontent.com/137700138/6fc96b80-8a9a-11eb-8b8c-78ce70ba98e3",
+  "styles": [],
   "thumb": "thumbs/hugetracker.jpg"
  },
  {
@@ -6997,6 +8687,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://media.inkscape.org/static/images/inkscape-og-front.svg",
+  "styles": [],
   "thumb": "thumbs/inkscape.jpg"
  },
  {
@@ -7009,6 +8700,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opengraph.githubassets.com/e2e61a200e7add8da39bcf1f49a9e85b68eb28f0782afcc81792ce53fea8edb0/wjakob/instant-meshes",
+  "styles": [],
   "thumb": "thumbs/instant-meshes.jpg"
  },
  {
@@ -7020,7 +8712,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "LabChirp",
@@ -7032,6 +8725,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/labchirp.jpg"
  },
  {
@@ -7044,6 +8738,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzM4MjcwMTcucG5n/original/gtlX9e.png",
+  "styles": [],
   "thumb": "thumbs/laigter.jpg"
  },
  {
@@ -7056,6 +8751,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.leshylabs.com/images/apps/sstool_big.png",
+  "styles": [],
   "thumb": "thumbs/leshy-spritesheet-tool.jpg"
  },
  {
@@ -7068,6 +8764,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/lmms.jpg"
  },
  {
@@ -7080,6 +8777,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://cdn.lospec.com/static/homepage/pixel-editor.png",
+  "styles": [],
   "thumb": "thumbs/lospec-pixel-editor.jpg"
  },
  {
@@ -7091,7 +8789,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "Material Maker",
@@ -7103,6 +8802,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.materialmaker.org/data/materials/material_61.webp",
+  "styles": [],
   "thumb": "thumbs/material-maker.jpg"
  },
  {
@@ -7115,6 +8815,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/meshlab.jpg"
  },
  {
@@ -7127,6 +8828,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/milkytracker.jpg"
  },
  {
@@ -7139,6 +8841,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/musescore-studio.jpg"
  },
  {
@@ -7151,6 +8854,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/normalmap-online.jpg"
  },
  {
@@ -7163,6 +8867,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://raw.githubusercontent.com/Ogmo-Editor-3/Ogmo-Editor-3.github.io/master/img/cover.png",
+  "styles": [],
   "thumb": "thumbs/ogmo-editor-3.jpg"
  },
  {
@@ -7175,6 +8880,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://openmpt.org/img/logo256.png",
+  "styles": [],
   "thumb": "thumbs/openmpt.jpg"
  },
  {
@@ -7187,6 +8893,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://opentoonz.github.io/e/img/ogp_e.jpg",
+  "styles": [],
   "thumb": "thumbs/opentoonz.jpg"
  },
  {
@@ -7199,6 +8906,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.pixelorama.org/img/undraw_online.svg",
+  "styles": [],
   "thumb": "thumbs/pixelorama.jpg"
  },
  {
@@ -7211,6 +8919,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://pixieditor.net/img/og.png",
+  "styles": [],
   "thumb": "thumbs/pixieditor.jpg"
  },
  {
@@ -7222,7 +8931,8 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": []
  },
  {
   "name": "rFXGen",
@@ -7234,6 +8944,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://img.itch.zone/aW1nLzMzNTc0MTEucG5n/original/qZ0FQJ.png",
+  "styles": [],
   "thumb": "thumbs/rfxgen.jpg"
  },
  {
@@ -7246,6 +8957,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://sonic-pi.net/site/media/images/social-card.png",
+  "styles": [],
   "thumb": "thumbs/sonic-pi.jpg"
  },
  {
@@ -7258,6 +8970,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://www.spritefusion.com/images/preview.webp",
+  "styles": [],
   "thumb": "thumbs/sprite-fusion.jpg"
  },
  {
@@ -7270,6 +8983,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/sunvox.jpg"
  },
  {
@@ -7282,6 +8996,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/surge-xt.jpg"
  },
  {
@@ -7294,6 +9009,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/tic-80.jpg"
  },
  {
@@ -7305,7 +9021,9 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null
+  "image": null,
+  "styles": [],
+  "thumb": "thumbs/treeit.jpg"
  },
  {
   "name": "TrenchBroom",
@@ -7317,6 +9035,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/trenchbroom.jpg"
  },
  {
@@ -7329,6 +9048,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://ultraabox.github.io/icon_maskable_192.png",
+  "styles": [],
   "thumb": "thumbs/ultrabox.jpg"
  },
  {
@@ -7341,6 +9061,7 @@
   "credit": null,
   "redistribute": null,
   "image": null,
+  "styles": [],
   "thumb": "thumbs/vroid-studio.jpg"
  },
  {
@@ -7353,6 +9074,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://watabou.github.io/images/twitter_card.jpg",
+  "styles": [],
   "thumb": "thumbs/watabou-s-procgen-arcana.jpg"
  },
  {
@@ -7365,6 +9087,7 @@
   "credit": null,
   "redistribute": null,
   "image": "https://freemocap.org/assets/logos/fmc-logo-3-4-22.png",
+  "styles": [],
   "thumb": "thumbs/freemocap.jpg"
  }
 ]

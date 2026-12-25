@@ -17,11 +17,11 @@ Font Library | Varies | Directory of libre and open source fonts | https://fontl
 Font Squirrel | Varies | Curated directory of free commercial-use fonts | https://www.fontsquirrel.com/
 Fontshare | Free, no redistribution | Free display and body typefaces for commercial projects | https://www.fontshare.com/
 Fusion Pixel Font | Free | Multilingual pixel font in 8px, 10px and 12px sizes | https://github.com/TakWolf/fusion-pixel-font
-Humble Fonts (Free) | Check page | Free sampler of RPG pixel fonts by somepx | https://somepx.itch.io/humble-fonts-free
+Humble Fonts (Free) | Free, no redistribution | Free sampler of RPG pixel fonts by somepx | https://somepx.itch.io/humble-fonts-free
 Kenney Fonts | CC0 | Pixel and bold display fonts for game UIs | https://kenney.nl/assets/kenney-fonts
 LanaPixel | CC BY | Localization-friendly pixel font covering Latin, Cyrillic and CJK | https://opengameart.org/content/lanapixel-localization-friendly-pixel-font
-m3x6 | Check page | Compact pixel font for low-resolution games | https://managore.itch.io/m3x6
-m6x11 | Check page | Chunky readable pixel font for menus and dialogue | https://managore.itch.io/m6x11
+m3x6 | Free | Compact pixel font for low-resolution games, credit required | https://managore.itch.io/m3x6
+m6x11 | Free | Chunky readable pixel font for menus and dialogue, credit required | https://managore.itch.io/m6x11
 Monocraft | Free | Blocky pixel monospace font | https://github.com/IdreesInc/Monocraft
 NB Pixel Font Bundle | CC0 | 20 pixel fonts with built-in game icon glyphs | https://nimblebeastscollective.itch.io/nb-pixel-font-bundle
 NB Pixel Font Bundle 2 | CC0 | Second bundle of 20 public domain pixel fonts | https://nimblebeastscollective.itch.io/nb-pixel-font-bundle-2
@@ -37,3 +37,21 @@ Uncut | Varies | Contemporary open source display and sans fonts | https://uncut
 V3X3D | Check page | Fantasy, retro and micro pixel font packs | https://v3x3d.itch.io
 Velvetyne Type Foundry | Varies | Open source display and stylized typefaces | https://velvetyne.fr/
 Bitmap Fonts (ianhan) | Check page | Bitmap fonts collected from demoscene archives | https://github.com/ianhan/BitmapFonts
+Pixelify Sans | Free | Retro pixel display font, OFL license | https://github.com/eifetx/Pixelify-Sans
+Silkscreen | Free | Classic small pixel font by Jason Kottke, OFL license | https://github.com/googlefonts/silkscreen
+Jersey | Free | Pixel display family in the style of sports jerseys, OFL license | https://github.com/scfried/soft-type-jersey
+Tiny5 | Free | 5-pixel high font for very small text, OFL license | https://github.com/Gissio/font_tiny5
+Handjet | Free | Variable font drawn from dots and other shapes, OFL license | https://github.com/rosettatype/handjet
+Kode Mono | Free | Techno style monospace font, OFL license | https://github.com/isaozler/kode-mono
+Galmuri | Free | Pixel fonts inspired by the Nintendo DS, with Korean, OFL license | https://github.com/quiple/galmuri
+DotGothic16 | Free | 16-pixel Japanese pixel font, OFL license | https://github.com/fontworks-fonts/DotGothic16
+Bitcount | Free | Variable pixel font family, OFL license | https://github.com/petrvanblokland/TYPETR-Bitcount
+Home Computer Fonts | Free | Variable fonts based on the Commodore 64 and Amiga, OFL license | https://github.com/jenskutilek/homecomputer-fonts
+Spleen | Free | Monospace bitmap font in many sizes, BSD license | https://github.com/fcambus/spleen
+Scientifica | Free | Tall and condensed bitmap font, OFL license | https://github.com/oppiliappan/scientifica
+Pixeloid | Free | Pixel font family by GGBotNet, OFL license | https://ggbot.itch.io/pixeloid-font
+Kaph | Free | Display font by GGBotNet, OFL license | https://ggbot.itch.io/kaph-font
+DungeonFont | CC0 | Fantasy dungeon style font by vrtxrry | https://vrtxrry.itch.io/dungeonfont
+Boxy Bold | CC0 | Thick blocky bitmap font by Clint Bellanger | https://opengameart.org/content/boxy-bold-font
+Good Neighbors | CC0 | Friendly pixel font that stays readable when scaled | https://opengameart.org/content/good-neighbors-pixel-font
+Alagard and Romulus (Pix3M) | CC BY | Two fantasy pixel fonts | https://opengameart.org/content/pixel-fonts-by-pix3m

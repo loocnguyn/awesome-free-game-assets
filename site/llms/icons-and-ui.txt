@@ -36,7 +36,7 @@ Painterly Spell Icons | CC BY-SA, credit required | Hand-painted fantasy spell a
 Pixel Mart | CC0 | 32x32 pixel grocery, snack and shop item icons | https://ghostpixxells.itch.io/pixel-mart
 Pixel Potions Pack (Free Samples) | Free, no redistribution | Pixel art potion bottles and flasks | https://pixelcampgames.itch.io/pixel-potions-pack-free-samples
 Pocket Inventory Player UI | Free, no redistribution | Pixel HUD status bars, hearts and inventory UI | https://humblepixel.itch.io/pocket-inventory-series-5-player-status
-Prinbles | Check page | Flat and cartoon GUI kits and button packs | https://prinbles.itch.io
+Prinbles | Free, no redistribution | Flat and cartoon GUI kits and button packs | https://prinbles.itch.io
 Roguelike/RPG Items | CC BY-SA, credit required | Pixel art weapons, potions, scrolls and dungeon loot | https://opengameart.org/content/roguelikerpg-items
 RPG Game UI | CC0 | Fantasy HUD panels, bars and inventory frames | https://opengameart.org/content/rpg-game-ui
 RPG GUI Construction Kit | CC BY | Stone and wood RPG panels, frames, bars and buttons | https://opengameart.org/content/rpg-gui-construction-kit-v10
@@ -44,8 +44,8 @@ Shikashi's Fantasy Icons Pack | CC BY | 32x32 pixel weapons, potions, food and R
 Simple Pixel Cursors | CC0 | Light and dark pixel mouse pointers in CUR and ANI formats | https://gabl18.itch.io/simple-pixel-cursors
 Sprout Lands UI Pack | Free, non-commercial | Cozy pixel menu frames, buttons, sliders and icons | https://cupnooble.itch.io/sprout-lands-ui-pack
 ToffeeCraft | Check page | Cozy, retro and fantasy pixel UI kits and buttons | https://toffeecraft.itch.io
-Wenrexa | Check page | Sci-fi, minimal and casual game UI kits and icons | https://wenrexa.itch.io
-2D Cartoon Mobile Game UI Pack | Check page | Layered PSD of cartoon buttons, panels and icons | https://graphicburger.com/mobile-game-gui/
+Wenrexa | Varies | Sci-fi, minimal and casual game UI kits and icons | https://wenrexa.itch.io
+2D Cartoon Mobile Game UI Pack | Free, no redistribution | Layered PSD of cartoon buttons, panels and icons | https://graphicburger.com/mobile-game-gui/
 420 Pixel Art Icons for RPGs | Check page | Item, weapon and skill icons for RPGs | https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453
 Controller and Keyboard Prompts | CC0 | Button prompts for Xbox, PlayStation, Switch, Steam Deck and keyboard | https://thoseawesomeguys.com/prompts/
 Google Material Icons | Free | Thousands of clean interface icons as SVG, PNG and font | https://fonts.google.com/icons
@@ -53,3 +53,4 @@ Iconify | Varies | Search across 200,000+ open source icons | https://icon-sets.
 Iconito Game Food Icons | Free | Food icons for cooking, farming and cozy games | https://iconi.to/game-food-icons
 Iconmonstr | Check page | Simple black interface icons | https://iconmonstr.com/
 Kenney Playing Cards Pack | CC0 | Full card deck with backs, chips and dice | https://kenney.nl/assets/playing-cards-pack
+World Pixel UI free samples | Free, no redistribution | Pixel UI samples for Godot 4 and RPG Maker plus 100 icons, AI assisted (script-drawn); free for commercial games | https://github.com/DLAte-1201/free-pixel-ui-godot-rpgmaker
