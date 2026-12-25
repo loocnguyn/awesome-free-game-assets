@@ -18,13 +18,21 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-concurrency 3 --max-retries 5 --retry-wait-time 10 --accept 200,201,203,206,301,302,403,406 README.md
+          args: --no-progress --max-concurrency 3 --max-retries 5 --retry-wait-time 10 --timeout 40 --accept 200,201,203,206,301,302,403,406,429 README.md
           output: ./lychee/out.md
           fail: false
-      - name: Open an issue when links are broken
+      - name: Find the open report, so a new week updates it
+        id: report
+        if: steps.lychee.outputs.exit_code != 0
+        run: echo "number=$(gh issue list --state open --search 'in:title "Broken links found by the weekly check"' --json number --jq '.[0].number // empty')" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+      - name: Open or update an issue when links are broken
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: Broken links found by the weekly check
+          issue-number: ${{ steps.report.outputs.number }}
           content-filepath: ./lychee/out.md
           labels: dead link, good first issue
