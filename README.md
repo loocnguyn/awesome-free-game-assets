@@ -440,6 +440,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [Kenney 3D assets](https://kenney.nl/assets/category:3D) | Modular low poly kits for cities, nature, cars, space and dungeons | CC0 |
 | [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) | Reference glTF and GLB 3D models with PBR materials | Varies |
 | [KinemIQ Studio](https://kinemiq.app) | Browser library of game-ready humanoid animations in FBX, GLB and BVH | Varies |
+| [Lantern and Rocket](https://github.com/samautogear-commits/free-game-assets) | Low poly town, space, dungeon and nature samples, computed by code written with AI help | Free, no redistribution |
 | [LIFTLINE Frames: Pack 01](https://gallaex253.itch.io/liftline-frames-pack-01) | 4 rigged and textured mech characters in GLB and FBX | CC BY |
 | [Low Poly People](https://davidjalbert.itch.io/low-poly-people) | 18 rigged low poly humanoid characters by David Jalbert | CC BY |
 | [Lowbit Lab](https://lowbitlab.itch.io) | Free PSX horror NPC, house and environment samplers | Free, no redistribution |
