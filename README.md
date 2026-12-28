@@ -429,6 +429,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [CC0Tree](https://github.com/SkywolfGameStudios/CC0Tree) | Low poly 3D props, structures and nature models in FBX format | CC0 |
 | [Cenji](https://cenji.itch.io) | Low poly modular dungeon, interior and vehicle packs | Check page |
 | [Cinevva Animations](https://cinevva.itch.io) | Browser library of humanoid animations and static poses | Check page |
+| [CSAF](https://csaf.itch.io/psx-characters-sampler?utm_source=loocnguyn_free_assets&utm_medium=list&utm_campaign=psx_sampler) | 47 free rigged low poly PS1 style characters with 45 animation clips each, in GLB, FBX, OBJ and Blender files, made with AI assistance | Free, no redistribution |
 | [Deezbunz](https://deezbunz.itch.io) | Low poly PS1-style horror clutter, furniture and graveyard props | Check page |
 | [Dev Assets](https://devassets.com) | Game-ready 3D packs including weapons, terrain and environments | Free, no redistribution |
 | [Elbolilloduro](https://elbolilloduro.itch.io) | PSX-style low poly buildings, interiors, roads, props and characters | Check page |
