@@ -24,6 +24,7 @@ Broken Vector: Ultimate Low Poly Dungeon | CC BY | Stylized modular dungeon tile
 CC0Tree | CC0 | Low poly 3D props, structures and nature models in FBX format | https://github.com/SkywolfGameStudios/CC0Tree
 Cenji | Check page | Low poly modular dungeon, interior and vehicle packs | https://cenji.itch.io
 Cinevva Animations | Check page | Browser library of humanoid animations and static poses | https://cinevva.itch.io
+CSAF | Free, no redistribution | 48 free rigged low poly PS1 style characters with 45 animation clips each, in GLB, FBX, OBJ and Blender files, made with AI assistance | https://csaf.itch.io/psx-characters-sampler
 Deezbunz | Check page | Low poly PS1-style horror clutter, furniture and graveyard props | https://deezbunz.itch.io
 Dev Assets | Free, no redistribution | Game-ready 3D packs including weapons, terrain and environments | https://devassets.com
 Elbolilloduro | Check page | PSX-style low poly buildings, interiors, roads, props and characters | https://elbolilloduro.itch.io
@@ -35,6 +36,7 @@ Jinvira | Check page | Free low poly rock, tree and Unreal character animation s
 Kenney 3D assets | CC0 | Modular low poly kits for cities, nature, cars, space and dungeons | https://kenney.nl/assets/category:3D
 Khronos glTF Sample Assets | Varies | Reference glTF and GLB 3D models with PBR materials | https://github.com/KhronosGroup/glTF-Sample-Assets
 KinemIQ Studio | Varies | Browser library of game-ready humanoid animations in FBX, GLB and BVH | https://kinemiq.app
+Lantern and Rocket | Free, no redistribution | Low poly town, space, dungeon and nature samples, computed by code written with AI help | https://github.com/samautogear-commits/free-game-assets
 LIFTLINE Frames: Pack 01 | CC BY | 4 rigged and textured mech characters in GLB and FBX | https://gallaex253.itch.io/liftline-frames-pack-01
 Low Poly People | CC BY | 18 rigged low poly humanoid characters by David Jalbert | https://davidjalbert.itch.io/low-poly-people
 Lowbit Lab | Free, no redistribution | Free PSX horror NPC, house and environment samplers | https://lowbitlab.itch.io

@@ -4260,6 +4260,20 @@
   "thumb": "thumbs/cinevva-animations.jpg"
  },
  {
+  "name": "CSAF",
+  "url": "https://csaf.itch.io/psx-characters-sampler",
+  "what": "48 free rigged low poly PS1 style characters with 45 animation clips each, in GLB, FBX, OBJ and Blender files, made with AI assistance",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "commercial": true,
+  "credit": null,
+  "redistribute": false,
+  "image": "https://img.itch.zone/aW1nLzMxNjg4OTYwLnBuZw==/original/Ac%2FRDS.png",
+  "styles": [
+   "Low poly"
+  ]
+ },
+ {
   "name": "Deezbunz",
   "url": "https://deezbunz.itch.io",
   "what": "Low poly PS1-style horror clutter, furniture and graveyard props",
@@ -4417,6 +4431,20 @@
   "image": "https://kinemiq.app/wp-content/themes/kinemiq/assets/og.jpg?v=1791824320",
   "styles": [],
   "thumb": "thumbs/kinemiq-studio.jpg"
+ },
+ {
+  "name": "Lantern and Rocket",
+  "url": "https://github.com/samautogear-commits/free-game-assets",
+  "what": "Low poly town, space, dungeon and nature samples, computed by code written with AI help",
+  "license": "Free, no redistribution",
+  "category": "3D models",
+  "commercial": true,
+  "credit": null,
+  "redistribute": false,
+  "image": "https://opengraph.githubassets.com/db57a3c92c40bf8c7146c7793f0a627f0644d0f2c4d532a99c420b4f093de077/samautogear-commits/free-game-assets",
+  "styles": [
+   "Low poly"
+  ]
  },
  {
   "name": "LIFTLINE Frames: Pack 01",
@@ -5437,7 +5465,7 @@
   "commercial": null,
   "credit": null,
   "redistribute": null,
-  "image": null,
+  "image": "https://texturebox.com/og-image.png",
   "styles": [
    "Realistic"
   ]
@@ -5722,6 +5750,18 @@
   "image": "https://img.itch.zone/aW1hZ2UvMTk3MTA3LzkyMTc1MC5wbmc=/original/xXn338.png",
   "styles": [],
   "thumb": "thumbs/8-bit-and-16-bit-sfx.jpg"
+ },
+ {
+  "name": "WBS Game SFX Starter for Godot 4",
+  "url": "https://github.com/woodbetweenstudio/wbs-godot-sfx-starter",
+  "what": "19 game sound effects and two short music edits as a Godot 4 addon, WAV and OGG, with a demo scene",
+  "license": "CC BY",
+  "category": "Sound effects",
+  "commercial": true,
+  "credit": true,
+  "redistribute": true,
+  "image": "https://opengraph.githubassets.com/e5ba730c6e14ddae4da6bea9da1b3933385fc7f68210f48864981d57377c09ab/woodbetweenstudio/wbs-godot-sfx-starter",
+  "styles": []
  },
  {
   "name": "Zapsplat",

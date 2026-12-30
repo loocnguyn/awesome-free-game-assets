@@ -15,6 +15,7 @@ Retro Sounds | CC BY | Retro game sound effects | https://dagurasusk.itch.io/ret
 FilmCow SFX | Free | Big general sound effects library | https://filmcow.itch.io/filmcow-sfx
 Shapeforms Free SFX | Free | Sci-fi, UI and impact sounds | https://shapeforms.itch.io/shapeforms-audio-free-sfx
 8-bit and 16-bit SFX | Free | Short retro sound pack | https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack
+WBS Game SFX Starter for Godot 4 | CC BY | 19 game sound effects and two short music edits as a Godot 4 addon, WAV and OGG, with a demo scene | https://github.com/woodbetweenstudio/wbs-godot-sfx-starter
 Zapsplat | Free, no redistribution | Large sound library, free account, credit required on the free plan | https://www.zapsplat.com
 10 8-Bit Coin Sounds | CC0 | Retro 8-bit coin and collectible chimes by Luke.RUSTLTD | https://opengameart.org/content/10-8bit-coin-sounds
 100 CC0 Metal and Wood SFX | CC0 | 100 metallic and wooden hits, clangs and foley by rubberduck | https://opengameart.org/content/100-cc0-metal-and-wood-sfx

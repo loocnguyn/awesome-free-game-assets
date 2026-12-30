@@ -544,6 +544,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 | [FilmCow SFX](https://filmcow.itch.io/filmcow-sfx) | Big general sound effects library | Free |
 | [Shapeforms Free SFX](https://shapeforms.itch.io/shapeforms-audio-free-sfx) | Sci-fi, UI and impact sounds | Free |
 | [8-bit and 16-bit SFX](https://jdwasabi.itch.io/8-bit-16-bit-sound-effects-pack) | Short retro sound pack | Free |
+| [WBS Game SFX Starter for Godot 4](https://github.com/woodbetweenstudio/wbs-godot-sfx-starter) | 19 game sound effects and two short music edits as a Godot 4 addon, WAV and OGG, with a demo scene | CC BY |
 | [Zapsplat](https://www.zapsplat.com) | Large sound library, free account, credit required on the free plan | Free, no redistribution |
 | [10 8-Bit Coin Sounds](https://opengameart.org/content/10-8bit-coin-sounds) | Retro 8-bit coin and collectible chimes by Luke.RUSTLTD | CC0 |
 | [100 CC0 Metal and Wood SFX](https://opengameart.org/content/100-cc0-metal-and-wood-sfx) | 100 metallic and wooden hits, clangs and foley by rubberduck | CC0 |
