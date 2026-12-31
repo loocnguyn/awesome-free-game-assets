@@ -122,6 +122,7 @@ itch.io holds the largest pile of free indie assets. These filtered views show o
 |---|---|---|
 | [LuizMelo](https://luizmelo.itch.io) | Detailed animated pixel heroes, wizards, warriors and bosses | CC0 |
 | [Animated Pixel Hero](https://rvros.itch.io/animated-pixel-hero) | Side view adventurer with full move set | Free, no redistribution |
+| [SpriteAI free sprite packs](https://spriteai.io/free-sprite-sheets) | Six AI-assisted starter packs with walk strips, frame timings and an atlas for each move | CC0 |
 | [Mana Seed character base](https://seliel-the-shaper.itch.io/character-base) | Top down farming RPG character with outfits (free demo) | Free, no redistribution |
 | [Pixel Frog: Pixel Adventure](https://pixelfrog-assets.itch.io/pixel-adventure-1) | Cute platformer heroes, enemies, traps and terrain | CC0 |
 | [Pixel Frog: Kings and Pigs](https://pixelfrog-assets.itch.io/kings-and-pigs) | Platformer king, pig enemies and castle tiles | CC0 |
